@@ -69,7 +69,10 @@ def manual_bets(day):
         sys.path.insert(0, str(ROOT))
         from nfai.kalshi import Kalshi
         tag = dt.date.fromisoformat(day).strftime("%y%b%d").upper()
-        return any(x["ticker"].startswith("KXNFL") and f"-{tag}" in x["ticker"] for x in Kalshi().fills())
+        since = (dt.datetime.combine(dt.date.fromisoformat(day), dt.time(), tzinfo=ZoneInfo("America/Los_Angeles"))
+                 .astimezone(dt.timezone.utc).isoformat()[:19])
+        return any((x["ticker"].startswith("KXNFL") and f"-{tag}" in x["ticker"])
+                   or (x["ticker"].startswith("KXMVE") and x["created_time"] >= since) for x in Kalshi().fills())
     except Exception as e:
         print(f"manual fills check failed: {e!r}", flush=True)
         return False

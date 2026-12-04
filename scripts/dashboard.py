@@ -518,6 +518,25 @@ def main():
         if (x["ticker"].startswith("KXNFL") and code.startswith(tag) and x.get("action", "buy") == "buy"
                 and x["order_id"] not in mine and x["ticker"] not in mine):
             other.setdefault((x["ticker"], x["side"]), []).append(x)
+    # hand-placed Kalshi parlays (combo markets, KXMVE...) with a leg in today's games
+    since = (dt.datetime.combine(day, dt.time(), tzinfo=PT) - dt.timedelta(days=1)).astimezone(dt.timezone.utc).isoformat()
+    combos = {}
+    for x in fills:
+        if (x["ticker"].startswith("KXMVE") and x.get("action", "buy") == "buy" and x["side"] == "yes"
+                and x["ticker"] not in mine and x["created_time"] >= since[:19]):
+            combos.setdefault(x["ticker"], []).append(x)
+    for t, fl in combos.items():
+        try:
+            sel = k.market(t).get("mve_selected_legs") or []
+        except Exception:
+            continue
+        if not any(parse_ticker(l["market_ticker"])[1].startswith(tag) for l in sel):
+            continue
+        n = sum(f(x["count_fp"]) for x in fl)
+        price = sum(f(x["count_fp"]) * f(x["yes_price_dollars"]) for x in fl) / n
+        rows.append(dict(ticker=t, outcome="yes", kind="parlay", wave="Other bot", p=None, p_model=None, ev=None,
+                         limit_price=price, order_id=None, legs=json.dumps([l["market_ticker"] for l in sel]),
+                         title=" + ".join(f"{l['market_ticker']} {l['side']}" for l in sel), fills=fl))
     for (t, side), fl in other.items():
         n = sum(f(x["count_fp"]) for x in fl)
         price = sum(f(x["count_fp"]) * f(x[f"{side}_price_dollars"]) for x in fl) / n
