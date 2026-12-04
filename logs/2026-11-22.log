@@ -1,0 +1,138 @@
+09:26:40 === cloud LIVE 2026-11-22: 2026-11-22 1000 ARIKC+BALCAR+MIABUF+NOCHI+PITPHI+TBDET+TENDAL ===
+09:26:41 sleeping 18 min until 2026-11-22 1000 ARIKC+BALCAR+MIABUF+NOCHI+PITPHI+TBDET+TENDAL
+09:45:00 --- 2026-11-22 1000 ARIKC+BALCAR+MIABUF+NOCHI+PITPHI+TBDET+TENDAL ---
+09:45:01 cash $282.16, account $282.16, wave bankroll $225.73 (sun_early)
+09:45:12   skip 26NOV22ARIKC: ('Cyrus Allen', 'depth chart', 'role changed: WR3 two weeks ago, WR4 now')
+09:45:12   skip 26NOV22ARIKC: ('Patrick Mahomes', 'completions', 18.0, np.float64(21.1))
+09:45:12   skip 26NOV22ARIKC: ('Devin Duvernay', 'depth chart', 'role changed: WR5 two weeks ago, WR3 now')
+09:45:12   skip 26NOV22ARIKC: ('Trey McBride', 'receptions', 7.0, np.float64(6.0))
+09:45:28   skip 26NOV22MIABUF: ('James Cook III', 'carries', 23.0, np.float64(19.0))
+09:45:28   skip 26NOV22MIABUF: ('Josh Allen', 'passing_tds', 1.0, np.float64(1.7))
+09:45:28   skip 26NOV22MIABUF: ('Kyle McCord', 'depth chart', 'role changed: QB2 two weeks ago, QB1 now')
+09:45:37   skip 26NOV22NOCHI: ('Caleb Williams', 'passing_tds', 1.0, np.float64(1.9))
+09:45:37   skip 26NOV22NOCHI: ("D'Andre Swift", 'carries', 23.0, np.float64(15.3))
+09:45:37   skip 26NOV22NOCHI: ("D'Andre Swift", 'rr_yards', 108.5, np.float64(85.0))
+09:45:37   skip 26NOV22NOCHI: ("D'Andre Swift", 'rushing_yards', 90.3, np.float64(63.0))
+09:45:37   skip 26NOV22NOCHI: ('Kyle Monangai', 'rushing_yards', 62.7, np.float64(46.6))
+09:45:37   skip 26NOV22NOCHI: ('Travis Etienne Jr.', 'depth chart', 'role changed: RB5 two weeks ago, RB1 now')
+09:45:37   skip 26NOV22NOCHI: ('Alvin Kamara', 'depth chart', 'role changed: RB1 two weeks ago, RB2 now')
+09:45:37   skip 26NOV22NOCHI: ('Tyler Shough', 'completions', 26.0, np.float64(21.9))
+09:45:45   skip 26NOV22PITPHI: ('Darius Cooper', 'depth chart', 'role changed: WR4 two weeks ago, WR3 now')
+09:45:45   skip 26NOV22PITPHI: ('DeVonta Smith', 'receptions', 6.0, np.float64(4.9))
+09:45:45   skip 26NOV22PITPHI: ('Makai Lemon', 'receiving_yards', 40.2, np.float64(27.3))
+09:45:45   skip 26NOV22PITPHI: ('Roman Wilson', 'depth chart', 'role changed: WR7 two weeks ago, WR3 now')
+09:45:55   skip 26NOV22TBDET: ('Amon-Ra St. Brown', 'receptions', 6.0, np.float64(7.1))
+09:45:55   skip 26NOV22TBDET: ('Ted Hurst III', 'depth chart', 'role changed: WR3 two weeks ago, WR4 now')
+09:45:55   skip 26NOV22TBDET: ('Tez Johnson', 'depth chart', 'role changed: WR4 two weeks ago, WR3 now')
+09:45:55   skip 26NOV22TBDET: ('Jalon Daniels', 'depth chart', 'not the starting QB (QB2)')
+09:46:03   skip 26NOV22TENDAL: ('CeeDee Lamb', 'receiving_yards', 134.2, np.float64(93.9))
+09:46:03   skip 26NOV22TENDAL: ('CeeDee Lamb', 'receptions', 11.0, np.float64(7.2))
+09:46:03   skip 26NOV22TENDAL: ('Dak Prescott', 'passing_tds', 3.0, np.float64(2.4))
+09:46:03   skip 26NOV22TENDAL: ('Chimere Dike', 'depth chart', 'role changed: WR4 two weeks ago, WR3 now')
+09:46:03   skip 26NOV22TENDAL: ('Cam Ward', 'attempts', 41.0, np.float64(35.9))
+09:46:03   skip 26NOV22TENDAL: ('Cam Ward', 'completions', 26.0, np.float64(22.7))
+09:46:03 3968 priced sides (3968 with sportsbook lines) -> 4 singles ($108), parlays $0
+09:46:03   placed Game Arizona over 10.5 points YES YES 82 @ 0.53 ($43) -> filled 82/82
+09:46:03   placed Game Miami over 10.5 points YES YES 70 @ 0.62 ($43) -> filled 70/70
+09:46:03   placed Tyler Shough passing_yards over 199.5 YES 16 @ 0.68 ($11) -> filled 16/16
+09:46:03   placed 2H Pittsburgh wins by over 2.5 points NO NO 21 @ 0.50 ($10) -> filled 21/21
+09:46:08 2026-11-22 1000 ARIKC+BALCAR+MIABUF+NOCHI+PITPHI+TBDET+TENDAL: placed 4 singles; cash now $171
+09:46:10 2026-11-22 1000 ARIKC+BALCAR+MIABUF+NOCHI+PITPHI+TBDET+TENDAL: top-ups finished (earlier games settled); $108 bet in all
+09:46:11 emailed: NFAI bets placed: 2026-11-22 1000 ARIKC+BALCAR+MIABUF+NOCHI+PITPHI+TBDET+TENDAL (4 bets, $108.24)
+12:30:56 === cloud LIVE 2026-11-22: 2026-11-22 1305 NYJLAC, 2026-11-22 1325 JACNYG+LVDEN ===
+12:30:56 sleeping 19 min until 2026-11-22 1305 NYJLAC
+12:50:00 --- 2026-11-22 1305 NYJLAC ---
+12:50:01 cash $170.72, account $198.88, wave bankroll $170.72 (sun_afternoon_first)
+12:50:10   skip 26NOV22NYJLAC: ('Adonai Mitchell', 'receiving_yards', 57.5, np.float64(45.4))
+12:50:10   skip 26NOV22NYJLAC: ('Braelon Allen', 'carries', 12.0, np.float64(8.4))
+12:50:10   skip 26NOV22NYJLAC: ('Braelon Allen', 'rr_yards', 71.6, np.float64(46.0))
+12:50:10   skip 26NOV22NYJLAC: ('Braelon Allen', 'rushing_yards', 55.5, np.float64(31.7))
+12:50:10 568 priced sides (568 with sportsbook lines) -> 3 singles ($99), parlays $0
+12:50:10   placed Geno Smith rushing_yards under 9.5 NO 50 @ 0.66 ($33) -> filled 50/50
+12:50:10   placed Garrett Wilson receptions over 4.5 YES 52 @ 0.64 ($33) -> partial 0/52
+12:50:10   placed Game New York J wins by over 1.5 points NO NO 53 @ 0.62 ($33) -> filled 53/53
+12:50:13 2026-11-22 1305 NYJLAC: placed 3 singles; cash now $103
+12:50:14 emailed: NFAI bets placed: 2026-11-22 1305 NYJLAC (3 bets, $99.14)
+12:50:15 sleeping 25 min until 2026-11-22 1325 JACNYG+LVDEN
+13:15:00 --- 2026-11-22 1325 JACNYG+LVDEN ---
+13:15:01 cash $118.96, account $185.47, wave bankroll $118.96 (sun_afternoon_rest)
+13:15:11   skip 26NOV22JACNYG: ('Cam Skattebo', 'receptions', 1.0, np.float64(2.3))
+13:15:11   skip 26NOV22JACNYG: ('J.J. McCarthy', 'passing_yards', 265.2, np.float64(211.2))
+13:15:11   skip 26NOV22JACNYG: ('Malik Nabers', 'receptions', 7.0, np.float64(5.6))
+13:15:11   skip 26NOV22JACNYG: ('Parker Washington', 'receiving_yards', 43.5, np.float64(65.4))
+13:15:11   skip 26NOV22JACNYG: ('Parker Washington', 'receptions', 3.0, np.float64(4.3))
+13:15:11   skip 26NOV22JACNYG: ('Trevor Lawrence', 'attempts', 26.0, np.float64(30.4))
+13:15:18   skip 26NOV22LVDEN: ('Bo Nix', 'attempts', 26.0, np.float64(30.3))
+13:15:18   skip 26NOV22LVDEN: ('Bo Nix', 'completions', 16.0, np.float64(20.5))
+13:15:18   skip 26NOV22LVDEN: ('Bo Nix', 'passing_tds', 1.0, np.float64(1.6))
+13:15:18   skip 26NOV22LVDEN: ('Courtland Sutton', 'receptions', 2.0, np.float64(3.0))
+13:15:18   skip 26NOV22LVDEN: ('Jonah Coleman', 'carries', 12.0, np.float64(16.2))
+13:15:18   skip 26NOV22LVDEN: ('Jonah Coleman', 'receptions', 2.0, np.float64(3.3))
+13:15:18   skip 26NOV22LVDEN: ('Fernando Mendoza', 'depth chart', 'role changed: QB2 two weeks ago, QB1 now')
+13:15:18 1006 priced sides (1006 with sportsbook lines) -> 5 singles ($56), parlays $0
+13:15:18   placed Bo Nix rushing_yards over 9.5 YES 34 @ 0.50 ($17) -> filled 34/34
+13:15:18   placed Cam Skattebo carries under 15.5 NO 21 @ 0.47 ($10) -> filled 21/21
+13:15:18   placed Malik Nabers receiving_yards over 69.5 YES 21 @ 0.46 ($10) -> filled 21/21
+13:15:18   placed Courtland Sutton receiving_yards under 29.5 NO 21 @ 0.46 ($10) -> filled 21/21
+13:15:18   placed 1H New York G over 9.5 points NO NO 21 @ 0.47 ($10) -> partial 1/21
+13:15:21 2026-11-22 1325 JACNYG+LVDEN: placed 5 singles; cash now $71
+13:15:22 emailed: NFAI bets placed: 2026-11-22 1325 JACNYG+LVDEN (5 bets, $56.06)
+16:26:55 === cloud LIVE 2026-11-22: 2026-11-22 1720 MINSF ===
+16:26:55 sleeping 18 min until 2026-11-22 1720 MINSF
+16:45:00 --- 2026-11-22 1720 MINSF ---
+16:45:02 cash $111.19, account $152.27, wave bankroll $111.19 (all_cash)
+16:45:11 496 priced sides (496 with sportsbook lines) -> 4 singles ($53), parlays $0
+16:45:11   FAILED 1Q Minnesota wins by over 3.5 points NO: POST /portfolio/events/orders -> 403: {"error":{"code":"Trading_is_not_currently_allowed_in_Washington_on_markets_in_Sports,_Elections,_Politics,_Culture,_Tech_and_Science,_and_Mentions.","message":"Trading is not currently allowed in Washington on markets in Sports, Elections, Politics, Culture, Tech and Science, and Mentions."}}
+16:45:11   FAILED Game San Francisco over 24.5 points YES: POST /portfolio/events/orders -> 403: {"error":{"code":"Trading_is_not_currently_allowed_in_Washington_on_markets_in_Sports,_Elections,_Politics,_Culture,_Tech_and_Science,_and_Mentions.","message":"Trading is not currently allowed in Washington on markets in Sports, Elections, Politics, Culture, Tech and Science, and Mentions."}}
+16:45:11   FAILED Brock Purdy rushing_yards under 19.5: POST /portfolio/events/orders -> 403: {"error":{"code":"Trading_is_not_currently_allowed_in_Washington_on_markets_in_Sports,_Elections,_Politics,_Culture,_Tech_and_Science,_and_Mentions.","message":"Trading is not currently allowed in Washington on markets in Sports, Elections, Politics, Culture, Tech and Science, and Mentions."}}
+16:45:12   FAILED 2H San Francisco wins by over 3.5 points YES: POST /portfolio/events/orders -> 403: {"error":{"code":"Trading_is_not_currently_allowed_in_Washington_on_markets_in_Sports,_Elections,_Politics,_Culture,_Tech_and_Science,_and_Mentions.","message":"Trading is not currently allowed in Washington on markets in Sports, Elections, Politics, Culture, Tech and Science, and Mentions."}}
+16:45:16 2026-11-22 1720 MINSF: placed 4 singles; cash now $111
+16:46:50 === cloud LIVE 2026-11-22: 2026-11-22 1720 MINSF ===
+16:46:50 --- 2026-11-22 1720 MINSF ---
+16:46:52 cash $111.19, account $152.27, wave bankroll $0.00 (all_cash)
+16:46:52 bankroll too small; nothing to do
+16:48:24 cash $111.19, account $145.34, wave bankroll $0.00 (all_cash)
+16:48:24 bankroll too small; nothing to do
+16:49:56 cash $132.19, account $146.26, wave bankroll $21.00 (all_cash)
+16:50:06 496 priced sides (496 with sportsbook lines) -> 4 singles ($9), parlays $0
+16:50:06   FAILED 1Q Minnesota wins by over 3.5 points NO: POST /portfolio/events/orders -> 403: {"error":{"code":"Trading_is_not_currently_allowed_in_Washington_on_markets_in_Sports,_Elections,_Politics,_Culture,_Tech_and_Science,_and_Mentions.","message":"Trading is not currently allowed in Washington on markets in Sports, Elections, Politics, Culture, Tech and Science, and Mentions."}}
+16:50:07   FAILED 1H San Francisco wins by over 2.5 points NO: POST /portfolio/events/orders -> 403: {"error":{"code":"Trading_is_not_currently_allowed_in_Washington_on_markets_in_Sports,_Elections,_Politics,_Culture,_Tech_and_Science,_and_Mentions.","message":"Trading is not currently allowed in Washington on markets in Sports, Elections, Politics, Culture, Tech and Science, and Mentions."}}
+16:50:07   FAILED Game San Francisco over 24.5 points YES: POST /portfolio/events/orders -> 403: {"error":{"code":"Trading_is_not_currently_allowed_in_Washington_on_markets_in_Sports,_Elections,_Politics,_Culture,_Tech_and_Science,_and_Mentions.","message":"Trading is not currently allowed in Washington on markets in Sports, Elections, Politics, Culture, Tech and Science, and Mentions."}}
+16:50:07   FAILED Brock Purdy rushing_yards under 19.5: POST /portfolio/events/orders -> 403: {"error":{"code":"Trading_is_not_currently_allowed_in_Washington_on_markets_in_Sports,_Elections,_Politics,_Culture,_Tech_and_Science,_and_Mentions.","message":"Trading is not currently allowed in Washington on markets in Sports, Elections, Politics, Culture, Tech and Science, and Mentions."}}
+16:50:12 2026-11-22 1720 MINSF: placed 4 singles; cash now $132
+16:50:14 === cloud LIVE 2026-11-22: 2026-11-22 1720 MINSF ===
+16:50:15 --- 2026-11-22 1720 MINSF ---
+16:50:17 cash $132.19, account $152.98, wave bankroll $0.00 (all_cash)
+16:50:17 bankroll too small; nothing to do
+16:51:49 cash $132.19, account $153.19, wave bankroll $0.00 (all_cash)
+16:51:49 bankroll too small; nothing to do
+16:53:21 cash $132.19, account $153.19, wave bankroll $0.00 (all_cash)
+16:53:21 bankroll too small; nothing to do
+16:54:53 cash $132.19, account $153.19, wave bankroll $0.00 (all_cash)
+16:54:53 bankroll too small; nothing to do
+16:54:55 === cloud LIVE 2026-11-22: 2026-11-22 1720 MINSF ===
+16:54:56 --- 2026-11-22 1720 MINSF ---
+16:54:58 cash $132.19, account $153.19, wave bankroll $0.00 (all_cash)
+16:54:58 bankroll too small; nothing to do
+16:56:30 cash $132.19, account $153.19, wave bankroll $0.00 (all_cash)
+16:56:30 bankroll too small; nothing to do
+16:58:02 cash $132.19, account $153.19, wave bankroll $0.00 (all_cash)
+16:58:02 bankroll too small; nothing to do
+16:59:34 cash $153.19, account $153.40, wave bankroll $21.00 (all_cash)
+16:59:46 498 priced sides (498 with sportsbook lines) -> 4 singles ($9), parlays $0
+16:59:46   FAILED 1Q Minnesota wins by over 3.5 points NO: POST /portfolio/events/orders -> 403: {"error":{"code":"Trading_is_not_currently_allowed_in_Washington_on_markets_in_Sports,_Elections,_Politics,_Culture,_Tech_and_Science,_and_Mentions.","message":"Trading is not currently allowed in Washington on markets in Sports, Elections, Politics, Culture, Tech and Science, and Mentions."}}
+16:59:46   FAILED 1H San Francisco wins by over 2.5 points NO: POST /portfolio/events/orders -> 403: {"error":{"code":"Trading_is_not_currently_allowed_in_Washington_on_markets_in_Sports,_Elections,_Politics,_Culture,_Tech_and_Science,_and_Mentions.","message":"Trading is not currently allowed in Washington on markets in Sports, Elections, Politics, Culture, Tech and Science, and Mentions."}}
+16:59:46   FAILED 1H San Francisco over 12.5 points NO: POST /portfolio/events/orders -> 403: {"error":{"code":"Trading_is_not_currently_allowed_in_Washington_on_markets_in_Sports,_Elections,_Politics,_Culture,_Tech_and_Science,_and_Mentions.","message":"Trading is not currently allowed in Washington on markets in Sports, Elections, Politics, Culture, Tech and Science, and Mentions."}}
+16:59:46   FAILED 2H Over 21.5 points NO: POST /portfolio/events/orders -> 403: {"error":{"code":"Trading_is_not_currently_allowed_in_Washington_on_markets_in_Sports,_Elections,_Politics,_Culture,_Tech_and_Science,_and_Mentions.","message":"Trading is not currently allowed in Washington on markets in Sports, Elections, Politics, Culture, Tech and Science, and Mentions."}}
+16:59:51 2026-11-22 1720 MINSF: placed 4 singles; cash now $153
+16:59:54 === cloud LIVE 2026-11-22: 2026-11-22 1720 MINSF ===
+16:59:54 --- 2026-11-22 1720 MINSF ---
+16:59:56 cash $153.19, account $153.40, wave bankroll $153.19 (all_cash)
+17:00:08 498 priced sides (498 with sportsbook lines) -> 6 singles ($73), parlays $0
+17:00:08   FAILED 1Q Minnesota wins by over 3.5 points NO: POST /portfolio/events/orders -> 403: {"error":{"code":"Trading_is_not_currently_allowed_in_Washington_on_markets_in_Sports,_Elections,_Politics,_Culture,_Tech_and_Science,_and_Mentions.","message":"Trading is not currently allowed in Washington on markets in Sports, Elections, Politics, Culture, Tech and Science, and Mentions."}}
+17:00:08   FAILED 1H San Francisco wins by over 2.5 points NO: POST /portfolio/events/orders -> 403: {"error":{"code":"Trading_is_not_currently_allowed_in_Washington_on_markets_in_Sports,_Elections,_Politics,_Culture,_Tech_and_Science,_and_Mentions.","message":"Trading is not currently allowed in Washington on markets in Sports, Elections, Politics, Culture, Tech and Science, and Mentions."}}
+17:00:08   FAILED 1H San Francisco over 12.5 points NO: POST /portfolio/events/orders -> 403: {"error":{"code":"Trading_is_not_currently_allowed_in_Washington_on_markets_in_Sports,_Elections,_Politics,_Culture,_Tech_and_Science,_and_Mentions.","message":"Trading is not currently allowed in Washington on markets in Sports, Elections, Politics, Culture, Tech and Science, and Mentions."}}
+17:00:08   FAILED 2H Over 21.5 points NO: POST /portfolio/events/orders -> 403: {"error":{"code":"Trading_is_not_currently_allowed_in_Washington_on_markets_in_Sports,_Elections,_Politics,_Culture,_Tech_and_Science,_and_Mentions.","message":"Trading is not currently allowed in Washington on markets in Sports, Elections, Politics, Culture, Tech and Science, and Mentions."}}
+17:00:08   FAILED 2Q San Francisco wins by over 2.5 points YES: POST /portfolio/events/orders -> 403: {"error":{"code":"Trading_is_not_currently_allowed_in_Washington_on_markets_in_Sports,_Elections,_Politics,_Culture,_Tech_and_Science,_and_Mentions.","message":"Trading is not currently allowed in Washington on markets in Sports, Elections, Politics, Culture, Tech and Science, and Mentions."}}
+17:00:08   FAILED Game San Francisco over 24.5 points YES: POST /portfolio/events/orders -> 403: {"error":{"code":"Trading_is_not_currently_allowed_in_Washington_on_markets_in_Sports,_Elections,_Politics,_Culture,_Tech_and_Science,_and_Mentions.","message":"Trading is not currently allowed in Washington on markets in Sports, Elections, Politics, Culture, Tech and Science, and Mentions."}}
+17:00:11 2026-11-22 1720 MINSF: placed 6 singles; cash now $153
