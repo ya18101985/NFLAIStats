@@ -13,6 +13,8 @@ jobs:
     timeout-minutes: 30
     env:
       ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+      KALSHI_API_KEY_ID: ${{ secrets.KALSHI_API_KEY_ID }}
+      KALSHI_PRIVATE_KEY: ${{ secrets.KALSHI_PRIVATE_KEY }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -20,10 +22,5 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -q -r requirements.txt
-      - name: Picks that would be placed (dry run, $1,000 bankroll)
-        run: |
-          python - <<'PY'
-          import sys; sys.path.insert(0, "."); from nfai import data as D
-          D.refresh(names=["stats", "pbp", "snaps"])
-          PY
-          python scripts/ruled_out.py "$(TZ=America/Los_Angeles date +%F)"
+      - name: Today's Kalshi fills (read-only)
+        run: python scripts/fills_today.py
