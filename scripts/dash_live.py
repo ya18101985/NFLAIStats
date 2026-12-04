@@ -62,6 +62,19 @@ def publish(branch, files):
     return code == 0
 
 
+def manual_bets(day):
+    """True if the Kalshi account has NFL fills for this day's games placed outside the bot
+    (e.g. by hand); dashboard.py already lists those, so the page should be built for them too."""
+    try:
+        sys.path.insert(0, str(ROOT))
+        from nfai.kalshi import Kalshi
+        tag = dt.date.fromisoformat(day).strftime("%y%b%d").upper()
+        return any(x["ticker"].startswith("KXNFL") and f"-{tag}" in x["ticker"] for x in Kalshi().fills())
+    except Exception as e:
+        print(f"manual fills check failed: {e!r}", flush=True)
+        return False
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("day", nargs="?", default=str(dt.datetime.now(ZoneInfo("America/Los_Angeles")).date()))
@@ -73,6 +86,8 @@ def main():
         db = sqlite3.connect(ROOT / "ledger" / "ledger.db")
         has_bets = db.execute("SELECT 1 FROM bets WHERE substr(wave, 1, 10) = ? LIMIT 1", (a.day,)).fetchone()
         db.close()
+        if not has_bets:
+            has_bets = manual_bets(a.day)
         out, pause = "", 300
         if has_bets:
             r = subprocess.run([sys.executable, str(ROOT / "scripts" / "dashboard.py"), a.day], capture_output=True, text=True)
