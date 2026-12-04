@@ -589,7 +589,8 @@ def main():
             status = result(m, "yes")
             if status == "live":
                 status = "lost" if any(l["status"] == "lost" for l in legs) else "won" if all(l["status"] == "won" for l in legs) else "live"
-            q = mid(m, "yes")
+            yb, ya = f(m.get("yes_bid_dollars")), f(m.get("yes_ask_dollars"))
+            q = mid(m, "yes") if 0 < yb < ya and ya - yb <= 0.10 else None   # combos rarely trade: else use the legs
             p_win = 1.0 if status == "won" else 0.0 if status == "lost" else (q if q else float(np.prod([l["pWin"] for l in legs])))
             title = " & ".join(l["label"] if l["side"] == "yes" else "No · " + l["label"] for l in legs)
         else:
