@@ -26,4 +26,4 @@ jobs:
           import sys; sys.path.insert(0, "."); from nfai import data as D
           D.refresh(names=["stats", "pbp", "snaps"])
           PY
-          python scripts/preview.py "$(TZ=America/Los_Angeles date +%F)" "" 1000
+          python scripts/ruled_out.py "$(TZ=America/Los_Angeles date +%F)"
