@@ -47,3 +47,34 @@
 09:46:46   FAILED 3Q Detroit wins by over 1.5 points NO: POST /portfolio/events/orders -> 403: {"error":{"code":"Trading_is_not_currently_allowed_in_Washington_on_markets_in_Sports,_Elections,_Politics,_Culture,_Tech_and_Science,_and_Mentions.","message":"Trading is not currently allowed in Washington on markets in Sports, Elections, Politics, Culture, Tech and Science, and Mentions."}}
 09:46:51 2026-12-06 1000 CINCLE+DETATL+GBNO+JACCHI+LACTB+SFNYG+WASTEN: placed 5 singles; cash now $1,967
 09:46:53 2026-12-06 1000 CINCLE+DETATL+GBNO+JACCHI+LACTB+SFNYG+WASTEN: top-ups finished (earlier games settled); $0 bet in all
+12:31:21 === cloud LIVE 2026-12-06: 2026-12-06 1305 MIADEN+PHIARI, 2026-12-06 1325 BUFNE+CARMIN ===
+12:31:27 sleeping 19 min until 2026-12-06 1305 MIADEN+PHIARI
+12:50:00 --- 2026-12-06 1305 MIADEN+PHIARI ---
+12:50:02 cash $1,966.98, account $1,966.98, wave bankroll $1,966.98 (sun_afternoon_first)
+12:50:36   skip 26DEC06MIADEN: ('Bo Nix', 'attempts', 24.0, np.float64(29.9))
+12:50:36   skip 26DEC06MIADEN: ('Bo Nix', 'completions', 15.0, np.float64(19.3))
+12:50:36   skip 26DEC06MIADEN: ('Jonah Coleman', 'carries', 14.0, np.float64(18.9))
+12:50:36   skip 26DEC06MIADEN: ('Jonah Coleman', 'rushing_yards', 54.9, np.float64(76.6))
+12:50:36   skip 26DEC06MIADEN: ('Kevin Coleman Jr.', 'depth chart', 'role changed: WR4 two weeks ago, WR3 now')
+12:50:36   skip 26DEC06MIADEN: ('Caleb Douglas', 'receiving_yards', 56.2, np.float64(37.7))
+12:50:36   skip 26DEC06MIADEN: ('Kyle McCord', 'completions', 20.0, np.float64(15.1))
+12:50:36   skip 26DEC06MIADEN: ('Kyle McCord', 'passing_yards', 195.4, np.float64(141.9))
+12:50:36   skip 26DEC06MIADEN: ('Ollie Gordon II', 'carries', 12.0, np.float64(15.3))
+12:50:47   skip 26DEC06PHIARI: ('Harrison Wallace III', 'depth chart', 'role changed: WR4 two weeks ago, WR2 now')
+12:50:47   skip 26DEC06PHIARI: ('Kedon Slovis', 'depth chart', 'not the starting QB (QB2)')
+12:50:47   skip 26DEC06PHIARI: ('Trey McBride', 'receiving_yards', 71.6, np.float64(55.0))
+12:50:47   skip 26DEC06PHIARI: ('Trey McBride', 'receptions', 9.0, np.float64(6.2))
+12:50:47   skip 26DEC06PHIARI: ('Tyler Allgeier', 'carries', 12.0, np.float64(17.7))
+12:50:47   skip 26DEC06PHIARI: ('Tyler Allgeier', 'rushing_yards', 45.8, np.float64(63.6))
+12:50:47   skip 26DEC06PHIARI: ('Darius Cooper', 'depth chart', 'role changed: WR4 two weeks ago, WR3 now')
+12:50:47   skip 26DEC06PHIARI: ('DeVonta Smith', 'receiving_yards', 105.1, np.float64(71.1))
+12:50:47   skip 26DEC06PHIARI: ('DeVonta Smith', 'receptions', 8.0, np.float64(5.3))
+12:50:47   skip 26DEC06PHIARI: ('Saquon Barkley', 'carries', 10.0, np.float64(14.3))
+12:50:47   skip 26DEC06PHIARI: ('Saquon Barkley', 'rr_yards', 43.2, np.float64(60.0))
+12:50:47   skip 26DEC06PHIARI: ('Saquon Barkley', 'rushing_yards', 38.4, np.float64(51.5))
+12:50:47 896 priced sides (896 with sportsbook lines) -> 3 singles ($949), parlays $0
+12:50:47   placed 1H Miami over 5.5 points NO NO 731 @ 0.52 ($380) -> filled 731/731
+12:50:47   placed 4Q Over 10.5 points YES YES 618 @ 0.46 ($284) -> filled 618/618
+12:50:47   placed 2Q Denver wins by over 6.5 points YES YES 618 @ 0.46 ($284) -> filled 618/618
+12:50:51 2026-12-06 1305 MIADEN+PHIARI: placed 3 singles; cash now $984
+12:50:52 emailed: NFAI bets placed: 2026-12-06 1305 MIADEN+PHIARI (3 bets, $948.68)
