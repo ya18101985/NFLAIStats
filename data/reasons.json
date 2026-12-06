@@ -2698,5 +2698,91 @@
   ],
   "group": "Other bot",
   "verdict": "Placed by your other bot. Break-even after fees is 46%. Our model rate it above that; the sportsbooks don't, so it's a judgment call."
+ },
+ "k-kxnfl1hteamtotal-26dec06miaden-mia6-no": {
+  "p": 0.5484106708005964,
+  "pModel": 0.5627295297151376,
+  "ev": 0.010938670800596337,
+  "wave": "2026-12-06 1305 MIADEN+PHIARI",
+  "pBook": 0.5627295297151376,
+  "points": [
+   "Kalshi market: \"Miami over 5.5 points\" (1st half), we hold NO at 52\u00a2.",
+   "Sportsbooks' price for the same outcome, with their margin removed: 56% (Pinnacle counts double; alternate lines used where Kalshi's number differs).",
+   "No stat model for game lines: the bet is that Kalshi is cheaper than the sportsbooks."
+  ],
+  "group": "A \u00b7 game line",
+  "verdict": "Price-shopping bet: same outcome, cheaper on Kalshi than at the books."
+ },
+ "k-kxnfl4qtotal-26dec06phiari-11": {
+  "p": 0.48000132625994696,
+  "pModel": 0.49071618037135284,
+  "ev": 0.0026133262599469347,
+  "wave": "2026-12-06 1305 MIADEN+PHIARI",
+  "pBook": 0.49071618037135284,
+  "points": [
+   "Kalshi market: \"Over 10.5 points\" (4th quarter), we hold YES at 46\u00a2.",
+   "Sportsbooks' price for the same outcome, with their margin removed: 49% (Pinnacle counts double; alternate lines used where Kalshi's number differs).",
+   "No stat model for game lines: the bet is that Kalshi is cheaper than the sportsbooks."
+  ],
+  "group": "A \u00b7 game line",
+  "verdict": "Price-shopping bet: same outcome, cheaper on Kalshi than at the books."
+ },
+ "k-kxnfl2qspread-26dec06miaden-den7": {
+  "p": 0.4796464996458678,
+  "pModel": 0.4902092852083826,
+  "ev": 0.0022584996458677835,
+  "wave": "2026-12-06 1305 MIADEN+PHIARI",
+  "pBook": 0.4902092852083826,
+  "points": [
+   "Kalshi market: \"Denver wins by over 6.5 points\" (2nd quarter), we hold YES at 46\u00a2.",
+   "Sportsbooks' price for the same outcome, with their margin removed: 49% (Pinnacle counts double; alternate lines used where Kalshi's number differs).",
+   "No stat model for game lines: the bet is that Kalshi is cheaper than the sportsbooks."
+  ],
+  "group": "A \u00b7 game line",
+  "verdict": "Price-shopping bet: same outcome, cheaper on Kalshi than at the books."
+ },
+ "k-kxnflpassyds-26dec06carmin-carbyoung9-200": {
+  "p": 0.6671853322597877,
+  "pModel": 0.7420811919163511,
+  "ev": 0.011057332259787694,
+  "wave": "2026-12-06 1325 BUFNE+CARMIN",
+  "pBook": 0.6566172096211077,
+  "points": [
+   "Model projects 252 passing yards (80% range 164\u2013356) vs the line of 199.5: 74% for the over.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 224.5, 226.5, 228.5; converted to Kalshi's line that's 66% for this side, vs a price of 64\u00a2.",
+   "Last 5 games: 209, 276, 200, 254, 304. This side would have won 5 of 5.",
+   "Usage over the last 4 games: 32 pass attempts a game (QB).",
+   "CAR is a 6.5-point underdog vs MIN (total 44.5). MIN's defense ranks #1 vs the pass and #11 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "A \u00b7 books back it",
+  "verdict": "Both the sportsbooks and the model rate this side above Kalshi's price."
+ },
+ "k-kxnfl1hteamtotal-26dec06bufne-ne8": {
+  "p": 0.5125998661291795,
+  "pModel": 0.5244283801845421,
+  "ev": 0.005106866129179523,
+  "wave": "2026-12-06 1325 BUFNE+CARMIN",
+  "pBook": 0.5244283801845421,
+  "points": [
+   "Kalshi market: \"New England over 7.5 points\" (1st half), we hold YES at 49\u00a2.",
+   "Sportsbooks' price for the same outcome, with their margin removed: 52% (Pinnacle counts double; alternate lines used where Kalshi's number differs).",
+   "No stat model for game lines: the bet is that Kalshi is cheaper than the sportsbooks."
+  ],
+  "group": "A \u00b7 game line",
+  "verdict": "Price-shopping bet: same outcome, cheaper on Kalshi than at the books."
+ },
+ "k-kxnfl2htotal-26dec06carmin-22": {
+  "p": 0.5322257038088427,
+  "pModel": 0.5438938625840609,
+  "ev": 0.004732703808842699,
+  "wave": "2026-12-06 1325 BUFNE+CARMIN",
+  "pBook": 0.5438938625840609,
+  "points": [
+   "Kalshi market: \"Over 21.5 points\" (2nd half), we hold YES at 51\u00a2.",
+   "Sportsbooks' price for the same outcome, with their margin removed: 54% (Pinnacle counts double; alternate lines used where Kalshi's number differs).",
+   "No stat model for game lines: the bet is that Kalshi is cheaper than the sportsbooks."
+  ],
+  "group": "A \u00b7 game line",
+  "verdict": "Price-shopping bet: same outcome, cheaper on Kalshi than at the books."
  }
 }
