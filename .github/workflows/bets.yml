@@ -26,6 +26,7 @@ jobs:
           echo "using $PY"
           [ -x "$HOME/.nfai-venv/bin/python" ] || "$PY" -m venv "$HOME/.nfai-venv"
           echo "$HOME/.nfai-venv/bin" >> "$GITHUB_PATH"
-          "$HOME/.nfai-venv/bin/pip" install -q -r requirements.txt
+          "$HOME/.nfai-venv/bin/python" -m pip install -q --upgrade pip
+          "$HOME/.nfai-venv/bin/python" -m pip install -q --only-binary=:all: -r requirements.txt
       - name: Today's Kalshi fills (read-only)
         run: python scripts/fills_today.py
