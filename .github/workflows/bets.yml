@@ -9,7 +9,7 @@ on:
 
 jobs:
   preview:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, macOS]
     timeout-minutes: 30
     env:
       ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
@@ -17,10 +17,15 @@ jobs:
       KALSHI_PRIVATE_KEY: ${{ secrets.KALSHI_PRIVATE_KEY }}
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-          cache: pip
-      - run: pip install -q -r requirements.txt
+      - name: Install
+        run: |
+          PY=""
+          for c in python3.13 /usr/local/bin/python3.13 /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 python3.12 python3 python; do
+            if command -v "$c" >/dev/null 2>&1 && "$c" -c 'import sys; sys.exit(sys.version_info < (3, 10))'; then PY="$c"; break; fi
+          done
+          echo "using $PY"
+          [ -x "$HOME/.nfai-venv/bin/python" ] || "$PY" -m venv "$HOME/.nfai-venv"
+          echo "$HOME/.nfai-venv/bin" >> "$GITHUB_PATH"
+          "$HOME/.nfai-venv/bin/pip" install -q -r requirements.txt
       - name: Today's Kalshi fills (read-only)
         run: python scripts/fills_today.py
