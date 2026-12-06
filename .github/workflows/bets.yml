@@ -144,7 +144,8 @@ jobs:
           [ -n "$PY" ] || { echo "No Python 3.10+ found on this Mac"; exit 1; }
           [ -x "$HOME/.nfai-venv/bin/python" ] || "$PY" -m venv "$HOME/.nfai-venv"
           echo "$HOME/.nfai-venv/bin" >> "$GITHUB_PATH"
-          "$HOME/.nfai-venv/bin/pip" install -q -r requirements.txt
+          "$HOME/.nfai-venv/bin/python" -m pip install -q --upgrade pip
+          "$HOME/.nfai-venv/bin/python" -m pip install -q --only-binary=:all: -r requirements.txt
           "$HOME/.nfai-venv/bin/python" --version
 
       - name: Self-test the keys (manual runs only)
