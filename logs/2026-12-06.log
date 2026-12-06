@@ -1,0 +1,49 @@
+09:26:03 === cloud LIVE 2026-12-06: 2026-12-06 1000 CINCLE+DETATL+GBNO+JACCHI+LACTB+SFNYG+WASTEN ===
+09:26:03 sleeping 19 min until 2026-12-06 1000 CINCLE+DETATL+GBNO+JACCHI+LACTB+SFNYG+WASTEN
+09:45:00 --- 2026-12-06 1000 CINCLE+DETATL+GBNO+JACCHI+LACTB+SFNYG+WASTEN ---
+09:45:01 cash $1,966.98, account $1,966.98, wave bankroll $1,573.59 (sun_early)
+09:45:17   skip 26DEC06CINCLE: ('Shedeur Sanders', 'depth chart', 'role changed: QB2 two weeks ago, QB1 now')
+09:45:17   skip 26DEC06CINCLE: ('Denzel Boston', 'receiving_yards', 42.0, np.float64(27.8))
+09:45:17   skip 26DEC06CINCLE: ('Quinshon Judkins', 'carries', 11.0, np.float64(14.0))
+09:45:17   skip 26DEC06CINCLE: ('Dohnte Meyers', 'depth chart', 'role changed: WR3 two weeks ago, WR5 now')
+09:45:17   skip 26DEC06CINCLE: ('Andrei Iosivas', 'depth chart', 'role changed: WR6 two weeks ago, WR3 now')
+09:45:34   skip 26DEC06DETATL: ('Drake London', 'receptions', 7.0, np.float64(5.6))
+09:45:34   skip 26DEC06DETATL: ('Michael Penix Jr.', 'attempts', 36.0, np.float64(31.6))
+09:45:34   skip 26DEC06DETATL: ('Jahmyr Gibbs', 'carries', 26.0, np.float64(20.6))
+09:45:34   skip 26DEC06DETATL: ('Jahmyr Gibbs', 'rushing_yards', 140.8, np.float64(104.0))
+09:45:47   skip 26DEC06GBNO: ('Spencer Rattler', 'depth chart', 'not the starting QB (QB2)')
+09:45:47   skip 26DEC06GBNO: ('Chris Olave', 'receiving_yards', 81.9, np.float64(63.6))
+09:45:47   skip 26DEC06GBNO: ('Chris Olave', 'receptions', 7.0, np.float64(5.4))
+09:45:47   skip 26DEC06GBNO: ('Devaughn Vele', 'receptions', 4.0, np.float64(2.8))
+09:45:47   skip 26DEC06GBNO: ('Josh Jacobs', 'rushing_yards', 40.0, np.float64(56.5))
+09:46:03   skip 26DEC06JACCHI: ("D'Andre Swift", 'carries', 16.0, np.float64(12.2))
+09:46:18   skip 26DEC06LACTB: ('Ted Hurst III', 'depth chart', 'role changed: WR4 two weeks ago, WR3 now')
+09:46:18   skip 26DEC06LACTB: ('Justin Herbert', 'attempts', 32.0, np.float64(27.3))
+09:46:18   skip 26DEC06LACTB: ('Justin Herbert', 'completions', 20.0, np.float64(16.9))
+09:46:18   skip 26DEC06LACTB: ("Tre' Harris", 'receiving_yards', 49.0, np.float64(32.4))
+09:46:18   skip 26DEC06LACTB: ("Tre' Harris", 'receptions', 4.0, np.float64(2.9))
+09:46:32   skip 26DEC06SFNYG: ('Gregory Desrosiers', 'depth chart', 'not on the current depth chart')
+09:46:32   skip 26DEC06SFNYG: ('J.J. McCarthy', 'attempts', 37.0, np.float64(31.4))
+09:46:32   skip 26DEC06SFNYG: ('J.J. McCarthy', 'completions', 23.0, np.float64(17.9))
+09:46:32   skip 26DEC06SFNYG: ('Malachi Fields', 'receiving_yards', 55.2, np.float64(43.2))
+09:46:32   skip 26DEC06SFNYG: ('Malik Nabers', 'receiving_yards', 70.4, np.float64(56.0))
+09:46:32   skip 26DEC06SFNYG: ('Malik Nabers', 'receptions', 6.0, np.float64(4.8))
+09:46:32   skip 26DEC06SFNYG: ('Christian McCaffrey', 'receptions', 3.0, np.float64(4.0))
+09:46:45   skip 26DEC06WASTEN: ('Calvin Ridley', 'depth chart', 'role changed: WR5 two weeks ago, WR3 now')
+09:46:45   skip 26DEC06WASTEN: ('Cam Ward', 'completions', 22.0, np.float64(18.9))
+09:46:45   skip 26DEC06WASTEN: ('Tony Pollard', 'carries', 15.0, np.float64(20.4))
+09:46:45   skip 26DEC06WASTEN: ('Tony Pollard', 'rushing_yards', 57.0, np.float64(80.9))
+09:46:45   skip 26DEC06WASTEN: ('Rachaad White', 'depth chart', 'role changed: RB1 two weeks ago, RB3 now')
+09:46:45   skip 26DEC06WASTEN: ('Jacory Croskey-Merritt', 'depth chart', 'role changed: RB4 two weeks ago, RB1 now')
+09:46:45   skip 26DEC06WASTEN: ('Chig Okonkwo', 'receptions', 5.0, np.float64(3.9))
+09:46:45   skip 26DEC06WASTEN: ('Jayden Daniels', 'attempts', 33.0, np.float64(28.1))
+09:46:45   skip 26DEC06WASTEN: ('Jayden Daniels', 'completions', 21.0, np.float64(17.7))
+09:46:45   skip 26DEC06WASTEN: ('Jayden Daniels', 'passing_yards', 254.0, np.float64(187.8))
+09:46:45 4196 priced sides (4174 with sportsbook lines) -> 5 singles ($1,528), parlays $0
+09:46:45   FAILED Cam Ward attempts over 28.5: POST /portfolio/events/orders -> 403: {"error":{"code":"Trading_is_not_currently_allowed_in_Washington_on_markets_in_Sports,_Elections,_Politics,_Culture,_Tech_and_Science,_and_Mentions.","message":"Trading is not currently allowed in Washington on markets in Sports, Elections, Politics, Culture, Tech and Science, and Mentions."}}
+09:46:45   FAILED Kyle Monangai rushing_yards over 24.5: POST /portfolio/events/orders -> 403: {"error":{"code":"Trading_is_not_currently_allowed_in_Washington_on_markets_in_Sports,_Elections,_Politics,_Culture,_Tech_and_Science,_and_Mentions.","message":"Trading is not currently allowed in Washington on markets in Sports, Elections, Politics, Culture, Tech and Science, and Mentions."}}
+09:46:45   FAILED Isaiah Likely receptions over 3.5: POST /portfolio/events/orders -> 403: {"error":{"code":"Trading_is_not_currently_allowed_in_Washington_on_markets_in_Sports,_Elections,_Politics,_Culture,_Tech_and_Science,_and_Mentions.","message":"Trading is not currently allowed in Washington on markets in Sports, Elections, Politics, Culture, Tech and Science, and Mentions."}}
+09:46:46   FAILED 1H Over 17.5 points YES: POST /portfolio/events/orders -> 403: {"error":{"code":"Trading_is_not_currently_allowed_in_Washington_on_markets_in_Sports,_Elections,_Politics,_Culture,_Tech_and_Science,_and_Mentions.","message":"Trading is not currently allowed in Washington on markets in Sports, Elections, Politics, Culture, Tech and Science, and Mentions."}}
+09:46:46   FAILED 3Q Detroit wins by over 1.5 points NO: POST /portfolio/events/orders -> 403: {"error":{"code":"Trading_is_not_currently_allowed_in_Washington_on_markets_in_Sports,_Elections,_Politics,_Culture,_Tech_and_Science,_and_Mentions.","message":"Trading is not currently allowed in Washington on markets in Sports, Elections, Politics, Culture, Tech and Science, and Mentions."}}
+09:46:51 2026-12-06 1000 CINCLE+DETATL+GBNO+JACCHI+LACTB+SFNYG+WASTEN: placed 5 singles; cash now $1,967
+09:46:53 2026-12-06 1000 CINCLE+DETATL+GBNO+JACCHI+LACTB+SFNYG+WASTEN: top-ups finished (earlier games settled); $0 bet in all
