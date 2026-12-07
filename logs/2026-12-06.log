@@ -91,3 +91,26 @@
 13:15:51   placed 2H Over 21.5 points YES YES 279 @ 0.51 ($142) -> filled 279/279
 13:15:54 2026-12-06 1325 BUFNE+CARMIN: placed 3 singles; cash now $494
 13:15:56 emailed: NFAI bets placed: 2026-12-06 1325 BUFNE+CARMIN (3 bets, $475.75)
+16:26:15 === cloud LIVE 2026-12-06: 2026-12-06 1720 HOUPIT ===
+16:26:20 sleeping 19 min until 2026-12-06 1720 HOUPIT
+16:45:00 --- 2026-12-06 1720 HOUPIT ---
+16:45:02 cash $3,328.51, account $3,328.51, wave bankroll $3,328.51 (all_cash)
+16:45:34   skip 26DEC06HOUPIT: ('Darnell Washington', 'depth chart', 'role changed: TE1 two weeks ago, TE2 now')
+16:45:34   skip 26DEC06HOUPIT: ('Michael Pittman Jr.', 'depth chart', 'role changed: WR5 two weeks ago, WR2 now')
+16:45:34   skip 26DEC06HOUPIT: ('Pat Freiermuth', 'depth chart', 'role changed: TE2 two weeks ago, TE1 now')
+16:45:34   skip 26DEC06HOUPIT: ('Mason Rudolph', 'depth chart', 'role changed: QB2 two weeks ago, QB1 now')
+16:45:34   skip 26DEC06HOUPIT: ('Jaylen Warren', 'carries', 10.0, np.float64(16.6))
+16:45:34   skip 26DEC06HOUPIT: ('Jaylen Warren', 'rushing_yards', 45.4, np.float64(62.2))
+16:45:34   skip 26DEC06HOUPIT: ('Marvin Harrison Jr.', 'depth chart', 'role changed: WR4 two weeks ago, WR3 now')
+16:45:34   skip 26DEC06HOUPIT: ('Tank Dell', 'depth chart', 'role changed: WR3 two weeks ago, WR5 now')
+16:45:34   skip 26DEC06HOUPIT: ('Woody Marks', 'carries', 12.0, np.float64(7.8))
+16:45:34   skip 26DEC06HOUPIT: ('Woody Marks', 'rr_yards', 52.1, np.float64(39.9))
+16:45:34   skip 26DEC06HOUPIT: ('Woody Marks', 'rushing_yards', 37.1, np.float64(25.0))
+16:45:34 582 priced sides (582 with sportsbook lines) -> 4 singles ($1,615), parlays $0
+16:45:34   placed C.J. Stroud rushing_yards under 19.5 NO 718 @ 0.68 ($488) -> partial 116/718
+16:45:34   placed Game Pittsburgh wins by over 2.5 points NO NO 822 @ 0.59 ($485) -> filled 822/822
+16:45:34   placed 2H Over 17.5 points YES YES 964 @ 0.50 ($482) -> filled 964/964
+16:45:34   placed David Montgomery rushing_yards under 39.5 NO 327 @ 0.49 ($160) -> partial 88/327
+16:45:39 2026-12-06 1720 HOUPIT: placed 4 singles; cash now $2,206
+16:45:41 2026-12-06 1720 HOUPIT: top-ups finished (earlier games settled); $1,615 bet in all
+16:45:42 emailed: NFAI bets placed: 2026-12-06 1720 HOUPIT (4 bets, $1,615.45)
