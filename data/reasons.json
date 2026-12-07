@@ -2784,5 +2784,114 @@
   ],
   "group": "A \u00b7 game line",
   "verdict": "Price-shopping bet: same outcome, cheaper on Kalshi than at the books."
+ },
+ "k-kxnflrshyds-26dec06houpit-houcstroud7-20-no": {
+  "p": 0.694935295297787,
+  "pModel": 0.7119835432493573,
+  "ev": -0.0002967047022130794,
+  "wave": "2026-12-06 1720 HOUPIT",
+  "pBook": 0.693656111264892,
+  "points": [
+   "Model projects 12 rushing yards (80% range -0\u201331) vs the line of 19.5: 71% for the under.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 12.5; converted to Kalshi's line that's 69% for this side, vs a price of 68\u00a2.",
+   "Last 5 games: 4, 20, 20, 27, 27. This side would have won 1 of 5.",
+   "Usage over the last 4 games: 36 pass attempts a game (QB).",
+   "HOU is a 2.5-point favorite vs PIT (total 36.5). PIT's defense ranks #9 vs the pass and #3 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "L \u00b7 loosened rule",
+  "verdict": "No bet passed the strict rule for this wave; this was the closest the sportsbooks came to backing one."
+ },
+ "k-kxnflspread-26dec06houpit-pit3-no": {
+  "p": 0.6036644869600406,
+  "pModel": 0.611663552800058,
+  "ev": -0.00326851303995937,
+  "wave": "2026-12-06 1720 HOUPIT",
+  "pBook": 0.610677216520364,
+  "points": [
+   "Kalshi market: \"Pittsburgh wins by over 2.5 points\" (game), we hold NO at 59\u00a2.",
+   "Sportsbooks' price for the same outcome, with their margin removed: 61% (Pinnacle counts double; alternate lines used where Kalshi's number differs).",
+   "No stat model for game lines: the bet is that Kalshi is cheaper than the sportsbooks."
+  ],
+  "group": "A \u00b7 game line",
+  "verdict": "Price-shopping bet: same outcome, cheaper on Kalshi than at the books."
+ },
+ "k-kxnfl2htotal-26dec06houpit-18": {
+  "p": 0.5126129662630576,
+  "pModel": 0.5201613803757967,
+  "ev": -0.004887033736942367,
+  "wave": "2026-12-06 1720 HOUPIT",
+  "pBook": 0.5130879939920656,
+  "points": [
+   "Kalshi market: \"Over 17.5 points\" (2nd half), we hold YES at 50\u00a2.",
+   "Sportsbooks' price for the same outcome, with their margin removed: 51% (Pinnacle counts double; alternate lines used where Kalshi's number differs).",
+   "No stat model for game lines: the bet is that Kalshi is cheaper than the sportsbooks."
+  ],
+  "group": "A \u00b7 game line",
+  "verdict": "Price-shopping bet: same outcome, cheaper on Kalshi than at the books."
+ },
+ "k-kxnflrshyds-26dec06houpit-houdmontgomery32-40-no": {
+  "p": 0.5168142746610871,
+  "pModel": 0.6324049072046865,
+  "ev": 0.0093212746610871,
+  "wave": "2026-12-06 1720 HOUPIT",
+  "pBook": 0.49251297947529193,
+  "points": [
+   "Model projects 33 rushing yards (80% range 7\u201372) vs the line of 39.5: 61% for the under.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 39.5, 40.5; converted to Kalshi's line that's 49% for this side, vs a price of 49\u00a2.",
+   "Last 5 games: 33, 24, 11, 107, 35. This side would have won 4 of 5.",
+   "Usage over the last 4 games: 15 touches a game (RB).",
+   "HOU is a 2.5-point favorite vs PIT (total 36.5). PIT's defense ranks #9 vs the pass and #3 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "L \u00b7 loosened rule",
+  "verdict": "No bet passed the strict rule for this wave; this was the closest the sportsbooks came to backing one."
+ },
+ "k-kxnflrecyds-26dec06houpit-houtdell1-25": {
+  "p": 0.5256437033572727,
+  "pModel": 0.5517078669206855,
+  "ev": -0.00541714201954412,
+  "wave": "Other bot",
+  "pBook": 0.5082675943149975,
+  "points": [
+   "Model projects 30 receiving yards (80% range 0\u201386) vs the line of 24.5: 55% for the over.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 24.5, 25.5, 30.5; converted to Kalshi's line that's 51% for this side, vs a price of 51\u00a2.",
+   "Last 5 games: 43, 105, 21, 27, 64. This side would have won 4 of 5.",
+   "Usage over the last 4 games: 5.8 targets a game (WR).",
+   "HOU is a 2.5-point favorite vs PIT (total 36.5). PIT's defense ranks #9 vs the pass and #3 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "Other bot",
+  "verdict": "Placed by your other bot. Break-even after fees is 53%. Our model rate it above that; the sportsbooks don't, so it's a judgment call."
+ },
+ "k-kxnflrecyds-26dec06houpit-pitdmetcalf4-30": {
+  "p": 0.5528548379002431,
+  "pModel": 0.5817120899269308,
+  "ev": -0.0045331620997568906,
+  "wave": "Other bot",
+  "pBook": 0.5336166698824513,
+  "points": [
+   "Model projects 38 receiving yards (80% range 4\u201397) vs the line of 29.5: 58% for the over.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 31.5, 32.5; converted to Kalshi's line that's 53% for this side, vs a price of 54\u00a2.",
+   "Last 5 games: 56, 4, 54, 2, 36. This side would have won 3 of 5.",
+   "Usage over the last 4 games: 5.0 targets a game (WR).",
+   "PIT is a 2.5-point underdog vs HOU (total 36.5). HOU's defense ranks #14 vs the pass and #11 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "Other bot",
+  "verdict": "Placed by your other bot. Break-even after fees is 56%. Our model rate it above that; the sportsbooks don't, so it's a judgment call."
+ },
+ "k-kxnflrecyds-26dec06houpit-pitdmetcalf4-70": {
+  "p": 0.32305833242021664,
+  "pModel": 0.2410194947335124,
+  "ev": -0.2640986675797833,
+  "wave": "Manual (in-game)",
+  "pBook": 0.3777508908780195,
+  "points": [
+   "Model projects 38 receiving yards (80% range 4\u201397) vs the line of 69.5: 24% for the over.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 32.5, 69.5, 70.5; converted to Kalshi's line that's 38% for this side, vs a price of 57\u00a2.",
+   "Last 5 games: 56, 4, 54, 2, 36. This side would have won 0 of 5.",
+   "Usage over the last 4 games: 5.0 targets a game (WR).",
+   "PIT is a 2.5-point underdog vs HOU (total 36.5). HOU's defense ranks #14 vs the pass and #11 vs the run by EPA allowed (1 = best).",
+   "Placed mid-game: the model and book numbers above are pregame, so they ignore what had already happened; the live Kalshi price is the better guide."
+  ],
+  "group": "Your in-game bet",
+  "verdict": "You placed this during the game. Break-even after fees is 59% (pregame read). Neither our model nor the sportsbooks get there; our numbers don't support this one."
  }
 }
