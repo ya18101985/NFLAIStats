@@ -98,6 +98,9 @@ on:
       selftest:
         description: "Check the keys and send a test email first (true/false)"
         default: "true"
+      bet_now:
+        description: "One-off: bet the next wave now instead of waiting for its bet time (true/false)"
+        default: "false"
 
 concurrency:
   group: bets          # never two runs at once (a queued run waits, then finds the wave done)
@@ -117,6 +120,7 @@ jobs:
       KALSHI_PRIVATE_KEY: ${{ secrets.KALSHI_PRIVATE_KEY }}
       ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
       NFAI_MAIL_KEY: ${{ secrets.NFAI_MAIL_KEY }}
+      NFAI_BET_NOW: ${{ inputs.bet_now == 'true' && '1' || '' }}
     steps:
       - name: Check the Kalshi key is set
         id: keys

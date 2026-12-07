@@ -75,7 +75,9 @@ def main():
     more = False
     for w in due:
         wait = (w["bet_at"] - dt.datetime.now(dt.timezone.utc)).total_seconds()
-        if wait > 0 and not a.now:
+        if wait > 0 and os.environ.get("NFAI_BET_NOW") == "1":
+            log(f"betting now, {wait / 60:.0f} min before the usual bet time (one-off manual run)")
+        elif wait > 0 and not a.now:
             log(f"sleeping {wait / 60:.0f} min until {w['name']}")
             time.sleep(wait)
         log(f"--- {w['name']} ---")
