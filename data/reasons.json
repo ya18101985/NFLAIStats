@@ -2893,5 +2893,181 @@
   ],
   "group": "Your in-game bet",
   "verdict": "You placed this during the game. Break-even after fees is 59% (pregame read). Neither our model nor the sportsbooks get there; our numbers don't support this one."
+ },
+ "k-kxnfl2qtotal-26dec07dalsea-15-no": {
+  "p": 0.49971220159151186,
+  "pModel": 0.5145888594164456,
+  "ev": 0.012275201591511888,
+  "wave": "2026-12-07 1715 DALSEA",
+  "pBook": 0.5145888594164456,
+  "points": [
+   "Kalshi market: \"Over 14.5 points\" (2nd quarter), we hold NO at 47\u00a2.",
+   "Sportsbooks' price for the same outcome, with their margin removed: 51% (Pinnacle counts double; alternate lines used where Kalshi's number differs).",
+   "No stat model for game lines: the bet is that Kalshi is cheaper than the sportsbooks."
+  ],
+  "group": "A \u00b7 game line",
+  "verdict": "Price-shopping bet: same outcome, cheaper on Kalshi than at the books."
+ },
+ "k-kxnflpassatt-26dec07dalsea-daldprescott4-37": {
+  "p": 0.5228797519242363,
+  "pModel": 0.6229624231669344,
+  "ev": 0.01538675192423631,
+  "wave": "2026-12-07 1715 DALSEA",
+  "pBook": 0.5064610594043938,
+  "points": [
+   "Model projects 40 pass attempts (80% range 29\u201351) vs the line of 36.5: 61% for the over.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 36.5; converted to Kalshi's line that's 51% for this side, vs a price of 49\u00a2.",
+   "Last 5 games: 29, 34, 51, 33, 28. This side would have won 1 of 5.",
+   "Usage over the last 4 games: 36 pass attempts a game (QB).",
+   "DAL is a 6-point underdog vs SEA (total 51.5). SEA's defense ranks #4 vs the pass and #4 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "L \u00b7 loosened rule",
+  "verdict": "No bet passed the strict rule for this wave; this was the closest the sportsbooks came to backing one."
+ },
+ "k-kxnflrecyds-26dec07dalsea-seajsmithnjigba11-120": {
+  "p": 0.4877395624379476,
+  "pModel": 0.543733670960121,
+  "ev": 0.000302562437947608,
+  "wave": "2026-12-07 1715 DALSEA",
+  "pBook": 0.47078316147187715,
+  "points": [
+   "Model projects 127 receiving yards (80% range 52\u2013234) vs the line of 119.5: 53% for the over.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 112.5, 113.5, 114.5; converted to Kalshi's line that's 47% for this side, vs a price of 47\u00a2.",
+   "Last 5 games: 150, 118, 51, 171, 138. This side would have won 3 of 5.",
+   "Usage over the last 4 games: 9.8 targets a game (WR).",
+   "SEA is a 6-point favorite vs DAL (total 51.5). DAL's defense ranks #30 vs the pass and #32 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "L \u00b7 loosened rule",
+  "verdict": "No bet passed the strict rule for this wave; this was the closest the sportsbooks came to backing one."
+ },
+ "k-kxnflrshyds-26dec07dalsea-seazcharbonnet26-60": {
+  "p": 0.701570052730093,
+  "pModel": 0.7406510003821578,
+  "ev": -0.0034029472699069648,
+  "wave": "2026-12-07 1715 DALSEA",
+  "pBook": 0.688583982976943,
+  "points": [
+   "Model projects 79 rushing yards (80% range 37\u2013139) vs the line of 59.5: 67% for the over.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 75.5, 77.5, 78.5; converted to Kalshi's line that's 69% for this side, vs a price of 69\u00a2.",
+   "Last 4 games: 23, 77, 94, 58. This side would have won 2 of 4.",
+   "Usage over the last 4 games: 16 touches a game (RB).",
+   "SEA is a 6-point favorite vs DAL (total 51.5). DAL's defense ranks #30 vs the pass and #32 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "L \u00b7 loosened rule",
+  "verdict": "No bet passed the strict rule for this wave; this was the closest the sportsbooks came to backing one."
+ },
+ "k-kxnflrecyds-26dec07dalsea-seathorton15-10": {
+  "p": 0.5101906580657888,
+  "pModel": 0.596381155799827,
+  "ev": 0.042865658065788764,
+  "wave": "Other bot",
+  "pBook": 0.4527303262430967,
+  "points": [
+   "Model projects 17 receiving yards (80% range 0\u201363) vs the line of 9.5: 60% for the over.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 6.5, 7.5; converted to Kalshi's line that's 45% for this side, vs a price of 45\u00a2.",
+   "Last 5 games: 6, 13, 0, 26, 22. This side would have won 3 of 5.",
+   "Usage over the last 4 games: 3.8 targets a game (WR).",
+   "SEA is a 6-point favorite vs DAL (total 51.5). DAL's defense ranks #30 vs the pass and #32 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "Other bot",
+  "verdict": "Placed by your other bot. Break-even after fees is 47%. Our model rate it above that; the sportsbooks don't, so it's a judgment call."
+ },
+ "k-kxmvecrosscategory-s2026unsbmaivtbqbepkf-yd4gpwesk": {
+  "p": 0.21586181258484016,
+  "pModel": 0.4764,
+  "ev": 0.15828593258484017,
+  "wave": "Other bot",
+  "pBook": 0.042169687641400284,
+  "points": [
+   "Tory Horton 2+ catches: model 50%, books 29%",
+   "Tory Horton 10+ receiving yards: model 60%, books 45%",
+   "Emanuel Wilson 6+ carries: model 99%, books 52%",
+   "Emanuel Wilson 15+ rushing yards: model 98%, books 63%",
+   "All legs together: model 48% (players on the same team simulated together); books, treating legs as independent, 4%.",
+   "Bought at 5\u00a2 from a market maker, after kickoff (one-time exception to the pregame rule)."
+  ],
+  "group": "Other bot",
+  "verdict": "Placed by your other bot. Break-even after fees is 6%. Our model rate it above that; the sportsbooks don't, so it's a judgment call."
+ },
+ "k-kxmvecrosscategory-s2026ara3k6bak35dhdmy-trh5kbtom": {
+  "p": 0.01958113132478441,
+  "pModel": 0.03685,
+  "ev": -0.024171198675215593,
+  "wave": "Other bot",
+  "pBook": 0.008068552207974011,
+  "points": [
+   "Dak Prescott 225+ passing yards: model 57%, books 65%",
+   "Sam Darnold 225+ passing yards: model 51%, books 61%",
+   "CeeDee Lamb 5+ catches: model 83%, books 79%",
+   "AJ Barner 2+ catches: model 75%, books 78%",
+   "Cooper Kupp 2+ catches: model 61%, books 67%",
+   "Jaxon Smith-Njigba 7+ catches: model 67%, books 64%",
+   "Tory Horton 1+ catches: model 74%, books 61%",
+   "Zach Charbonnet 2+ catches: model 48%, books 59%",
+   "Ryan Flournoy 15+ receiving yards: model 61%, books 67%",
+   "AJ Barner 15+ receiving yards: model 66%, books 68%",
+   "Jaxon Smith-Njigba 70+ receiving yards: model 80%, books 78%",
+   "Zach Charbonnet 10+ receiving yards: model 47%, books 59%",
+   "All legs together: model 4% (players on the same team simulated together); books, treating legs as independent, 1%.",
+   "Bought at 4\u00a2 from a market maker, after kickoff (one-time exception to the pregame rule)."
+  ],
+  "group": "Other bot",
+  "verdict": "Placed by your other bot. Break-even after fees is 4%. Neither our model nor the sportsbooks get there; our numbers don't support this one."
+ },
+ "k-kxmvecrosscategory-s2026ejxr4sttd3e26vgj-nslk4ngmu": {
+  "p": 0.5581552226295925,
+  "pModel": 0.97325,
+  "ev": 0.12009209262959251,
+  "wave": "Other bot",
+  "pBook": 0.28142537104932086,
+  "points": [
+   "Emanuel Wilson 6+ carries: model 99%, books 53%",
+   "Emanuel Wilson 20+ rushing yards: model 96%, books 53%",
+   "All legs together: model 97% (players on the same team simulated together); books, treating legs as independent, 28%.",
+   "Bought at 42\u00a2 from a market maker, after kickoff (one-time exception to the pregame rule)."
+  ],
+  "group": "Other bot",
+  "verdict": "Placed by your other bot. Break-even after fees is 44%. Our model rate it above that; the sportsbooks don't, so it's a judgment call."
+ },
+ "k-kxnflrecyds-26dec07dalsea-seajsmithnjigba11-90": {
+  "p": 0.5397618318759151,
+  "pModel": 0.6891252001697578,
+  "ev": 0.012268831875915077,
+  "wave": "Manual (in-game)",
+  "pBook": 0.44018625301335335,
+  "points": [
+   "Model projects 127 receiving yards (80% range 52\u2013234) vs the line of 89.5: 69% for the over.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 80.5, 81.5, 83.5; converted to Kalshi's line that's 44% for this side, vs a price of 51\u00a2.",
+   "Last 5 games: 150, 118, 51, 171, 138. This side would have won 4 of 5.",
+   "Usage over the last 4 games: 9.8 targets a game (WR).",
+   "SEA is a 6-point favorite vs DAL (total 51.5). DAL's defense ranks #30 vs the pass and #32 vs the run by EPA allowed (1 = best).",
+   "Placed mid-game: the model and book numbers above are pregame, so they ignore what had already happened; the live Kalshi price is the better guide."
+  ],
+  "group": "Your in-game bet",
+  "verdict": "You placed this during the game. Break-even after fees is 53% (pregame read). Our model rate it above that; the sportsbooks don't, so it's a judgment call."
+ },
+ "k-kxnfltd-26dec07dalsea-seaabarner88-2": {
+  "p": null,
+  "pModel": null,
+  "ev": null,
+  "wave": "Manual (in-game)",
+  "pBook": null,
+  "points": [
+   "Placed mid-game: the model and book numbers above are pregame, so they ignore what had already happened; the live Kalshi price is the better guide."
+  ],
+  "group": "Your in-game bet",
+  "verdict": "You placed this during the game. Our model has no read on this market."
+ },
+ "k-kxnfltd-26dec07dalsea-seaabarner88-3": {
+  "p": null,
+  "pModel": null,
+  "ev": null,
+  "wave": "Manual (in-game)",
+  "pBook": null,
+  "points": [
+   "Placed mid-game: the model and book numbers above are pregame, so they ignore what had already happened; the live Kalshi price is the better guide."
+  ],
+  "group": "Your in-game bet",
+  "verdict": "You placed this during the game. Our model has no read on this market."
  }
 }
