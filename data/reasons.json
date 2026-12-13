@@ -3127,5 +3127,127 @@
   ],
   "group": "A \u00b7 game line",
   "verdict": "Price-shopping bet: same outcome, cheaper on Kalshi than at the books."
+ },
+ "k-kxnflrshyds-26dec13nocar-noaestime30-30": {
+  "p": 0.6086189066109596,
+  "pModel": 0.6969612459376548,
+  "ev": 0.021461906610959678,
+  "wave": "2026-12-13 1000 ATLCLE+CHIMIA+DENNYJ+HOUWAS+INDPHI+KCCIN+NOCAR+TBBAL+TENDET",
+  "pBook": 0.5952265355185424,
+  "points": [
+   "Model projects 39 rushing yards (80% range 12\u201382) vs the line of 29.5: 63% for the over.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 33.5, 34.5, 35.5; converted to Kalshi's line that's 60% for this side, vs a price of 57\u00a2.",
+   "Last 4 games: 72, 6, 21, 106. This side would have won 2 of 4.",
+   "Usage over the last 4 games: 12 touches a game (RB).",
+   "NO is a 6-point underdog vs CAR (total 45.5). CAR's defense ranks #17 vs the pass and #29 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "A \u00b7 books back it",
+  "verdict": "Both the sportsbooks and the model rate this side above Kalshi's price."
+ },
+ "k-kxnflpassyds-26dec13dennyj-denbnix10-225-no": {
+  "p": 0.6283704572313518,
+  "pModel": 0.7433052247748781,
+  "ev": 0.021437457231351792,
+  "wave": "2026-12-13 1000 ATLCLE+CHIMIA+DENNYJ+HOUWAS+INDPHI+KCCIN+NOCAR+TBBAL+TENDET",
+  "pBook": 0.6091904246127975,
+  "points": [
+   "Model projects 180 passing yards (80% range 111\u2013264) vs the line of 224.5: 75% for the under.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 205.5, 207.5; converted to Kalshi's line that's 61% for this side, vs a price of 59\u00a2.",
+   "Last 5 games: 222, 237, 225, 169, 258. This side would have won 2 of 5.",
+   "Usage over the last 4 games: 35 pass attempts a game (QB).",
+   "DEN is a 3-point favorite vs NYJ (total 43.5). NYJ's defense ranks #25 vs the pass and #25 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "A \u00b7 books back it",
+  "verdict": "Both the sportsbooks and the model rate this side above Kalshi's price."
+ },
+ "k-kxnflrshyds-26dec13dennyj-nyjballen0-40": {
+  "p": 0.5543881892316757,
+  "pModel": 0.6268449672672173,
+  "ev": 0.016916189231675635,
+  "wave": "2026-12-13 1000 ATLCLE+CHIMIA+DENNYJ+HOUWAS+INDPHI+KCCIN+NOCAR+TBBAL+TENDET",
+  "pBook": 0.5515703082639469,
+  "points": [
+   "Model projects 50 rushing yards (80% range 19\u201398) vs the line of 39.5: 63% for the over.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 41.5, 43.5; converted to Kalshi's line that's 55% for this side, vs a price of 52\u00a2.",
+   "Last 5 games: 147, 33, 40, 75, 54. This side would have won 4 of 5.",
+   "Usage over the last 4 games: 12 touches a game (RB).",
+   "NYJ is a 3-point underdog vs DEN (total 43.5). DEN's defense ranks #12 vs the pass and #12 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "A \u00b7 books back it",
+  "verdict": "Both the sportsbooks and the model rate this side above Kalshi's price."
+ },
+ "k-kxnflpasscomp-26dec13chimia-miakmccord14-17": {
+  "p": 0.5622554207838042,
+  "pModel": 0.6426157005250374,
+  "ev": 0.014818420783804166,
+  "wave": "2026-12-13 1000 ATLCLE+CHIMIA+DENNYJ+HOUWAS+INDPHI+KCCIN+NOCAR+TBBAL+TENDET",
+  "pBook": 0.5533491508765571,
+  "points": [
+   "Model projects 19 completions (80% range 13\u201326) vs the line of 16.5: 64% for the over.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 16.5, 17.5; converted to Kalshi's line that's 55% for this side, vs a price of 53\u00a2.",
+   "Last 4 games: 17, 12, 27, 15. This side would have won 2 of 4.",
+   "Usage over the last 4 games: 32 pass attempts a game (QB).",
+   "MIA is a 16.5-point underdog vs CHI (total 39.5). CHI's defense ranks #4 vs the pass and #28 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "A \u00b7 books back it",
+  "verdict": "Both the sportsbooks and the model rate this side above Kalshi's price."
+ },
+ "k-kxnfl1hteamtotal-26dec13kccin-cin11": {
+  "p": 0.5467211052531225,
+  "pModel": 0.5603158646473178,
+  "ev": 0.009249105253122433,
+  "wave": "2026-12-13 1000 ATLCLE+CHIMIA+DENNYJ+HOUWAS+INDPHI+KCCIN+NOCAR+TBBAL+TENDET",
+  "pBook": 0.559876253384358,
+  "points": [
+   "Kalshi market: \"Cincinnati over 10.5 points\" (1st half), we hold YES at 52\u00a2.",
+   "Sportsbooks' price for the same outcome, with their margin removed: 56% (Pinnacle counts double; alternate lines used where Kalshi's number differs).",
+   "No stat model for game lines: the bet is that Kalshi is cheaper than the sportsbooks."
+  ],
+  "group": "A \u00b7 game line",
+  "verdict": "Price-shopping bet: same outcome, cheaper on Kalshi than at the books."
+ },
+ "k-kxnflrshyds-26dec13nocar-carchubbard30-70": {
+  "p": 0.6701706851379986,
+  "pModel": 0.6963352158458289,
+  "ev": 0.004245685137998577,
+  "wave": "2026-12-13 1000 ATLCLE+CHIMIA+DENNYJ+HOUWAS+INDPHI+KCCIN+NOCAR+TBBAL+TENDET",
+  "pBook": 0.6712530880442442,
+  "points": [
+   "Model projects 96 rushing yards (80% range 50\u2013160) vs the line of 69.5: 73% for the over.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 84.5, 85.5; converted to Kalshi's line that's 67% for this side, vs a price of 65\u00a2.",
+   "Last 5 games: 79, 92, 120, 198, 51. This side would have won 4 of 5.",
+   "Usage over the last 4 games: 26 touches a game (RB).",
+   "CAR is a 6-point favorite vs NO (total 45.5). NO's defense ranks #24 vs the pass and #23 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "A \u00b7 books back it",
+  "verdict": "Both the sportsbooks and the model rate this side above Kalshi's price."
+ },
+ "k-kxnfl3qtotal-26dec13tendet-11-no": {
+  "p": 0.5497279792746114,
+  "pModel": 0.5603256846780162,
+  "ev": 0.002290979274611339,
+  "wave": "2026-12-13 1000 ATLCLE+CHIMIA+DENNYJ+HOUWAS+INDPHI+KCCIN+NOCAR+TBBAL+TENDET",
+  "pBook": 0.5603256846780162,
+  "points": [
+   "Kalshi market: \"Over 10.5 points\" (3rd quarter), we hold NO at 53\u00a2.",
+   "Sportsbooks' price for the same outcome, with their margin removed: 56% (Pinnacle counts double; alternate lines used where Kalshi's number differs).",
+   "No stat model for game lines: the bet is that Kalshi is cheaper than the sportsbooks."
+  ],
+  "group": "A \u00b7 game line",
+  "verdict": "Price-shopping bet: same outcome, cheaper on Kalshi than at the books."
+ },
+ "k-kxnfl2hspread-26dec13kccin-kc3-no": {
+  "p": 0.5673366009240599,
+  "pModel": 0.5769094298915142,
+  "ev": 1.1600924059863849e-05,
+  "wave": "2026-12-13 1000 ATLCLE+CHIMIA+DENNYJ+HOUWAS+INDPHI+KCCIN+NOCAR+TBBAL+TENDET",
+  "pBook": 0.5724453998494528,
+  "points": [
+   "Kalshi market: \"Kansas City wins by over 2.5 points\" (2nd half), we hold NO at 55\u00a2.",
+   "Sportsbooks' price for the same outcome, with their margin removed: 57% (Pinnacle counts double; alternate lines used where Kalshi's number differs).",
+   "No stat model for game lines: the bet is that Kalshi is cheaper than the sportsbooks."
+  ],
+  "group": "A \u00b7 game line",
+  "verdict": "Price-shopping bet: same outcome, cheaper on Kalshi than at the books."
  }
 }
