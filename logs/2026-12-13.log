@@ -1,0 +1,51 @@
+09:25:47 === cloud LIVE 2026-12-13: 2026-12-13 1000 ATLCLE+CHIMIA+DENNYJ+HOUWAS+INDPHI+KCCIN+NOCAR+TBBAL+TENDET ===
+09:25:50 sleeping 19 min until 2026-12-13 1000 ATLCLE+CHIMIA+DENNYJ+HOUWAS+INDPHI+KCCIN+NOCAR+TBBAL+TENDET
+09:45:00 --- 2026-12-13 1000 ATLCLE+CHIMIA+DENNYJ+HOUWAS+INDPHI+KCCIN+NOCAR+TBBAL+TENDET ---
+09:45:02 cash $1,138.79, account $1,138.79, wave bankroll $911.03 (sun_early)
+09:45:22   skip 26DEC13ATLCLE: ('Shedeur Sanders', 'depth chart', 'role changed: QB2 two weeks ago, QB1 now')
+09:45:22   skip 26DEC13ATLCLE: ('Harold Fannin Jr.', 'receptions', 5.0, np.float64(3.8))
+09:45:22   skip 26DEC13ATLCLE: ('Zachariah Branch', 'depth chart', 'role changed: WR4 two weeks ago, WR3 now')
+09:45:22   skip 26DEC13ATLCLE: ('Andy Dalton', 'depth chart', 'role changed: QB2 two weeks ago, QB1 now')
+09:45:22   skip 26DEC13ATLCLE: ('Bijan Robinson', 'carries', 18.0, np.float64(21.0))
+09:45:37   skip 26DEC13CHIMIA: ('Kevin Coleman Jr.', 'depth chart', 'role changed: WR4 two weeks ago, WR3 now')
+09:45:37   skip 26DEC13CHIMIA: ('Caleb Douglas', 'receiving_yards', 63.6, np.float64(46.5))
+09:45:37   skip 26DEC13CHIMIA: ('Kyle Monangai', 'rr_yards', 67.9, np.float64(93.8))
+09:45:52   skip 26DEC13DENNYJ: ('Adonai Mitchell', 'receiving_yards', 41.0, np.float64(27.7))
+09:45:52   skip 26DEC13DENNYJ: ('Garrett Wilson', 'receiving_yards', 68.6, np.float64(52.5))
+09:45:52   skip 26DEC13DENNYJ: ('Omar Cooper Jr.', 'receiving_yards', 50.3, np.float64(31.3))
+09:45:52   skip 26DEC13DENNYJ: ('Omar Cooper Jr.', 'receptions', 4.0, np.float64(2.7))
+09:46:06   skip 26DEC13HOUWAS: ('Woody Marks', 'depth chart', 'role changed: RB2 two weeks ago, RB1 now')
+09:46:06   skip 26DEC13HOUWAS: ('Marvin Harrison Jr.', 'depth chart', 'role changed: WR5 two weeks ago, WR3 now')
+09:46:20   skip 26DEC13INDPHI: ('DeVonta Smith', 'receiving_yards', 102.1, np.float64(71.0))
+09:46:20   skip 26DEC13INDPHI: ('DeVonta Smith', 'receptions', 7.0, np.float64(5.3))
+09:46:36   skip 26DEC13KCCIN: ('Chase Brown', 'receptions', 5.0, np.float64(3.7))
+09:46:36   skip 26DEC13KCCIN: ('Joe Burrow', 'completions', 28.0, np.float64(24.9))
+09:46:36   skip 26DEC13KCCIN: ('Emmett Johnson', 'rr_yards', 87.0, np.float64(32.6))
+09:46:36   skip 26DEC13KCCIN: ('Emmett Johnson', 'rushing_yards', 56.0, np.float64(10.2))
+09:46:36   skip 26DEC13KCCIN: ('Kenneth Walker III', 'carries', 22.0, np.float64(18.2))
+09:46:36   skip 26DEC13KCCIN: ('Kenneth Walker III', 'rr_yards', 133.7, np.float64(105.2))
+09:46:36   skip 26DEC13KCCIN: ('Kenneth Walker III', 'rushing_yards', 111.3, np.float64(82.0))
+09:46:52   skip 26DEC13NOCAR: ('Spencer Rattler', 'depth chart', 'not the starting QB (QB2)')
+09:46:52   skip 26DEC13NOCAR: ('Chris Olave', 'receiving_yards', 80.5, np.float64(61.6))
+09:46:52   skip 26DEC13NOCAR: ('Chris Olave', 'receptions', 7.0, np.float64(5.1))
+09:46:52   skip 26DEC13NOCAR: ('Devaughn Vele', 'receiving_yards', 41.8, np.float64(28.6))
+09:46:52   skip 26DEC13NOCAR: ('Devaughn Vele', 'receptions', 4.0, np.float64(2.8))
+09:46:52   skip 26DEC13NOCAR: ('Jordyn Tyson', 'receptions', 5.0, np.float64(3.3))
+09:47:07   skip 26DEC13TBBAL: ('Jacoby Brissett', 'attempts', 28.0, np.float64(34.1))
+09:47:07   skip 26DEC13TBBAL: ('Jacoby Brissett', 'completions', 18.0, np.float64(21.7))
+09:47:07   skip 26DEC13TBBAL: ('Bucky Irving', 'receptions', 2.0, np.float64(3.2))
+09:47:22   skip 26DEC13TENDET: ('Xavier Restrepo', 'depth chart', 'role changed: WR5 two weeks ago, WR3 now')
+09:47:22   skip 26DEC13TENDET: ('Cam Ward', 'attempts', 40.0, np.float64(35.5))
+09:47:22   skip 26DEC13TENDET: ('Cam Ward', 'completions', 26.0, np.float64(22.9))
+09:47:22 5344 priced sides (5344 with sportsbook lines) -> 8 singles ($881), parlays $0
+09:47:23   placed Audric Estime rushing_yards over 29.5 YES 193 @ 0.57 ($110) -> filled 193/193
+09:47:23   placed Bo Nix passing_yards under 224.5 NO 187 @ 0.59 ($110) -> filled 187/187
+09:47:23   placed Braelon Allen rushing_yards over 39.5 YES 211 @ 0.52 ($110) -> filled 211/211
+09:47:23   placed Kyle McCord completions over 16.5 YES 208 @ 0.53 ($110) -> partial 58/208
+09:47:23   placed 1H Cincinnati over 10.5 points YES YES 211 @ 0.52 ($110) -> filled 211/211
+09:47:23   placed Chuba Hubbard rushing_yards over 69.5 YES 171 @ 0.65 ($111) -> filled 171/171
+09:47:23   placed 3Q Over 10.5 points NO NO 208 @ 0.53 ($110) -> filled 208/208
+09:47:24   placed 2H Kansas City wins by over 2.5 points NO NO 200 @ 0.55 ($110) -> filled 200/200
+09:47:29 2026-12-13 1000 ATLCLE+CHIMIA+DENNYJ+HOUWAS+INDPHI+KCCIN+NOCAR+TBBAL+TENDET: placed 8 singles; cash now $312
+09:47:30 2026-12-13 1000 ATLCLE+CHIMIA+DENNYJ+HOUWAS+INDPHI+KCCIN+NOCAR+TBBAL+TENDET: top-ups finished (earlier games settled); $881 bet in all
+09:47:32 emailed: NFAI bets placed: 2026-12-13 1000 ATLCLE+CHIMIA+DENNYJ+HOUWAS+INDPHI+KCCIN+NOCAR+TBBAL+TENDET (8 bets, $881.41)
