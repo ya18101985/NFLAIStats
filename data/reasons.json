@@ -3249,5 +3249,67 @@
   ],
   "group": "A \u00b7 game line",
   "verdict": "Price-shopping bet: same outcome, cheaper on Kalshi than at the books."
+ },
+ "k-kxnflrshyds-26dec17sflac-sfdsamuel19-10": {
+  "p": 0.47364349133770833,
+  "pModel": 0.5554244019326899,
+  "ev": 0.006318491337708315,
+  "wave": "2026-12-17 1715 SFLAC",
+  "pBook": 0.45682143040526857,
+  "points": [
+   "Model projects 14 rushing yards (80% range 0\u201344) vs the line of 9.5: 59% for the over.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 7.5, 8.5; converted to Kalshi's line that's 46% for this side, vs a price of 45\u00a2.",
+   "Last 5 games: 4, 78, 27, 22, 2. This side would have won 3 of 5.",
+   "Usage over the last 4 games: 5.8 targets a game (WR).",
+   "SF is a 9.5-point favorite vs LAC (total 50.5). LAC's defense ranks #25 vs the pass and #23 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "L \u00b7 loosened rule",
+  "verdict": "No bet passed the strict rule for this wave; this was the closest the sportsbooks came to backing one."
+ },
+ "k-kxnflrshyds-26dec17sflac-sfcmccaffrey23-60": {
+  "p": 0.5517741755717855,
+  "pModel": 0.627593992479221,
+  "ev": 0.0043371755717855134,
+  "wave": "2026-12-17 1715 SFLAC",
+  "pBook": 0.5384887899725318,
+  "points": [
+   "Model projects 73 rushing yards (80% range 33\u2013131) vs the line of 59.5: 63% for the over.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 61.5, 62.5, 63.5; converted to Kalshi's line that's 54% for this side, vs a price of 53\u00a2.",
+   "Last 5 games: 62, 49, 55, 95, 69. This side would have won 3 of 5.",
+   "Usage over the last 4 games: 18 touches a game (RB).",
+   "SF is a 9.5-point favorite vs LAC (total 50.5). LAC's defense ranks #25 vs the pass and #23 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "L \u00b7 loosened rule",
+  "verdict": "No bet passed the strict rule for this wave; this was the closest the sportsbooks came to backing one."
+ },
+ "k-kxnfl1hteamtotal-26dec17sflac-lac8": {
+  "p": 0.5927377595032277,
+  "pModel": 0.6003396564331824,
+  "ev": -0.004314240496772252,
+  "wave": "2026-12-17 1715 SFLAC",
+  "pBook": 0.6003396564331824,
+  "points": [
+   "Kalshi market: \"Los Angeles C over 7.5 points\" (1st half), we hold YES at 58\u00a2.",
+   "Sportsbooks' price for the same outcome, with their margin removed: 60% (Pinnacle counts double; alternate lines used where Kalshi's number differs).",
+   "No stat model for game lines: the bet is that Kalshi is cheaper than the sportsbooks."
+  ],
+  "group": "A \u00b7 game line",
+  "verdict": "Price-shopping bet: same outcome, cheaper on Kalshi than at the books."
+ },
+ "k-kxnflrshatt-26dec17sflac-sfcmccaffrey23-15": {
+  "p": 0.5216337931516335,
+  "pModel": 0.6482699702067319,
+  "ev": 0.014140793151633503,
+  "wave": "2026-12-17 1715 SFLAC",
+  "pBook": 0.4929595982205743,
+  "points": [
+   "Model projects 17 carries (80% range 10\u201326) vs the line of 14.5: 65% for the over.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 14.5; converted to Kalshi's line that's 49% for this side, vs a price of 49\u00a2.",
+   "Last 5 games: 13, 12, 13, 15, 16. This side would have won 2 of 5.",
+   "Usage over the last 4 games: 18 touches a game (RB).",
+   "SF is a 9.5-point favorite vs LAC (total 50.5). LAC's defense ranks #25 vs the pass and #23 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "L \u00b7 loosened rule",
+  "verdict": "No bet passed the strict rule for this wave; this was the closest the sportsbooks came to backing one."
  }
 }
