@@ -1,0 +1,19 @@
+12:40:40 === cloud LIVE 2026-12-19: 2026-12-19 1400 SEAPHI ===
+12:40:43 sleeping 19 min until 2026-12-19 1400 SEAPHI
+13:00:00 --- 2026-12-19 1400 SEAPHI ---
+13:00:02 cash $696.85, account $696.85, wave bankroll $696.85 (all_cash)
+13:00:18   skip 26DEC19SEAPHI: ('DeVonta Smith', 'receiving_yards', 78.4, np.float64(60.9))
+13:00:19   skip 26DEC19SEAPHI: ('DeVonta Smith', 'receptions', 7.0, np.float64(4.9))
+13:00:19   skip 26DEC19SEAPHI: ('Joe Milton III', 'attempts', 35.0, np.float64(29.8))
+13:00:19   skip 26DEC19SEAPHI: ('Joe Milton III', 'completions', 21.0, np.float64(15.8))
+13:00:19   skip 26DEC19SEAPHI: ('Emanuel Wilson', 'carries', 15.0, np.float64(9.2))
+13:00:19   skip 26DEC19SEAPHI: ('Emanuel Wilson', 'rr_yards', 65.6, np.float64(45.7))
+13:00:19   skip 26DEC19SEAPHI: ('Emanuel Wilson', 'rushing_yards', 59.3, np.float64(36.4))
+13:00:19 492 priced sides (492 with sportsbook lines) -> 5 singles ($338), parlays $0
+13:00:19   placed Game Philadelphia over 10.5 points YES YES 225 @ 0.60 ($135) -> filled 225/225
+13:00:19   placed Joe Milton III passing_yards over 149.5 YES 83 @ 0.61 ($51) -> filled 83/83
+13:00:19   placed 1H Philadelphia over 9.5 points NO NO 76 @ 0.67 ($51) -> filled 76/76
+13:00:19   placed Zach Charbonnet rushing_yards under 79.5 NO 89 @ 0.57 ($51) -> filled 89/89
+13:00:19   placed Game Seattle over 24.5 points YES YES 95 @ 0.53 ($50) -> filled 95/95
+13:00:22 2026-12-19 1400 SEAPHI: placed 5 singles; cash now $350
+13:00:24 emailed: NFAI bets placed: 2026-12-19 1400 SEAPHI (5 bets, $337.63)
