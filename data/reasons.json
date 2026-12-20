@@ -3551,5 +3551,101 @@
   ],
   "group": "Other bot",
   "verdict": "Placed by your other bot. Break-even after fees is 54%. Our model rate it above that; the sportsbooks don't, so it's a judgment call."
+ },
+ "k-kxnflrshyds-26dec20nyjari-nyjballen0-40": {
+  "p": 0.7157379405493026,
+  "pModel": 0.6996119265030843,
+  "ev": 0.01076494054930267,
+  "wave": "2026-12-20 1305 NYJARI",
+  "pBook": 0.7264886165801148,
+  "points": [
+   "Model projects 58 rushing yards (80% range 23\u2013108) vs the line of 39.5: 70% for the over.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 56.5, 57.5, 58.5; converted to Kalshi's line that's 73% for this side, vs a price of 69\u00a2.",
+   "Last 5 games: 33, 40, 75, 54, 62. This side would have won 4 of 5.",
+   "Usage over the last 4 games: 14 touches a game (RB).",
+   "NYJ is a 4.5-point favorite vs ARI (total 43.5). ARI's defense ranks #31 vs the pass and #13 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "Other bot",
+  "verdict": "Placed by your other bot. Break-even after fees is 70%. The sportsbooks rate it above that; our model don't, so it's a judgment call."
+ },
+ "k-kxnflrshyds-26dec20nyjari-aritallgeier22-60-no": {
+  "p": 0.5787102484801225,
+  "pModel": 0.6394988826052078,
+  "ev": 0.0014622484801224828,
+  "wave": "2026-12-20 1305 NYJARI",
+  "pBook": 0.5695206009788261,
+  "points": [
+   "Model projects 46 rushing yards (80% range 16\u201390) vs the line of 59.5: 67% for the under.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 53.5, 54.5, 56.5; converted to Kalshi's line that's 57% for this side, vs a price of 56\u00a2.",
+   "Last 5 games: 46, 14, 23, 83, 141. This side would have won 3 of 5.",
+   "Usage over the last 4 games: 16 touches a game (RB).",
+   "ARI is a 4.5-point underdog vs NYJ (total 43.5). NYJ's defense ranks #24 vs the pass and #21 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "L \u00b7 loosened rule",
+  "verdict": "No bet passed the strict rule for this wave; this was the closest the sportsbooks came to backing one."
+ },
+ "k-kxnflrshyds-26dec20nyjari-nyjgsmith7-10-no": {
+  "p": 0.7125028986976099,
+  "pModel": 0.7099524164417836,
+  "ev": -0.002197101302390104,
+  "wave": "2026-12-20 1305 NYJARI",
+  "pBook": 0.7289161183538503,
+  "points": [
+   "Model projects 4 rushing yards (80% range -2\u201318) vs the line of 9.5: 71% for the under.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 3.5, 4.5; converted to Kalshi's line that's 73% for this side, vs a price of 70\u00a2.",
+   "Last 5 games: 8, 0, 4, -2, 26. This side would have won 4 of 5.",
+   "Usage over the last 4 games: 26 pass attempts a game (QB).",
+   "NYJ is a 4.5-point favorite vs ARI (total 43.5). ARI's defense ranks #31 vs the pass and #13 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "L \u00b7 loosened rule",
+  "verdict": "No bet passed the strict rule for this wave; this was the closest the sportsbooks came to backing one."
+ },
+ "k-kxnflrryds-26dec20nyjari-aritallgeier22-70-no": {
+  "p": 0.5468826261797106,
+  "pModel": 0.619913148325884,
+  "ev": -0.0005543738202894097,
+  "wave": "2026-12-20 1305 NYJARI",
+  "pBook": 0.5299111143374517,
+  "points": [
+   "Model projects 56 rush + rec yards (80% range 23\u2013105) vs the line of 69.5: 65% for the under.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 65.5, 66.5, 67.5; converted to Kalshi's line that's 53% for this side, vs a price of 53\u00a2.",
+   "Last 5 games: 46, 14, 23, 96, 148. This side would have won 3 of 5.",
+   "Usage over the last 4 games: 16 touches a game (RB).",
+   "ARI is a 4.5-point underdog vs NYJ (total 43.5). NYJ's defense ranks #24 vs the pass and #21 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "L \u00b7 loosened rule",
+  "verdict": "No bet passed the strict rule for this wave; this was the closest the sportsbooks came to backing one."
+ },
+ "k-kxnflrecyds-26dec20nyjari-aritmcbride85-60": {
+  "p": 0.5394171832212185,
+  "pModel": 0.5776960810640123,
+  "ev": 0.011924183221218444,
+  "wave": "Other bot",
+  "pBook": 0.5138979179926892,
+  "points": [
+   "Model projects 69 receiving yards (80% range 26\u2013132) vs the line of 59.5: 58% for the over.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 60.5, 62.5; converted to Kalshi's line that's 51% for this side, vs a price of 51\u00a2.",
+   "Last 5 games: 54, 37, 54, 67, 64. This side would have won 2 of 5.",
+   "Usage over the last 4 games: 8.0 targets a game (TE).",
+   "ARI is a 4.5-point underdog vs NYJ (total 43.5). NYJ's defense ranks #24 vs the pass and #21 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "Other bot",
+  "verdict": "Placed by your other bot. Break-even after fees is 53%. Our model rate it above that; the sportsbooks don't, so it's a judgment call."
+ },
+ "k-kxnflrshatt-26dec20nyjari-nyjbhall20-12": {
+  "p": 0.5654163255016325,
+  "pModel": 0.620345697406613,
+  "ev": 0.017979325501632427,
+  "wave": "Other bot",
+  "pBook": 0.5287967442316454,
+  "points": [
+   "Model projects 13 carries (80% range 7\u201321) vs the line of 11.5: 62% for the over.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 11.5, 12.5; converted to Kalshi's line that's 53% for this side, vs a price of 53\u00a2.",
+   "Last 5 games: 15, 11, 20, 11, 11. This side would have won 2 of 5.",
+   "Usage over the last 4 games: 16 touches a game (RB).",
+   "NYJ is a 4.5-point favorite vs ARI (total 43.5). ARI's defense ranks #31 vs the pass and #13 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "Other bot",
+  "verdict": "Placed by your other bot. Break-even after fees is 55%. Our model rate it above that; the sportsbooks don't, so it's a judgment call."
  }
 }
