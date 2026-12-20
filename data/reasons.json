@@ -3311,5 +3311,245 @@
   ],
   "group": "L \u00b7 loosened rule",
   "verdict": "No bet passed the strict rule for this wave; this was the closest the sportsbooks came to backing one."
+ },
+ "k-kxnflteamtotal-26dec19seaphi-phi11": {
+  "p": 0.6281631359951078,
+  "pModel": 0.6423759085644397,
+  "ev": 0.011363135995107777,
+  "wave": "2026-12-19 1400 SEAPHI",
+  "pBook": 0.6423759085644397,
+  "points": [
+   "Kalshi market: \"Philadelphia over 10.5 points\" (game), we hold YES at 60\u00a2.",
+   "Sportsbooks' price for the same outcome, with their margin removed: 64% (Pinnacle counts double; alternate lines used where Kalshi's number differs).",
+   "No stat model for game lines: the bet is that Kalshi is cheaper than the sportsbooks."
+  ],
+  "group": "A \u00b7 game line",
+  "verdict": "Price-shopping bet: same outcome, cheaper on Kalshi than at the books."
+ },
+ "k-kxnflpassyds-26dec19seaphi-phijmilton10-150": {
+  "p": 0.6444119632943961,
+  "pModel": 0.7682422120188639,
+  "ev": 0.017758963294396107,
+  "wave": "2026-12-19 1400 SEAPHI",
+  "pBook": 0.6131464796026339,
+  "points": [
+   "Model projects 196 passing yards (80% range 126\u2013278) vs the line of 149.5: 76% for the over.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 163.5, 164.5, 165.5; converted to Kalshi's line that's 61% for this side, vs a price of 61\u00a2.",
+   "Last 5 games: 169, 141, 331, 155, 69. This side would have won 3 of 5.",
+   "Usage over the last 4 games: 24 pass attempts a game (QB).",
+   "PHI is a 11.5-point underdog vs SEA (total 39.5). SEA's defense ranks #3 vs the pass and #4 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "L \u00b7 loosened rule",
+  "verdict": "No bet passed the strict rule for this wave; this was the closest the sportsbooks came to backing one."
+ },
+ "k-kxnfl1hteamtotal-26dec19seaphi-phi10-no": {
+  "p": 0.6842521227181176,
+  "pModel": 0.6925030324544538,
+  "ev": -0.0012248772818824003,
+  "wave": "2026-12-19 1400 SEAPHI",
+  "pBook": 0.6925030324544538,
+  "points": [
+   "Kalshi market: \"Philadelphia over 9.5 points\" (1st half), we hold NO at 67\u00a2.",
+   "Sportsbooks' price for the same outcome, with their margin removed: 69% (Pinnacle counts double; alternate lines used where Kalshi's number differs).",
+   "No stat model for game lines: the bet is that Kalshi is cheaper than the sportsbooks."
+  ],
+  "group": "A \u00b7 game line",
+  "verdict": "Price-shopping bet: same outcome, cheaper on Kalshi than at the books."
+ },
+ "k-kxnflrshyds-26dec19seaphi-seazcharbonnet26-80-no": {
+  "p": 0.582678777973491,
+  "pModel": 0.6043519918424977,
+  "ev": -0.004478222026508962,
+  "wave": "2026-12-19 1400 SEAPHI",
+  "pBook": 0.5895383915237615,
+  "points": [
+   "Model projects 77 rushing yards (80% range 36\u2013136) vs the line of 79.5: 54% for the under.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 70.5, 71.5, 72.5; converted to Kalshi's line that's 59% for this side, vs a price of 57\u00a2.",
+   "Last 5 games: 77, 94, 58, 111, 65. This side would have won 3 of 5.",
+   "Usage over the last 4 games: 21 touches a game (RB).",
+   "SEA is a 11.5-point favorite vs PHI (total 39.5). PHI's defense ranks #27 vs the pass and #31 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "L \u00b7 loosened rule",
+  "verdict": "No bet passed the strict rule for this wave; this was the closest the sportsbooks came to backing one."
+ },
+ "k-kxnflteamtotal-26dec19seaphi-sea25": {
+  "p": 0.5428911807423636,
+  "pModel": 0.550558829631948,
+  "ev": -0.004545819257636384,
+  "wave": "2026-12-19 1400 SEAPHI",
+  "pBook": 0.550558829631948,
+  "points": [
+   "Kalshi market: \"Seattle over 24.5 points\" (game), we hold YES at 53\u00a2.",
+   "Sportsbooks' price for the same outcome, with their margin removed: 55% (Pinnacle counts double; alternate lines used where Kalshi's number differs).",
+   "No stat model for game lines: the bet is that Kalshi is cheaper than the sportsbooks."
+  ],
+  "group": "A \u00b7 game line",
+  "verdict": "Price-shopping bet: same outcome, cheaper on Kalshi than at the books."
+ },
+ "k-kxnfltd-26dec19seaphi-seajsmithnjigba11-1": {
+  "p": null,
+  "pModel": null,
+  "ev": null,
+  "wave": "Other bot",
+  "pBook": null,
+  "points": [],
+  "group": "Other bot",
+  "verdict": "Placed by your other bot. Our model has no read on this market."
+ },
+ "k-kxnfl1hspread-26dec19seaphi-sea8": {
+  "p": 0.4555695109113476,
+  "pModel": null,
+  "ev": 0.008412510911347624,
+  "wave": "Other bot",
+  "pBook": 0.4555695109113476,
+  "points": [
+   "Kalshi market: \"Seattle wins by over 7.5 points\" (1st half), we hold YES at 43\u00a2.",
+   "Sportsbooks' price for the same outcome, with their margin removed: 46% (Pinnacle counts double; alternate lines used where Kalshi's number differs).",
+   "No stat model for game lines: the bet is that Kalshi is cheaper than the sportsbooks."
+  ],
+  "group": "Other bot",
+  "verdict": "Placed by your other bot. Break-even after fees is 45%. The sportsbooks rate it above that; our model don't, so it's a judgment call."
+ },
+ "k-kxnflrshyds-26dec19seaphi-seaewilson23-40": {
+  "p": 0.5748293166560432,
+  "pModel": 0.7190445423427035,
+  "ev": 0.08739231665604327,
+  "wave": "Other bot",
+  "pBook": 0.47868583286493627,
+  "points": [
+   "Model projects 60 rushing yards (80% range 24\u2013113) vs the line of 39.5: 72% for the over.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 37.5, 38.5, 39.5; converted to Kalshi's line that's 48% for this side, vs a price of 47\u00a2.",
+   "Last 5 games: 61, 52, 100, 87, 72. This side would have won 5 of 5.",
+   "Usage over the last 4 games: 16 touches a game (RB).",
+   "SEA is a 11.5-point favorite vs PHI (total 40.5). PHI's defense ranks #27 vs the pass and #31 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "Other bot",
+  "verdict": "Placed by your other bot. Break-even after fees is 49%. Our model rate it above that; the sportsbooks don't, so it's a judgment call."
+ },
+ "k-kxnflrecyds-26dec19seaphi-seajsmithnjigba11-110": {
+  "p": 0.45145201398698276,
+  "pModel": 0.4267320713564748,
+  "ev": -0.035984986013017216,
+  "wave": "Other bot",
+  "pBook": 0.4679319757406547,
+  "points": [
+   "Model projects 98 receiving yards (80% range 34\u2013194) vs the line of 109.5: 43% for the over.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 101.5, 102.5, 103.5; converted to Kalshi's line that's 47% for this side, vs a price of 47\u00a2.",
+   "Last 5 games: 51, 171, 138, 32, 171. This side would have won 3 of 5.",
+   "Usage over the last 4 games: 7.5 targets a game (WR).",
+   "SEA is a 11.5-point favorite vs PHI (total 40.5). PHI's defense ranks #27 vs the pass and #31 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "Other bot",
+  "verdict": "Placed by your other bot. Break-even after fees is 49%. Neither our model nor the sportsbooks get there; our numbers don't support this one."
+ },
+ "k-kxnflrecyds-26dec19seaphi-seaabarner88-20": {
+  "p": 0.49454097511496103,
+  "pModel": 0.48198534073074445,
+  "ev": -0.042931024885038985,
+  "wave": "Other bot",
+  "pBook": 0.5029113980377721,
+  "points": [
+   "Model projects 19 receiving yards (80% range 0\u201357) vs the line of 19.5: 48% for the over.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 18.5, 19.5, 20.5; converted to Kalshi's line that's 50% for this side, vs a price of 52\u00a2.",
+   "Last 5 games: 7, 19, 16, 34, 10. This side would have won 1 of 5.",
+   "Usage over the last 4 games: 3.2 targets a game (TE).",
+   "SEA is a 11.5-point favorite vs PHI (total 40.5). PHI's defense ranks #27 vs the pass and #31 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "Other bot",
+  "verdict": "Placed by your other bot. Break-even after fees is 54%. Neither our model nor the sportsbooks get there; our numbers don't support this one."
+ },
+ "k-kxnfl1hteamtotal-26dec19chibuf-buf15": {
+  "p": 0.5415323098612311,
+  "pModel": 0.5415323098612311,
+  "ev": 0.014039309861231121,
+  "wave": "2026-12-19 1720 CHIBUF",
+  "pBook": 0.5415323098612311,
+  "points": [
+   "Kalshi market: \"Buffalo over 14.5 points\" (1st half), we hold YES at 51\u00a2.",
+   "Sportsbooks' price for the same outcome, with their margin removed: 54% (Pinnacle counts double; alternate lines used where Kalshi's number differs).",
+   "No stat model for game lines: the bet is that Kalshi is cheaper than the sportsbooks."
+  ],
+  "group": "Other bot",
+  "verdict": "Placed by your other bot. Break-even after fees is 53%. Our model and the sportsbooks both rate it above that: a sound bet."
+ },
+ "k-kxnflrecyds-26dec19chibuf-bufkshakir10-60": {
+  "p": 0.48828592436941703,
+  "pModel": 0.5162332454726322,
+  "ev": 0.020960924369417017,
+  "wave": "2026-12-19 1720 CHIBUF",
+  "pBook": 0.46965437696727363,
+  "points": [
+   "Model projects 58 receiving yards (80% range 12\u2013131) vs the line of 59.5: 47% for the over.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 53.5, 54.5, 55.5; converted to Kalshi's line that's 47% for this side, vs a price of 45\u00a2.",
+   "Last 5 games: 26, 101, 33, 90, 68. This side would have won 3 of 5.",
+   "Usage over the last 4 games: 7.8 targets a game (WR).",
+   "BUF is a 3-point favorite vs CHI (total 56.5). CHI's defense ranks #4 vs the pass and #25 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "Other bot",
+  "verdict": "Placed by your other bot. Break-even after fees is 47%. Our model and the sportsbooks both rate it above that: a sound bet."
+ },
+ "k-kxnflrecyds-26dec19chibuf-chilburden10-60-no": {
+  "p": 0.5117017529941047,
+  "pModel": 0.615192891995374,
+  "ev": 0.014229752994104714,
+  "wave": "2026-12-19 1720 CHIBUF",
+  "pBook": 0.49241160787631066,
+  "points": [
+   "Model projects 46 receiving yards (80% range 8\u2013111) vs the line of 59.5: 62% for the under.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 58.5, 59.5, 60.5; converted to Kalshi's line that's 49% for this side, vs a price of 48\u00a2.",
+   "Last 5 games: 97, 10, 44, 35, 61. This side would have won 3 of 5.",
+   "Usage over the last 4 games: 5.2 targets a game (WR).",
+   "CHI is a 3-point underdog vs BUF (total 56.5). BUF's defense ranks #13 vs the pass and #26 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "L \u00b7 loosened rule",
+  "verdict": "No bet passed the strict rule for this wave; this was the closest the sportsbooks came to backing one."
+ },
+ "k-kxnflrshyds-26dec19chibuf-chicwilliams18-20-no": {
+  "p": 0.575369645144858,
+  "pModel": 0.6646577113493555,
+  "ev": 0.008044645144857955,
+  "wave": "2026-12-19 1720 CHIBUF",
+  "pBook": 0.5573257955929558,
+  "points": [
+   "Model projects 13 rushing yards (80% range 0\u201335) vs the line of 19.5: 67% for the under.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 16.5, 17.5; converted to Kalshi's line that's 56% for this side, vs a price of 55\u00a2.",
+   "Last 5 games: 16, 11, 15, -2, 20. This side would have won 4 of 5.",
+   "Usage over the last 4 games: 32 pass attempts a game (QB).",
+   "CHI is a 3-point underdog vs BUF (total 56.5). BUF's defense ranks #13 vs the pass and #26 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "L \u00b7 loosened rule",
+  "verdict": "No bet passed the strict rule for this wave; this was the closest the sportsbooks came to backing one."
+ },
+ "k-kxnflrecyds-26dec19chibuf-chirodunze15-60-no": {
+  "p": 0.47556281441988446,
+  "pModel": 0.5168796438768242,
+  "ev": -0.0018251855801155632,
+  "wave": "2026-12-19 1720 CHIBUF",
+  "pBook": 0.47139621434113577,
+  "points": [
+   "Model projects 58 receiving yards (80% range 11\u2013135) vs the line of 59.5: 52% for the under.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 61.5, 62.5, 63.5; converted to Kalshi's line that's 47% for this side, vs a price of 46\u00a2.",
+   "Last 5 games: 60, 45, 87, 129, 63. This side would have won 1 of 5.",
+   "Usage over the last 4 games: 6.5 targets a game (WR).",
+   "CHI is a 3-point underdog vs BUF (total 56.5). BUF's defense ranks #13 vs the pass and #26 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "L \u00b7 loosened rule",
+  "verdict": "No bet passed the strict rule for this wave; this was the closest the sportsbooks came to backing one."
+ },
+ "k-kxnflpassyds-26dec19chibuf-chicwilliams18-250": {
+  "p": 0.5493746030095134,
+  "pModel": 0.581388810889855,
+  "ev": 0.011902603009513332,
+  "wave": "2026-12-19 1720 CHIBUF",
+  "pBook": 0.5280317977559522,
+  "points": [
+   "Model projects 270 passing yards (80% range 178\u2013379) vs the line of 249.5: 58% for the over.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 249.5, 251.5, 252.5; converted to Kalshi's line that's 53% for this side, vs a price of 52\u00a2.",
+   "Last 5 games: 279, 181, 345, 234, 222. This side would have won 2 of 5.",
+   "Usage over the last 4 games: 32 pass attempts a game (QB).",
+   "CHI is a 3-point underdog vs BUF (total 56.5). BUF's defense ranks #13 vs the pass and #26 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "Other bot",
+  "verdict": "Placed by your other bot. Break-even after fees is 54%. Our model rate it above that; the sportsbooks don't, so it's a judgment call."
  }
 }
