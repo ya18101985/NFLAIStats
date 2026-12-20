@@ -17,3 +17,22 @@
 13:00:19   placed Game Seattle over 24.5 points YES YES 95 @ 0.53 ($50) -> filled 95/95
 13:00:22 2026-12-19 1400 SEAPHI: placed 5 singles; cash now $350
 13:00:24 emailed: NFAI bets placed: 2026-12-19 1400 SEAPHI (5 bets, $337.63)
+15:29:09 === cloud LIVE 2026-12-19: 2026-12-19 1720 CHIBUF ===
+15:29:12 sleeping 51 min until 2026-12-19 1720 CHIBUF
+16:20:00 --- 2026-12-19 1720 CHIBUF ---
+16:20:02 cash $314.71, account $636.88, wave bankroll $314.71 (all_cash)
+16:20:23   skip 26DEC19CHIBUF: ('James Cook III', 'carries', 23.0, np.float64(18.7))
+16:20:23   skip 26DEC19CHIBUF: ('James Cook III', 'rushing_yards', 115.4, np.float64(88.9))
+16:20:23   skip 26DEC19CHIBUF: ("D'Andre Swift", 'carries', 16.0, np.float64(11.0))
+16:20:23   skip 26DEC19CHIBUF: ("D'Andre Swift", 'rushing_yards', 57.9, np.float64(45.7))
+16:20:23   skip 26DEC19CHIBUF: ('Kyle Monangai', 'carries', 14.0, np.float64(9.2))
+16:20:23   skip 26DEC19CHIBUF: ('Kyle Monangai', 'rushing_yards', 58.4, np.float64(37.9))
+16:20:23 690 priced sides (690 with sportsbook lines) -> 6 singles ($150), parlays $0
+16:20:23   placed 1H Buffalo over 14.5 points YES YES 89 @ 0.51 ($45) -> filled 89/89
+16:20:23   placed Khalil Shakir receiving_yards over 59.5 YES 101 @ 0.45 ($45) -> filled 101/101
+16:20:23   placed Luther Burden III receiving_yards under 59.5 NO 31 @ 0.48 ($15) -> filled 31/31
+16:20:23   placed Caleb Williams rushing_yards under 19.5 NO 27 @ 0.55 ($15) -> filled 27/27
+16:20:24   placed Rome Odunze receiving_yards under 59.5 NO 32 @ 0.46 ($15) -> filled 32/32
+16:20:24   placed Caleb Williams passing_yards over 249.5 YES 29 @ 0.52 ($15) -> filled 29/29
+16:20:27 2026-12-19 1720 CHIBUF: placed 6 singles; cash now $159
+16:20:28 emailed: NFAI bets placed: 2026-12-19 1720 CHIBUF (6 bets, $150.37)
