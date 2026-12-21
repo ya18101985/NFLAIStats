@@ -3647,5 +3647,67 @@
   ],
   "group": "Other bot",
   "verdict": "Placed by your other bot. Break-even after fees is 55%. Our model rate it above that; the sportsbooks don't, so it's a judgment call."
+ },
+ "k-kxnflrecyds-26dec20detmin-minthockenson87-45-no": {
+  "p": 0.5174494411883619,
+  "pModel": 0.594968570290686,
+  "ev": 0.009956441188361899,
+  "wave": "2026-12-20 1720 DETMIN",
+  "pBook": 0.5080579301226724,
+  "points": [
+   "Model projects 40 receiving yards (80% range 7\u201395) vs the line of 44.5: 56% for the under.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 41.5, 43.5, 44.5; converted to Kalshi's line that's 51% for this side, vs a price of 49\u00a2.",
+   "Last 5 games: 33, 55, 73, 68, 48. This side would have won 1 of 5.",
+   "Usage over the last 4 games: 6.2 targets a game (TE).",
+   "MIN is a 3.5-point favorite vs DET (total 47.5). DET's defense ranks #24 vs the pass and #18 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "L \u00b7 loosened rule",
+  "verdict": "No bet passed the strict rule for this wave; this was the closest the sportsbooks came to backing one."
+ },
+ "k-kxnflteamtotal-26dec20detmin-min25": {
+  "p": 0.5274054455682387,
+  "pModel": 0.537007779383198,
+  "ev": -8.755443176135941e-05,
+  "wave": "2026-12-20 1720 DETMIN",
+  "pBook": 0.49549973923880813,
+  "points": [
+   "Kalshi market: \"Minnesota over 24.5 points\" (game), we hold YES at 51\u00a2.",
+   "Sportsbooks' price for the same outcome, with their margin removed: 50% (Pinnacle counts double; alternate lines used where Kalshi's number differs).",
+   "No stat model for game lines: the bet is that Kalshi is cheaper than the sportsbooks."
+  ],
+  "group": "A \u00b7 game line",
+  "verdict": "Price-shopping bet: same outcome, cheaper on Kalshi than at the books."
+ },
+ "k-kxnflrecyds-26dec20detmin-detslaporta87-40": {
+  "p": 0.4632455782152328,
+  "pModel": 0.46737563669080384,
+  "ev": -0.004079421784767195,
+  "wave": "2026-12-20 1720 DETMIN",
+  "pBook": 0.4661902099632698,
+  "points": [
+   "Model projects 35 receiving yards (80% range 4\u201390) vs the line of 39.5: 45% for the over.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 34.5, 36.5, 37.5; converted to Kalshi's line that's 47% for this side, vs a price of 45\u00a2.",
+   "Last 5 games: 16, 62, 44, 23, 28. This side would have won 2 of 5.",
+   "Usage over the last 4 games: 5.5 targets a game (TE).",
+   "DET is a 3.5-point underdog vs MIN (total 47.5). MIN's defense ranks #1 vs the pass and #10 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "L \u00b7 loosened rule",
+  "verdict": "No bet passed the strict rule for this wave; this was the closest the sportsbooks came to backing one."
+ },
+ "k-kxnflpassyds-26dec20detmin-minkcousins8-250-no": {
+  "p": 0.5183604313565642,
+  "pModel": 0.6819041985172677,
+  "ev": 0.020888431356564194,
+  "wave": "2026-12-20 1720 DETMIN",
+  "pBook": 0.49252539553699914,
+  "points": [
+   "Model projects 218 passing yards (80% range 140\u2013312) vs the line of 249.5: 67% for the under.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 241.5, 246.5, 249.5; converted to Kalshi's line that's 49% for this side, vs a price of 48\u00a2.",
+   "Last 5 games: 207, 235, 186, 382, 266. This side would have won 3 of 5.",
+   "Usage over the last 4 games: 37 pass attempts a game (QB).",
+   "MIN is a 3.5-point favorite vs DET (total 47.5). DET's defense ranks #24 vs the pass and #18 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "L \u00b7 loosened rule",
+  "verdict": "No bet passed the strict rule for this wave; this was the closest the sportsbooks came to backing one."
  }
 }
