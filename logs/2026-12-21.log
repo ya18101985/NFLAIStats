@@ -1,0 +1,22 @@
+15:55:52 === cloud LIVE 2026-12-21: 2026-12-21 1715 NEKC ===
+15:55:54 sleeping 19 min until 2026-12-21 1715 NEKC
+16:14:59 --- 2026-12-21 1715 NEKC ---
+16:15:01 cash $767.31, account $767.31, wave bankroll $767.31 (all_cash)
+16:15:27   skip 26DEC21NEKC: ('Emmett Johnson', 'rr_yards', 56.2, np.float64(38.3))
+16:15:27   skip 26DEC21NEKC: ('Emmett Johnson', 'rushing_yards', 37.4, np.float64(16.3))
+16:15:27   skip 26DEC21NEKC: ('Patrick Mahomes', 'attempts', 26.0, np.float64(31.1))
+16:15:27   skip 26DEC21NEKC: ('Patrick Mahomes', 'completions', 17.0, np.float64(20.4))
+16:15:27   skip 26DEC21NEKC: ('Rhamondre Stevenson', 'carries', 9.0, np.float64(14.4))
+16:15:27   skip 26DEC21NEKC: ('Rhamondre Stevenson', 'rushing_yards', 31.6, np.float64(52.5))
+16:15:27   skip 26DEC21NEKC: ('Tommy DeVito', 'attempts', 33.0, np.float64(28.3))
+16:15:27   skip 26DEC21NEKC: ('Tommy DeVito', 'passing_yards', 187.4, np.float64(132.4))
+16:15:27 544 priced sides (544 with sportsbook lines) -> 7 singles ($369), parlays $0
+16:15:27   placed Game Over 37.5 points YES YES 246 @ 0.45 ($111) -> filled 246/246
+16:15:27   placed Kenneth Walker III receptions under 2.5 NO 93 @ 0.46 ($43) -> filled 93/93
+16:15:27   placed Travis Kelce receptions under 3.5 NO 95 @ 0.45 ($43) -> filled 95/95
+16:15:27   placed Kenneth Walker III rushing_yards over 69.5 YES 63 @ 0.69 ($43) -> filled 63/63
+16:15:28   placed 1H Kansas City over 12.5 points NO NO 93 @ 0.46 ($43) -> filled 93/93
+16:15:28   placed Game New England over 10.5 points YES YES 76 @ 0.57 ($43) -> filled 76/76
+16:15:28   placed 2H Over 17.5 points YES YES 91 @ 0.47 ($43) -> partial 51/91
+16:15:31 2026-12-21 1715 NEKC: placed 7 singles; cash now $405
+16:15:32 emailed: NFAI bets placed: 2026-12-21 1715 NEKC (7 bets, $368.57)
