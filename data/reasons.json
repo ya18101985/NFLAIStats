@@ -3709,5 +3709,109 @@
   ],
   "group": "L \u00b7 loosened rule",
   "verdict": "No bet passed the strict rule for this wave; this was the closest the sportsbooks came to backing one."
+ },
+ "k-kxnfltotal-26dec21nekc-38": {
+  "p": 0.46837043894422536,
+  "pModel": 0.47838634134889335,
+  "ev": 0.0010454389442253464,
+  "wave": "2026-12-21 1715 NEKC",
+  "pBook": 0.47838634134889335,
+  "points": [
+   "Kalshi market: \"Over 37.5 points\" (game), we hold YES at 45\u00a2.",
+   "Sportsbooks' price for the same outcome, with their margin removed: 48% (Pinnacle counts double; alternate lines used where Kalshi's number differs).",
+   "No stat model for game lines: the bet is that Kalshi is cheaper than the sportsbooks."
+  ],
+  "group": "A \u00b7 game line",
+  "verdict": "Price-shopping bet: same outcome, cheaper on Kalshi than at the books."
+ },
+ "k-kxnflrec-26dec21nekc-kckwalker9-3-no": {
+  "p": 0.4923596822709475,
+  "pModel": 0.5994557075415547,
+  "ev": 0.014971682270947483,
+  "wave": "2026-12-21 1715 NEKC",
+  "pBook": 0.47193708152527303,
+  "points": [
+   "Model projects 2 catches (80% range 0\u20135) vs the line of 2.5: 61% for the under.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 2.5; converted to Kalshi's line that's 47% for this side, vs a price of 46\u00a2.",
+   "Last 5 games: 4, 4, 4, 3, 3. This side would have won 0 of 5.",
+   "Usage over the last 4 games: 23 touches a game (RB).",
+   "KC is a 10.5-point favorite vs NE (total 36.5). NE's defense ranks #23 vs the pass and #6 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "L \u00b7 loosened rule",
+  "verdict": "No bet passed the strict rule for this wave; this was the closest the sportsbooks came to backing one."
+ },
+ "k-kxnflrec-26dec21nekc-kctkelce87-4-no": {
+  "p": 0.47951670663291246,
+  "pModel": 0.585860933688707,
+  "ev": 0.012191706632912441,
+  "wave": "2026-12-21 1715 NEKC",
+  "pBook": 0.45768903979034226,
+  "points": [
+   "Model projects 3 catches (80% range 1\u20136) vs the line of 3.5: 59% for the under.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 3.5; converted to Kalshi's line that's 46% for this side, vs a price of 45\u00a2.",
+   "Last 5 games: 2, 6, 4, 3, 7. This side would have won 2 of 5.",
+   "Usage over the last 4 games: 7.8 targets a game (TE).",
+   "KC is a 10.5-point favorite vs NE (total 36.5). NE's defense ranks #23 vs the pass and #6 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "L \u00b7 loosened rule",
+  "verdict": "No bet passed the strict rule for this wave; this was the closest the sportsbooks came to backing one."
+ },
+ "k-kxnflrshyds-26dec21nekc-kckwalker9-70": {
+  "p": 0.7036331561278633,
+  "pModel": 0.7498947802604429,
+  "ev": -0.001339843872136693,
+  "wave": "2026-12-21 1715 NEKC",
+  "pBook": 0.6965739068249157,
+  "points": [
+   "Model projects 99 rushing yards (80% range 52\u2013161) vs the line of 69.5: 75% for the over.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 87.5, 89.5; converted to Kalshi's line that's 70% for this side, vs a price of 69\u00a2.",
+   "Last 5 games: 36, 69, 102, 60, 59. This side would have won 1 of 5.",
+   "Usage over the last 4 games: 23 touches a game (RB).",
+   "KC is a 10.5-point favorite vs NE (total 36.5). NE's defense ranks #23 vs the pass and #6 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "L \u00b7 loosened rule",
+  "verdict": "No bet passed the strict rule for this wave; this was the closest the sportsbooks came to backing one."
+ },
+ "k-kxnfl1hteamtotal-26dec21nekc-kc13-no": {
+  "p": 0.47406286420760735,
+  "pModel": 0.4822326631537248,
+  "ev": -0.0033251357923926757,
+  "wave": "2026-12-21 1715 NEKC",
+  "pBook": 0.4822326631537248,
+  "points": [
+   "Kalshi market: \"Kansas City over 12.5 points\" (1st half), we hold NO at 46\u00a2.",
+   "Sportsbooks' price for the same outcome, with their margin removed: 48% (Pinnacle counts double; alternate lines used where Kalshi's number differs).",
+   "No stat model for game lines: the bet is that Kalshi is cheaper than the sportsbooks."
+  ],
+  "group": "A \u00b7 game line",
+  "verdict": "Price-shopping bet: same outcome, cheaper on Kalshi than at the books."
+ },
+ "k-kxnflteamtotal-26dec21nekc-ne11": {
+  "p": 0.5830102144223797,
+  "pModel": 0.5907288777462567,
+  "ev": -0.004146785577620295,
+  "wave": "2026-12-21 1715 NEKC",
+  "pBook": 0.5907288777462567,
+  "points": [
+   "Kalshi market: \"New England over 10.5 points\" (game), we hold YES at 57\u00a2.",
+   "Sportsbooks' price for the same outcome, with their margin removed: 59% (Pinnacle counts double; alternate lines used where Kalshi's number differs).",
+   "No stat model for game lines: the bet is that Kalshi is cheaper than the sportsbooks."
+  ],
+  "group": "A \u00b7 game line",
+  "verdict": "Price-shopping bet: same outcome, cheaper on Kalshi than at the books."
+ },
+ "k-kxnfl2htotal-26dec21nekc-18": {
+  "p": 0.48295331721046214,
+  "pModel": 0.4906475960149459,
+  "ev": -0.004483682789537834,
+  "wave": "2026-12-21 1715 NEKC",
+  "pBook": 0.4906475960149459,
+  "points": [
+   "Kalshi market: \"Over 17.5 points\" (2nd half), we hold YES at 47\u00a2.",
+   "Sportsbooks' price for the same outcome, with their margin removed: 49% (Pinnacle counts double; alternate lines used where Kalshi's number differs).",
+   "No stat model for game lines: the bet is that Kalshi is cheaper than the sportsbooks."
+  ],
+  "group": "A \u00b7 game line",
+  "verdict": "Price-shopping bet: same outcome, cheaper on Kalshi than at the books."
  }
 }
