@@ -3871,5 +3871,101 @@
   ],
   "group": "A \u00b7 game line",
   "verdict": "Price-shopping bet: same outcome, cheaper on Kalshi than at the books."
+ },
+ "k-kxnflrryds-26dec25gbchi-gbjjacobs8-80-no": {
+  "p": 0.5268462382650259,
+  "pModel": 0.6858929340191926,
+  "ev": 0.029374238265025873,
+  "wave": "2026-12-25 1000 GBCHI",
+  "pBook": 0.49441241076916687,
+  "points": [
+   "Model projects 60 rush + rec yards (80% range 25\u2013112) vs the line of 79.5: 70% for the under.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 78.5, 79.5, 82.5; converted to Kalshi's line that's 49% for this side, vs a price of 48\u00a2.",
+   "Last 5 games: 52, 5, 77, 91, 105. This side would have won 3 of 5.",
+   "Usage over the last 4 games: 18 touches a game (RB).",
+   "GB is a 3.5-point underdog vs CHI (total 47.5). CHI's defense ranks #6 vs the pass and #25 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "L \u00b7 loosened rule",
+  "verdict": "No bet passed the strict rule for this wave; this was the closest the sportsbooks came to backing one."
+ },
+ "k-kxnflrecyds-26dec25gbchi-chilburden10-50-no": {
+  "p": 0.4741455129727703,
+  "pModel": 0.5597699716921195,
+  "ev": 0.006820512972770282,
+  "wave": "2026-12-25 1000 GBCHI",
+  "pBook": 0.45756463087705224,
+  "points": [
+   "Model projects 46 receiving yards (80% range 9\u2013106) vs the line of 49.5: 54% for the under.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 50.5, 53.5, 54.5; converted to Kalshi's line that's 46% for this side, vs a price of 45\u00a2.",
+   "Last 5 games: 10, 44, 35, 61, 92. This side would have won 3 of 5.",
+   "Usage over the last 4 games: 6.5 targets a game (WR).",
+   "CHI is a 3.5-point favorite vs GB (total 47.5). GB's defense ranks #12 vs the pass and #13 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "L \u00b7 loosened rule",
+  "verdict": "No bet passed the strict rule for this wave; this was the closest the sportsbooks came to backing one."
+ },
+ "k-kxnflrecyds-26dec25gbchi-gbmgolden0-70-no": {
+  "p": 0.4821785275591347,
+  "pModel": 0.5510265988639487,
+  "ev": 0.004790527559134682,
+  "wave": "2026-12-25 1000 GBCHI",
+  "pBook": 0.4706495471179516,
+  "points": [
+   "Model projects 64 receiving yards (80% range 13\u2013148) vs the line of 69.5: 55% for the under.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 72.5, 73.5, 74.5; converted to Kalshi's line that's 47% for this side, vs a price of 46\u00a2.",
+   "Last 5 games: 70, 39, 136, 94, 38. This side would have won 2 of 5.",
+   "Usage over the last 4 games: 6.2 targets a game (WR).",
+   "GB is a 3.5-point underdog vs CHI (total 47.5). CHI's defense ranks #6 vs the pass and #25 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "L \u00b7 loosened rule",
+  "verdict": "No bet passed the strict rule for this wave; this was the closest the sportsbooks came to backing one."
+ },
+ "k-kxnflrecyds-26dec25gbchi-chirodunze15-60-no": {
+  "p": 0.5277520472435602,
+  "pModel": 0.5748532513067848,
+  "ev": 0.00025904724356016345,
+  "wave": "2026-12-25 1000 GBCHI",
+  "pBook": 0.5218296776393159,
+  "points": [
+   "Model projects 53 receiving yards (80% range 10\u2013123) vs the line of 59.5: 57% for the under.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 55.5, 56.5, 57.5; converted to Kalshi's line that's 52% for this side, vs a price of 51\u00a2.",
+   "Last 5 games: 45, 87, 129, 63, 102. This side would have won 1 of 5.",
+   "Usage over the last 4 games: 7.0 targets a game (WR).",
+   "CHI is a 3.5-point favorite vs GB (total 47.5). GB's defense ranks #12 vs the pass and #13 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "L \u00b7 loosened rule",
+  "verdict": "No bet passed the strict rule for this wave; this was the closest the sportsbooks came to backing one."
+ },
+ "k-kxnflpassyds-26dec25gbchi-chicwilliams18-225-no": {
+  "p": 0.4670514127815515,
+  "pModel": 0.5169250467086554,
+  "ev": -0.00027358721844852885,
+  "wave": "2026-12-25 1000 GBCHI",
+  "pBook": 0.46163749409955857,
+  "points": [
+   "Model projects 232 passing yards (80% range 148\u2013332) vs the line of 224.5: 48% for the under.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 231.5, 232.5; converted to Kalshi's line that's 46% for this side, vs a price of 45\u00a2.",
+   "Last 5 games: 181, 345, 234, 222, 391. This side would have won 2 of 5.",
+   "Usage over the last 4 games: 35 pass attempts a game (QB).",
+   "CHI is a 3.5-point favorite vs GB (total 47.5). GB's defense ranks #12 vs the pass and #13 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "L \u00b7 loosened rule",
+  "verdict": "No bet passed the strict rule for this wave; this was the closest the sportsbooks came to backing one."
+ },
+ "k-kxnflrshyds-26dec25gbchi-gbjlove10-10-no": {
+  "p": 0.6220346629000169,
+  "pModel": 0.6412733623132738,
+  "ev": -0.004618337099983133,
+  "wave": "2026-12-25 1000 GBCHI",
+  "pBook": 0.6237989903420376,
+  "points": [
+   "Model projects 6 rushing yards (80% range -1\u201321) vs the line of 9.5: 64% for the under.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 5.5, 6.5; converted to Kalshi's line that's 62% for this side, vs a price of 61\u00a2.",
+   "Last 5 games: 0, 7, 0, 0, 47. This side would have won 4 of 5.",
+   "Usage over the last 4 games: 32 pass attempts a game (QB).",
+   "GB is a 3.5-point underdog vs CHI (total 47.5). CHI's defense ranks #6 vs the pass and #25 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "L \u00b7 loosened rule",
+  "verdict": "No bet passed the strict rule for this wave; this was the closest the sportsbooks came to backing one."
  }
 }
