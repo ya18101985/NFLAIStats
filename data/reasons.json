@@ -3813,5 +3813,63 @@
   ],
   "group": "A \u00b7 game line",
   "verdict": "Price-shopping bet: same outcome, cheaper on Kalshi than at the books."
+ },
+ "k-kxnflrshyds-26dec24houphi-houcstroud7-15-no": {
+  "p": 0.5738728549487323,
+  "pModel": 0.6466448850287733,
+  "ev": 0.006547854948732258,
+  "wave": "2026-12-24 1715 HOUPHI",
+  "pBook": 0.559985557024793,
+  "points": [
+   "Model projects 10 rushing yards (80% range -0\u201329) vs the line of 14.5: 64% for the under.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 11.5, 12.5; converted to Kalshi's line that's 56% for this side, vs a price of 55\u00a2.",
+   "Last 5 games: 27, 27, 3, 11, 15. This side would have won 2 of 5.",
+   "Usage over the last 4 games: 44 pass attempts a game (QB).",
+   "HOU is a 6.5-point favorite vs PHI (total 35.5). PHI's defense ranks #27 vs the pass and #31 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "L \u00b7 loosened rule",
+  "verdict": "No bet passed the strict rule for this wave; this was the closest the sportsbooks came to backing one."
+ },
+ "k-kxnflteamtotal-26dec24houphi-phi11": {
+  "p": 0.6552525951641293,
+  "pModel": 0.663932278805899,
+  "ev": -0.0008754048358707578,
+  "wave": "2026-12-24 1715 HOUPHI",
+  "pBook": 0.663932278805899,
+  "points": [
+   "Kalshi market: \"Philadelphia over 10.5 points\" (game), we hold YES at 64\u00a2.",
+   "Sportsbooks' price for the same outcome, with their margin removed: 66% (Pinnacle counts double; alternate lines used where Kalshi's number differs).",
+   "No stat model for game lines: the bet is that Kalshi is cheaper than the sportsbooks."
+  ],
+  "group": "A \u00b7 game line",
+  "verdict": "Price-shopping bet: same outcome, cheaper on Kalshi than at the books."
+ },
+ "k-kxnfl1htotal-26dec24houphi-18": {
+  "p": 0.47519936948578556,
+  "pModel": 0.4838562421225508,
+  "ev": -0.002188630514214463,
+  "wave": "2026-12-24 1715 HOUPHI",
+  "pBook": 0.4838562421225508,
+  "points": [
+   "Kalshi market: \"Over 17.5 points\" (1st half), we hold YES at 46\u00a2.",
+   "Sportsbooks' price for the same outcome, with their margin removed: 48% (Pinnacle counts double; alternate lines used where Kalshi's number differs).",
+   "No stat model for game lines: the bet is that Kalshi is cheaper than the sportsbooks."
+  ],
+  "group": "A \u00b7 game line",
+  "verdict": "Price-shopping bet: same outcome, cheaper on Kalshi than at the books."
+ },
+ "k-kxnfl1hteamtotal-26dec24houphi-phi7-no": {
+  "p": 0.4633902424057723,
+  "pModel": 0.47127177486538907,
+  "ev": -0.003934757594227706,
+  "wave": "2026-12-24 1715 HOUPHI",
+  "pBook": 0.47127177486538907,
+  "points": [
+   "Kalshi market: \"Philadelphia over 6.5 points\" (1st half), we hold NO at 45\u00a2.",
+   "Sportsbooks' price for the same outcome, with their margin removed: 47% (Pinnacle counts double; alternate lines used where Kalshi's number differs).",
+   "No stat model for game lines: the bet is that Kalshi is cheaper than the sportsbooks."
+  ],
+  "group": "A \u00b7 game line",
+  "verdict": "Price-shopping bet: same outcome, cheaper on Kalshi than at the books."
  }
 }
