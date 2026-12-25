@@ -1,0 +1,18 @@
+08:41:15 === cloud LIVE 2026-12-25: 2026-12-25 1000 GBCHI ===
+08:41:19 sleeping 19 min until 2026-12-25 1000 GBCHI
+09:00:00 --- 2026-12-25 1000 GBCHI ---
+09:00:02 cash $650.88, account $650.88, wave bankroll $650.88 (all_cash)
+09:00:31   skip 26DEC25GBCHI: ('Kyle Monangai', 'carries', 15.0, np.float64(11.2))
+09:00:31   skip 26DEC25GBCHI: ('Kyle Monangai', 'rr_yards', 79.2, np.float64(56.9))
+09:00:31   skip 26DEC25GBCHI: ('Kyle Monangai', 'rushing_yards', 69.2, np.float64(47.6))
+09:00:31   skip 26DEC25GBCHI: ('Jonnu Smith', 'depth chart', 'role changed: TE3 two weeks ago, TE1 now')
+09:00:31   skip 26DEC25GBCHI: ('Josh Jacobs', 'carries', 12.0, np.float64(16.2))
+09:00:31 744 priced sides (744 with sportsbook lines) -> 6 singles ($313), parlays $0
+09:00:31   placed Josh Jacobs rr_yards under 79.5 NO 109 @ 0.48 ($52) -> partial 20/109
+09:00:32   placed Luther Burden III receiving_yards under 49.5 NO 116 @ 0.45 ($52) -> filled 116/116
+09:00:32   placed Matthew Golden receiving_yards under 69.5 NO 113 @ 0.46 ($52) -> filled 113/113
+09:00:32   placed Rome Odunze receiving_yards under 59.5 NO 102 @ 0.51 ($52) -> filled 102/102
+09:00:32   placed Caleb Williams passing_yards under 224.5 NO 116 @ 0.45 ($52) -> filled 116/116
+09:00:32   placed Jordan Love rushing_yards under 9.5 NO 86 @ 0.61 ($52) -> partial 1/86
+09:00:35 2026-12-25 1000 GBCHI: placed 6 singles; cash now $424
+09:00:37 emailed: NFAI bets placed: 2026-12-25 1000 GBCHI (6 bets, $313.18)
