@@ -10,5 +10,6 @@
  {"day": "2026-12-25", "legs": [["KXNFL1HSPREAD-26DEC25LARSEA-SEA3", "yes"], ["KXNFL1HTOTAL-26DEC25LARSEA-18", "yes"]], "count": 327, "price": 0.291, "time": "2026-12-26T01:10:00Z", "note": "SEA -2.5 1st half + Over 17.5 1st half"},
  {"day": "2026-12-25", "legs": [["KXNFLSPREAD-26DEC25LARSEA-SEA4", "yes"], ["KXNFLTOTAL-26DEC25LARSEA-39", "yes"]], "count": 734, "price": 0.259, "time": "2026-12-26T01:10:00Z", "note": "SEA -3.5 + Over 38.5"},
  {"day": "2026-12-25", "ticker": "KXNFLRRYDS-26DEC25LARSEA-LARKWILLIAMS23-40", "side": "yes", "count": 380, "price": 0.51, "time": "2026-12-26T01:15:00Z", "note": "K. Williams 40+ rush+rec yds (no Kalshi strike at 40; priced between 25+ and 50+)"},
- {"day": "2026-12-25", "ticker": "KXNFLRECYDS-26DEC25LARSEA-SEAJSMITHNJIGBA11-100", "side": "no", "count": 190, "price": 0.51, "time": "2026-12-26T01:15:00Z", "note": "J. Smith-Njigba 100+ rec yds, No"}
+ {"day": "2026-12-25", "ticker": "KXNFLRECYDS-26DEC25LARSEA-SEAJSMITHNJIGBA11-100", "side": "no", "count": 190, "price": 0.51, "time": "2026-12-26T01:15:00Z", "note": "J. Smith-Njigba 100+ rec yds, No"},
+ {"day": "2026-12-25", "ticker": "KXNFLPASSYDS-26DEC25LARSEA-SEASDARNOLD14-225", "side": "yes", "count": 360, "price": 0.555, "time": "2026-12-26T01:30:00Z", "note": "S. Darnold 225+ pass yds, $199.79 for 360"}
 ]
