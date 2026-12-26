@@ -34,6 +34,7 @@ def pull_ledger():
     """Take the latest ledger from main, where the betting runs save it."""
     if git("fetch", "-q", "origin", "main")[0] == 0:
         git("checkout", "origin/main", "--", "ledger/ledger.db")
+        git("checkout", "origin/main", "--", "data/manual_bets.json")   # hand-entered Robinhood bets, if any
 
 
 def save_state(day):

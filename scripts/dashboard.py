@@ -34,6 +34,7 @@ PNL_BASELINE = ROOT / "dashboard" / "pnl_baseline.json"   # weeks 4-8, incl. bet
 BASELINE_CUTOFF = "2026-10-30T12:00:00Z"                    # Kalshi settlements after this are new
 HISTORY = D.DATA / "dashboard_history.json"
 REASONS = D.DATA / "reasons.json"
+MANUAL = D.DATA / "manual_bets.json"
 LEDGER = Path(__import__("os").environ.get("NFAI_LEDGER", ROOT / "ledger" / "ledger.db"))
 
 # Kalshi prop series -> (dashboard stat key, unit, words)
@@ -41,7 +42,8 @@ PROPS = {"KXNFLRECYDS": ("recYds", "yds", "receiving yards"), "KXNFLREC": ("rece
          "KXNFLRSHYDS": ("rushYds", "yds", "rushing yards"), "KXNFLRSHATT": ("rushAtt", "car", "carries"),
          "KXNFLRRYDS": ("rushRecYds", "yds", "rush + rec yards"), "KXNFLPASSYDS": ("passYds", "yds", "passing yards"),
          "KXNFLPASSATT": ("passAtt", "att", "pass attempts"), "KXNFLPASSCOMP": ("passComp", "cmp", "completions"),
-         "KXNFLPASSTDS": ("passTds", "TD", "passing TDs"), "KXNFLTD": ("tds", "TD", "rush + rec TDs (anytime TD)")}
+         "KXNFLPASSTDS": ("passTds", "TD", "passing TDs"), "KXNFLTD": ("tds", "TD", "rush + rec TDs (anytime TD)"),
+         "KXNFLPASSINT": ("ints", "INT", "interceptions thrown")}
 MODEL_STAT = {"KXNFLRECYDS": "receiving_yards", "KXNFLREC": "receptions", "KXNFLRSHYDS": "rushing_yards",
               "KXNFLRSHATT": "carries", "KXNFLRRYDS": "rr_yards", "KXNFLPASSYDS": "passing_yards",
               "KXNFLPASSATT": "attempts", "KXNFLPASSCOMP": "completions", "KXNFLPASSTDS": "passing_tds"}
@@ -180,10 +182,38 @@ def game_line_info(series):
     return None, None
 
 
+def synthetic_market(k, ticker, games_by_code, boxes):
+    """A prop strike Kalshi doesn't list (e.g. KXNFLRRYDS-...-LARKWILLIAMS23-40): priced between the
+    nearest listed strikes for that player, and settled from the box score."""
+    series, code, rest = parse_ticker(ticker)
+    player, target = rest[0], int(rest[1])
+    near = sorted((int(m["ticker"].rsplit("-", 1)[1]), m) for m in k.markets(event_ticker=f"{series}-{code}")
+                  if m["ticker"].split("-")[2] == player)
+    lo = max((x for x in near if x[0] < target), default=None, key=lambda x: x[0])
+    hi = min((x for x in near if x[0] > target), default=None, key=lambda x: x[0])
+    base = (lo or hi)[1]
+    q = lambda m: mid(m, "yes") or 0.0
+    if lo and hi:
+        y = q(lo[1]) + (q(hi[1]) - q(lo[1])) * (target - lo[0]) / (hi[0] - lo[0])
+    else:
+        y = q(base)
+    name = base["title"].split(":")[0].strip()
+    m = dict(ticker=ticker, title=f"{name}: {target}+", floor_strike=target - 0.5, status="active", result="",
+             last_price_dollars=f"{y:.4f}")
+    key = PROPS[series][0]
+    cur = stat_value(boxes.get(slug(name)), key)
+    g = games_by_code.get(code)
+    if cur >= target:
+        m.update(status="settled", result="yes")
+    elif g is not None and g["state"] == "post":
+        m.update(status="settled", result="no")
+    return m
+
+
 # ---- one leg ------------------------------------------------------------------------------
 
 def build_leg(k, ticker, side, games_by_code, boxes, mkt_cache):
-    m = mkt_cache.setdefault(ticker, k.market(ticker))
+    m = mkt_cache[ticker] if ticker in mkt_cache else mkt_cache.setdefault(ticker, k.market(ticker))
     series, code, rest = parse_ticker(ticker)
     g = games_by_code.get(code)
     p = mid(m, side)
@@ -423,12 +453,13 @@ class Reasoner:
         return why
 
 
-def other_bot_verdict(why, price, in_game=False):
+def other_bot_verdict(why, price, in_game=False, robinhood=False):
     """Bets from the user's other bot: our own read of them, with the blended chance and edge
     worked out the same way as for our bets, and a plain verdict on whether the numbers back it."""
     pm, pb = why.get("pModel"), why.get("pBook")
-    why["group"] = "Your in-game bet" if in_game else "Other bot"
-    who = "You placed this during the game" if in_game else "Placed by your other bot"
+    why["group"] = "Your Robinhood bet" if robinhood else "Your in-game bet" if in_game else "Other bot"
+    who = ("You placed this on Robinhood (price estimated from Kalshi trades at the time)" if robinhood
+           else "You placed this during the game" if in_game else "Placed by your other bot")
     if in_game and not any(p.startswith("Placed mid-game") for p in why.get("points", [])):
         why.setdefault("points", []).append("Placed mid-game: the model and book numbers above are pregame, so they ignore "
                                             "what had already happened; the live Kalshi price is the better guide.")
@@ -548,6 +579,24 @@ def main():
         in_game = g is not None and min(x["created_time"] for x in fl) > g["start"]
         rows.append(dict(ticker=t, outcome=side, kind="single", wave="Manual (in-game)" if in_game else "Other bot", p=None, p_model=None, ev=None,
                          limit_price=price, order_id=None, legs="[]", title="", fills=fl))
+    # bets placed by hand on Robinhood (not visible through the Kalshi API), listed in data/manual_bets.json.
+    # A single is {"day", "ticker", "side", "count", "price", "time"}; a combo has "legs": [[ticker, side], ...]
+    # instead of ticker/side. Each is tracked against the matching Kalshi market(s); a line Kalshi doesn't
+    # list (e.g. a 40+ strike) is priced between its neighbouring strikes and settled from the box score.
+    manual = json.loads(MANUAL.read_text()) if MANUAL.exists() else []
+    for i, b in enumerate(manual):
+        if b.get("day") != str(day):
+            continue
+        side, price = b.get("side", "yes"), float(b["price"])
+        fl = [{"count_fp": str(b["count"]), "side": side, "yes_price_dollars": str(price if side == "yes" else 1 - price),
+               "no_price_dollars": str(price if side == "no" else 1 - price), "fee_cost": "0", "created_time": b["time"]}]
+        if b.get("legs"):
+            rows.append(dict(ticker=f"RH{i}-{tag}", outcome="yes", kind="parlay", wave="Manual (Robinhood)", p=None, p_model=None,
+                             ev=None, limit_price=price, order_id=None, legs=json.dumps([t for t, _ in b["legs"]]),
+                             title=" + ".join(f"{t} {sd}" for t, sd in b["legs"]), fills=fl, source="robinhood"))
+        else:
+            rows.append(dict(ticker=b["ticker"], outcome=side, kind="single", wave="Manual (Robinhood)", p=None, p_model=None, ev=None,
+                             limit_price=price, order_id=None, legs="[]", title="", fills=fl, source="robinhood"))
     game_teams, games_by_code = {}, {}
     for r in rows:
         for t in [r["ticker"]] + json.loads(r["legs"] or "[]"):
@@ -567,10 +616,20 @@ def main():
         if g["state"] != "pre":
             boxes.update(box_scores(g["id"]))
 
+    mkt_cache = {}
+    for r in rows:
+        if r.get("source") != "robinhood":
+            continue
+        for t in ([r["ticker"]] if r["kind"] == "single" else json.loads(r["legs"])):
+            try:
+                mkt_cache[t] = k.market(t)
+            except Exception:
+                mkt_cache[t] = synthetic_market(k, t, games_by_code, boxes)
+
     reasons = json.loads(REASONS.read_text()) if REASONS.exists() else {}
     reasoner = Reasoner(k)
     reasoner.lines = slate.espn_lines(day)
-    mkt_cache, bets, players = {}, [], {}
+    bets, players = [], {}
     for r in rows:
         fl = r.get("fills") or (by_ticker.get(r["ticker"], []) if r["kind"] == "parlay" else by_order.get(r["order_id"], []))
         side = r["outcome"]
@@ -585,7 +644,7 @@ def main():
                 leg_side = r["title"].split(" + ")[i].rsplit(" ", 1)[-1] if " + " in r["title"] else "yes"
                 leg, name = build_leg(k, t, leg_side, games_by_code, boxes, mkt_cache)
                 legs.append(leg)
-            m = mkt_cache.setdefault(r["ticker"], k.market(r["ticker"]))
+            m = {} if r.get("source") == "robinhood" else mkt_cache.setdefault(r["ticker"], k.market(r["ticker"]))
             status = result(m, "yes")
             if status == "live":
                 status = "lost" if any(l["status"] == "lost" for l in legs) else "won" if all(l["status"] == "won" for l in legs) else "live"
@@ -603,18 +662,20 @@ def main():
                 players[l["player"]] = boxes.get(l["player"]) or {"name": l["playerName"], "team": ticker_team(l["ticker"], games_by_code)}
         code = parse_ticker(r["ticker"])[1] if r["kind"] != "parlay" else parse_ticker(json.loads(r["legs"])[0])[1]
         g = games_by_code.get(code)
-        bid = "k-" + r["ticker"].lower() + ("-no" if side == "no" else "")
+        bid = ("rh-" if r.get("source") == "robinhood" else "k-") + r["ticker"].lower() + ("-no" if side == "no" else "")
         if bid not in reasons:
             try:
                 reasons[bid] = reasoner.explain(r, legs, game_teams)
             except Exception as e:   # explanation is nice to have; never block the dashboard on it
                 reasons[bid] = dict(points=[f"Explanation unavailable: {e}"], wave=r["wave"], p=r["p"], pModel=r["p_model"], ev=r["ev"])
-        if r["wave"] in ("Other bot", "Manual (in-game)"):
+        if r.get("source") == "robinhood":
+            reasons[bid] = other_bot_verdict(reasons[bid], r["limit_price"], robinhood=True)
+        elif r["wave"] in ("Other bot", "Manual (in-game)"):
             reasons[bid] = other_bot_verdict(reasons[bid], r["limit_price"], in_game=r["wave"] != "Other bot")
         first = min(x["created_time"] for x in fl)
         bets.append(dict(id=bid, title=title, contracts=round(n, 2), price=round(cost / n, 4), cost=round(cost + fees, 2),
                          fees=round(fees, 2), filled=dt.datetime.fromisoformat(first.replace("Z", "+00:00")).astimezone(PT).strftime("%-I:%M %p PT"),
-                         placed=first, game=g["id"] if g else code, gameLabel=g["label"] if g else code, source="kalshi",
+                         placed=first, game=g["id"] if g else code, gameLabel=g["label"] if g else code, source=r.get("source", "kalshi"),
                          ticker=r["ticker"], legs=legs, pWin=round(p_win, 4), status=status, payout=round(n, 2),
                          expectedValue=round(n * p_win, 2), why=reasons[bid]))
     REASONS.write_text(json.dumps(reasons, indent=1, default=float))
