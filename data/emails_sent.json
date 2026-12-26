@@ -55,5 +55,6 @@
  "placed:2026-12-25 1000 GBCHI": true,
  "placed:2026-12-25 1330 BUFDEN": true,
  "settled:2026-12-25 1000 GBCHI": true,
- "placed:2026-12-25 1715 LARSEA": true
+ "placed:2026-12-25 1715 LARSEA": true,
+ "settled:2026-12-25 1330 BUFDEN": true
 }
