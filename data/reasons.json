@@ -4106,5 +4106,202 @@
   ],
   "group": "A \u00b7 game line",
   "verdict": "Price-shopping bet: same outcome, cheaper on Kalshi than at the books."
+ },
+ "k-kxnflrecyds-26dec25larsea-searshaheed22-20": {
+  "p": 0.420005360896146,
+  "pModel": 0.33086470205407154,
+  "ev": -0.057382639103854036,
+  "wave": "Other bot",
+  "pBook": 0.4794324667908623,
+  "points": [
+   "Model projects 9 receiving yards (80% range 0\u201344) vs the line of 19.5: 33% for the over.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 16.5, 18.5; converted to Kalshi's line that's 48% for this side, vs a price of 46\u00a2.",
+   "Last 5 games: 8, 0, 22, 17, 0. This side would have won 1 of 5.",
+   "Usage over the last 4 games: 1.5 targets a game (WR).",
+   "SEA is a 3.5-point favorite vs LA (total 38.5). LA's defense ranks #7 vs the pass and #6 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "Other bot",
+  "verdict": "Placed by your other bot. Break-even after fees is 48%. The sportsbooks rate it above that; our model don't, so it's a judgment call."
+ },
+ "k-kxnflrecyds-26dec25larsea-seajsmithnjigba11-110-no": {
+  "p": 0.6212893952043004,
+  "pModel": 0.7132305018390125,
+  "ev": -0.0014967440139170424,
+  "wave": "Other bot",
+  "pBook": 0.5599953241144924,
+  "points": [
+   "Model projects 76 receiving yards (80% range 23\u2013158) vs the line of 109.5: 71% for the under.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 97.5, 101.5, 102.5; converted to Kalshi's line that's 56% for this side, vs a price of 61\u00a2.",
+   "Last 5 games: 171, 138, 32, 171, 65. This side would have won 2 of 5.",
+   "Usage over the last 4 games: 7.0 targets a game (WR).",
+   "SEA is a 3.5-point favorite vs LA (total 38.5). LA's defense ranks #7 vs the pass and #6 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "Other bot",
+  "verdict": "Placed by your other bot. Break-even after fees is 62%. Our model rate it above that; the sportsbooks don't, so it's a judgment call."
+ },
+ "rh-kxnflpassint-26dec25larsea-larmstafford9-2": {
+  "p": null,
+  "pModel": null,
+  "ev": null,
+  "wave": "Manual (Robinhood)",
+  "pBook": null,
+  "points": [],
+  "group": "Your Robinhood bet",
+  "verdict": "You placed this on Robinhood (price estimated from Kalshi trades at the time). Our model has no read on this market."
+ },
+ "rh-kxnflrshyds-26dec25larsea-seajmixon28-25": {
+  "p": null,
+  "pModel": null,
+  "ev": null,
+  "wave": "Manual (Robinhood)",
+  "pBook": null,
+  "points": [
+   "Joe Mixon: no season data found for the explanation."
+  ],
+  "group": "Your Robinhood bet",
+  "verdict": "You placed this on Robinhood (price estimated from Kalshi trades at the time). Our model has no read on this market."
+ },
+ "rh-kxnflrecyds-26dec25larsea-seathorton15-5": {
+  "p": 0.49101983279881617,
+  "pModel": 0.5047560887183913,
+  "ev": 0.013631832798816145,
+  "wave": "Manual (Robinhood)",
+  "pBook": 0.48186232885243274,
+  "points": [
+   "Model projects 5 receiving yards (80% range 0\u201339) vs the line of 4.5: 50% for the over.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 3.5, 4.5; converted to Kalshi's line that's 48% for this side, vs a price of 46\u00a2.",
+   "Last 5 games: 0, 26, 22, 0, 9. This side would have won 3 of 5.",
+   "Usage over the last 4 games: 2.5 targets a game (WR).",
+   "SEA is a 3.5-point favorite vs LA (total 38.5). LA's defense ranks #7 vs the pass and #6 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "Your Robinhood bet",
+  "verdict": "You placed this on Robinhood (price estimated from Kalshi trades at the time). Break-even after fees is 48%. Our model and the sportsbooks both rate it above that: a sound bet."
+ },
+ "rh-kxnflrecyds-26dec25larsea-seaabarner88-20": {
+  "p": 0.481740494410739,
+  "pModel": 0.4022214196680498,
+  "ev": -0.025752505589260975,
+  "wave": "Manual (Robinhood)",
+  "pBook": 0.5347532109058651,
+  "points": [
+   "Model projects 15 receiving yards (80% range 0\u201348) vs the line of 19.5: 40% for the over.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 17.5, 19.5, 24.5; converted to Kalshi's line that's 53% for this side, vs a price of 49\u00a2.",
+   "Last 5 games: 19, 16, 34, 10, 48. This side would have won 2 of 5.",
+   "Usage over the last 4 games: 3.2 targets a game (TE).",
+   "SEA is a 3.5-point favorite vs LA (total 38.5). LA's defense ranks #7 vs the pass and #6 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "Your Robinhood bet",
+  "verdict": "You placed this on Robinhood (price estimated from Kalshi trades at the time). Break-even after fees is 51%. The sportsbooks rate it above that; our model don't, so it's a judgment call."
+ },
+ "rh-kxnflpasstds-26dec25larsea-seasdarnold14-2": {
+  "p": 0.4180971301208597,
+  "pModel": 0.3705946094779148,
+  "ev": -0.03915086987914031,
+  "wave": "Manual (Robinhood)",
+  "pBook": 0.4497654772161564,
+  "points": [
+   "Model projects 1 passing TDs (80% range 0\u20133) vs the line of 1.5: 37% for the over.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 1.5; converted to Kalshi's line that's 45% for this side, vs a price of 44\u00a2.",
+   "Last 5 games: 2, 2, 0, 5, 2. This side would have won 4 of 5.",
+   "Usage over the last 4 games: 22 pass attempts a game (QB).",
+   "SEA is a 3.5-point favorite vs LA (total 38.5). LA's defense ranks #7 vs the pass and #6 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "Your Robinhood bet",
+  "verdict": "You placed this on Robinhood (price estimated from Kalshi trades at the time). Break-even after fees is 46%. Neither our model nor the sportsbooks get there; our numbers don't support this one."
+ },
+ "rh-kxnfltd-26dec25larsea-larbcorum24-1": {
+  "p": null,
+  "pModel": null,
+  "ev": null,
+  "wave": "Manual (Robinhood)",
+  "pBook": null,
+  "points": [],
+  "group": "Your Robinhood bet",
+  "verdict": "You placed this on Robinhood (price estimated from Kalshi trades at the time). Our model has no read on this market."
+ },
+ "rh-kxnfltd-26dec25larsea-seaewilson23-1": {
+  "p": null,
+  "pModel": null,
+  "ev": null,
+  "wave": "Manual (Robinhood)",
+  "pBook": null,
+  "points": [],
+  "group": "Your Robinhood bet",
+  "verdict": "You placed this on Robinhood (price estimated from Kalshi trades at the time). Our model has no read on this market."
+ },
+ "rh-kxnfltd-26dec25larsea-seaabarner88-1": {
+  "p": null,
+  "pModel": null,
+  "ev": null,
+  "wave": "Manual (Robinhood)",
+  "pBook": null,
+  "points": [],
+  "group": "Your Robinhood bet",
+  "verdict": "You placed this on Robinhood (price estimated from Kalshi trades at the time). Our model has no read on this market."
+ },
+ "rh-rh8-26dec25": {
+  "points": [
+   "Explanation unavailable: "
+  ],
+  "wave": "Manual (Robinhood)",
+  "p": null,
+  "pModel": null,
+  "ev": null,
+  "group": "Your Robinhood bet",
+  "verdict": "You placed this on Robinhood (price estimated from Kalshi trades at the time). Our model has no read on this market."
+ },
+ "rh-rh9-26dec25": {
+  "points": [
+   "Explanation unavailable: "
+  ],
+  "wave": "Manual (Robinhood)",
+  "p": null,
+  "pModel": null,
+  "ev": null,
+  "group": "Your Robinhood bet",
+  "verdict": "You placed this on Robinhood (price estimated from Kalshi trades at the time). Our model has no read on this market."
+ },
+ "rh-kxnflrryds-26dec25larsea-larkwilliams23-40": {
+  "points": [
+   "Explanation unavailable: GET /markets/KXNFLRRYDS-26DEC25LARSEA-LARKWILLIAMS23-40 -> 404: {\"error\":{\"code\":\"not_found\",\"message\":\"not found\"}}"
+  ],
+  "wave": "Manual (Robinhood)",
+  "p": null,
+  "pModel": null,
+  "ev": null,
+  "group": "Your Robinhood bet",
+  "verdict": "You placed this on Robinhood (price estimated from Kalshi trades at the time). Our model has no read on this market."
+ },
+ "rh-kxnflrecyds-26dec25larsea-seajsmithnjigba11-100-no": {
+  "p": 0.5629702492540511,
+  "pModel": 0.6597273954874658,
+  "ev": 0.03547724925405114,
+  "wave": "Manual (Robinhood)",
+  "pBook": 0.49846548509844124,
+  "points": [
+   "Model projects 76 receiving yards (80% range 23\u2013158) vs the line of 99.5: 66% for the under.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 97.5, 101.5, 102.5; converted to Kalshi's line that's 50% for this side, vs a price of 51\u00a2.",
+   "Last 5 games: 171, 138, 32, 171, 65. This side would have won 2 of 5.",
+   "Usage over the last 4 games: 7.0 targets a game (WR).",
+   "SEA is a 3.5-point favorite vs LA (total 38.5). LA's defense ranks #7 vs the pass and #6 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "Your Robinhood bet",
+  "verdict": "You placed this on Robinhood (price estimated from Kalshi trades at the time). Break-even after fees is 53%. Our model rate it above that; the sportsbooks don't, so it's a judgment call."
+ },
+ "rh-kxnflpassyds-26dec25larsea-seasdarnold14-225": {
+  "p": 0.42233322205960333,
+  "pModel": 0.22065161626378457,
+  "ev": -0.14995502794039672,
+  "wave": "Manual (Robinhood)",
+  "pBook": 0.5567876259234825,
+  "points": [
+   "Model projects 171 passing yards (80% range 102\u2013257) vs the line of 224.5: 22% for the over.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 223.5, 243.5, 246.5; converted to Kalshi's line that's 56% for this side, vs a price of 56\u00a2.",
+   "Last 5 games: 188, 211, 137, 234, 221. This side would have won 1 of 5.",
+   "Usage over the last 4 games: 22 pass attempts a game (QB).",
+   "SEA is a 3.5-point favorite vs LA (total 38.5). LA's defense ranks #7 vs the pass and #6 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "Your Robinhood bet",
+  "verdict": "You placed this on Robinhood (price estimated from Kalshi trades at the time). Break-even after fees is 57%. Neither our model nor the sportsbooks get there; our numbers don't support this one."
  }
 }
