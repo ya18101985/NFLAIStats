@@ -3967,5 +3967,144 @@
   ],
   "group": "L \u00b7 loosened rule",
   "verdict": "No bet passed the strict rule for this wave; this was the closest the sportsbooks came to backing one."
+ },
+ "k-kxnfl2hspread-26dec25bufden-buf3-no": {
+  "p": 0.5839511569053955,
+  "pModel": 0.5963587955791364,
+  "ev": 0.006703156905395399,
+  "wave": "2026-12-25 1330 BUFDEN",
+  "pBook": 0.5963587955791364,
+  "points": [
+   "Kalshi market: \"Buffalo wins by over 2.5 points\" (2nd half), we hold NO at 56\u00a2.",
+   "Sportsbooks' price for the same outcome, with their margin removed: 60% (Pinnacle counts double; alternate lines used where Kalshi's number differs).",
+   "No stat model for game lines: the bet is that Kalshi is cheaper than the sportsbooks."
+  ],
+  "group": "A \u00b7 game line",
+  "verdict": "Price-shopping bet: same outcome, cheaper on Kalshi than at the books."
+ },
+ "k-kxnflrshyds-26dec25bufden-bufjcook4-70": {
+  "p": 0.7523200544646911,
+  "pModel": 0.8263877081036628,
+  "ev": 0.018208054464691106,
+  "wave": "2026-12-25 1330 BUFDEN",
+  "pBook": 0.7467557216277741,
+  "points": [
+   "Model projects 112 rushing yards (80% range 61\u2013184) vs the line of 69.5: 83% for the over.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 92.5, 93.5, 95.5; converted to Kalshi's line that's 75% for this side, vs a price of 72\u00a2.",
+   "Last 5 games: 89, 117, 53, 96, 115. This side would have won 4 of 5.",
+   "Usage over the last 4 games: 22 touches a game (RB).",
+   "BUF is a 3-point favorite vs DEN (total 53.5). DEN's defense ranks #11 vs the pass and #16 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "L \u00b7 loosened rule",
+  "verdict": "No bet passed the strict rule for this wave; this was the closest the sportsbooks came to backing one."
+ },
+ "k-kxnflspread-26dec25bufden-buf3-no": {
+  "p": 0.4667134300300291,
+  "pModel": 0.4760191857571844,
+  "ev": -0.0006115699699709432,
+  "wave": "2026-12-25 1330 BUFDEN",
+  "pBook": 0.4760029218752244,
+  "points": [
+   "Kalshi market: \"Buffalo wins by over 2.5 points\" (game), we hold NO at 45\u00a2.",
+   "Sportsbooks' price for the same outcome, with their margin removed: 48% (Pinnacle counts double; alternate lines used where Kalshi's number differs).",
+   "No stat model for game lines: the bet is that Kalshi is cheaper than the sportsbooks."
+  ],
+  "group": "A \u00b7 game line",
+  "verdict": "Price-shopping bet: same outcome, cheaper on Kalshi than at the books."
+ },
+ "k-kxnflrshatt-26dec25bufden-denbnix10-3": {
+  "p": 0.6424532294878593,
+  "pModel": 0.6304045412351489,
+  "ev": -0.003863770512140683,
+  "wave": "2026-12-25 1330 BUFDEN",
+  "pBook": 0.6585449235709671,
+  "points": [
+   "Model projects 3 carries (80% range 1\u20136) vs the line of 2.5: 62% for the over.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 3.5; converted to Kalshi's line that's 66% for this side, vs a price of 63\u00a2.",
+   "Last 5 games: 6, 1, 2, 5, 4. This side would have won 3 of 5.",
+   "Usage over the last 4 games: 36 pass attempts a game (QB).",
+   "DEN is a 3-point underdog vs BUF (total 53.5). BUF's defense ranks #14 vs the pass and #26 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "L \u00b7 loosened rule",
+  "verdict": "No bet passed the strict rule for this wave; this was the closest the sportsbooks came to backing one."
+ },
+ "k-kxnflrecyds-26dec25bufden-bufdmoore2-55": {
+  "p": 0.4643535204223135,
+  "pModel": 0.48557238950388343,
+  "ev": -0.023083479577686552,
+  "wave": "Manual (in-game)",
+  "pBook": 0.45020760770126683,
+  "points": [
+   "Model projects 54 receiving yards (80% range 11\u2013123) vs the line of 54.5: 49% for the over.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 47.5, 48.5, 52.5; converted to Kalshi's line that's 45% for this side, vs a price of 47\u00a2.",
+   "Last 5 games: 91, 15, 35, 98, 113. This side would have won 3 of 5.",
+   "Usage over the last 4 games: 6.8 targets a game (WR).",
+   "BUF is a 3-point favorite vs DEN (total 53.5). DEN's defense ranks #11 vs the pass and #16 vs the run by EPA allowed (1 = best).",
+   "Placed mid-game: the model and book numbers above are pregame, so they ignore what had already happened; the live Kalshi price is the better guide."
+  ],
+  "group": "Your in-game bet",
+  "verdict": "You placed this during the game. Break-even after fees is 49% (pregame read). Neither our model nor the sportsbooks get there; our numbers don't support this one."
+ },
+ "k-kxnflpassyds-26dec25larsea-larmstafford9-225-no": {
+  "p": 0.6924681565881949,
+  "pModel": 0.7774071659843813,
+  "ev": 0.016760156588194908,
+  "wave": "2026-12-25 1715 LARSEA",
+  "pBook": 0.6757550461241102,
+  "points": [
+   "Model projects 177 passing yards (80% range 112\u2013255) vs the line of 224.5: 78% for the under.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 192.5, 196.5, 197.5; converted to Kalshi's line that's 68% for this side, vs a price of 66\u00a2.",
+   "Last 5 games: 249, 140, 126, 236, 180. This side would have won 3 of 5.",
+   "Usage over the last 4 games: 27 pass attempts a game (QB).",
+   "LA is a 3.5-point underdog vs SEA (total 38.5). SEA's defense ranks #5 vs the pass and #2 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "A \u00b7 books back it",
+  "verdict": "Both the sportsbooks and the model rate this side above Kalshi's price."
+ },
+ "k-kxnflpassatt-26dec25larsea-larmstafford9-33-no": {
+  "p": 0.6060712499684793,
+  "pModel": 0.6527497744405202,
+  "ev": -0.0008617500315206972,
+  "wave": "2026-12-25 1715 LARSEA",
+  "pBook": 0.5984843572564289,
+  "points": [
+   "Model projects 30 pass attempts (80% range 21\u201339) vs the line of 32.5: 66% for the under.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 30.5, 31.5; converted to Kalshi's line that's 60% for this side, vs a price of 59\u00a2.",
+   "Last 5 games: 26, 23, 22, 34, 28. This side would have won 4 of 5.",
+   "Usage over the last 4 games: 27 pass attempts a game (QB).",
+   "LA is a 3.5-point underdog vs SEA (total 38.5). SEA's defense ranks #5 vs the pass and #2 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "L \u00b7 loosened rule",
+  "verdict": "No bet passed the strict rule for this wave; this was the closest the sportsbooks came to backing one."
+ },
+ "k-kxnflrshyds-26dec25larsea-seaewilson23-60-no": {
+  "p": 0.6250355919119923,
+  "pModel": 0.6441862371920359,
+  "ev": -0.0016174080880076713,
+  "wave": "2026-12-25 1715 LARSEA",
+  "pBook": 0.6150603475461933,
+  "points": [
+   "Model projects 41 rushing yards (80% range 13\u201386) vs the line of 59.5: 72% for the under.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 47.5, 48.5, 49.5; converted to Kalshi's line that's 62% for this side, vs a price of 61\u00a2.",
+   "Last 5 games: 52, 100, 87, 72, 49. This side would have won 2 of 5.",
+   "Usage over the last 4 games: 16 touches a game (RB).",
+   "SEA is a 3.5-point favorite vs LA (total 38.5). LA's defense ranks #7 vs the pass and #6 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "L \u00b7 loosened rule",
+  "verdict": "No bet passed the strict rule for this wave; this was the closest the sportsbooks came to backing one."
+ },
+ "k-kxnfl1hteamtotal-26dec25larsea-lar10-no": {
+  "p": 0.5830252902442747,
+  "pModel": 0.5928932717775353,
+  "ev": -0.004131709755725212,
+  "wave": "2026-12-25 1715 LARSEA",
+  "pBook": 0.5928932717775353,
+  "points": [
+   "Kalshi market: \"Los Angeles R over 9.5 points\" (1st half), we hold NO at 57\u00a2.",
+   "Sportsbooks' price for the same outcome, with their margin removed: 59% (Pinnacle counts double; alternate lines used where Kalshi's number differs).",
+   "No stat model for game lines: the bet is that Kalshi is cheaper than the sportsbooks."
+  ],
+  "group": "A \u00b7 game line",
+  "verdict": "Price-shopping bet: same outcome, cheaper on Kalshi than at the books."
  }
 }
