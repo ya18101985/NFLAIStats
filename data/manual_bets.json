@@ -1,0 +1,9 @@
+[
+ {"day": "2026-12-25", "ticker": "KXNFLRECYDS-26DEC25LARSEA-SEAJSMITHNJIGBA11-100", "side": "no", "count": 190, "price": 0.50, "time": "2026-12-26T01:15:00Z", "note": "Jaxon Smith-Njigba under 99.5 rec yds; price estimated"},
+ {"day": "2026-12-25", "ticker": "KXNFLRSHYDS-26DEC25LARSEA-LARKWILLIAMS23-40", "side": "yes", "count": 380, "price": 0.19, "time": "2026-12-26T01:15:00Z", "note": "Kyren Williams over 39.5 rush yds; price estimated"},
+ {"day": "2026-12-25", "ticker": "KXNFLSPREAD-26DEC25LARSEA-SEA4", "side": "yes", "count": 734, "price": 0.52, "time": "2026-12-26T01:10:00Z", "note": "Seahawks -3.5; price estimated"},
+ {"day": "2026-12-25", "ticker": "KXNFLTD-26DEC25LARSEA-SEAABARNER88-1", "side": "yes", "count": 616, "price": 0.31, "time": "2026-12-26T01:09:00Z", "note": "AJ Barner anytime TD; filled at 31c"},
+ {"day": "2026-12-25", "ticker": "KXNFLTD-26DEC25LARSEA-SEAEWILSON23-1", "side": "yes", "count": 380, "price": 0.40, "time": "2026-12-26T01:09:00Z", "note": "Emanuel Wilson anytime TD; price estimated"},
+ {"day": "2026-12-25", "ticker": "KXNFLTD-26DEC25LARSEA-LARBCORUM24-1", "side": "yes", "count": 114, "price": 0.43, "time": "2026-12-26T01:09:00Z", "note": "Blake Corum anytime TD; price estimated"},
+ {"day": "2026-12-25", "ticker": "KXNFLPASSTDS-26DEC25LARSEA-SEASDARNOLD14-2", "side": "yes", "count": 439, "price": 0.44, "time": "2026-12-26T01:08:00Z", "note": "Sam Darnold over 1.5 pass TDs; price estimated"}
+]

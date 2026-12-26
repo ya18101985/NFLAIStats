@@ -6,6 +6,7 @@ data/*
 !data/reasons.json
 !data/dashboard_history.json
 !data/emails_sent.json
+!data/manual_bets.json
 # the real ledger is tracked so cloud runs can read and update it; dry runs are not
 ledger/dryrun.db
 # never commit credentials
