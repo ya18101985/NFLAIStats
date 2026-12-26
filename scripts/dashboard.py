@@ -42,7 +42,8 @@ PROPS = {"KXNFLRECYDS": ("recYds", "yds", "receiving yards"), "KXNFLREC": ("rece
          "KXNFLRSHYDS": ("rushYds", "yds", "rushing yards"), "KXNFLRSHATT": ("rushAtt", "car", "carries"),
          "KXNFLRRYDS": ("rushRecYds", "yds", "rush + rec yards"), "KXNFLPASSYDS": ("passYds", "yds", "passing yards"),
          "KXNFLPASSATT": ("passAtt", "att", "pass attempts"), "KXNFLPASSCOMP": ("passComp", "cmp", "completions"),
-         "KXNFLPASSTDS": ("passTds", "TD", "passing TDs"), "KXNFLTD": ("tds", "TD", "rush + rec TDs (anytime TD)")}
+         "KXNFLPASSTDS": ("passTds", "TD", "passing TDs"), "KXNFLTD": ("tds", "TD", "rush + rec TDs (anytime TD)"),
+         "KXNFLPASSINT": ("ints", "INT", "interceptions thrown")}
 MODEL_STAT = {"KXNFLRECYDS": "receiving_yards", "KXNFLREC": "receptions", "KXNFLRSHYDS": "rushing_yards",
               "KXNFLRSHATT": "carries", "KXNFLRRYDS": "rr_yards", "KXNFLPASSYDS": "passing_yards",
               "KXNFLPASSATT": "attempts", "KXNFLPASSCOMP": "completions", "KXNFLPASSTDS": "passing_tds"}
@@ -181,10 +182,38 @@ def game_line_info(series):
     return None, None
 
 
+def synthetic_market(k, ticker, games_by_code, boxes):
+    """A prop strike Kalshi doesn't list (e.g. KXNFLRRYDS-...-LARKWILLIAMS23-40): priced between the
+    nearest listed strikes for that player, and settled from the box score."""
+    series, code, rest = parse_ticker(ticker)
+    player, target = rest[0], int(rest[1])
+    near = sorted((int(m["ticker"].rsplit("-", 1)[1]), m) for m in k.markets(event_ticker=f"{series}-{code}")
+                  if m["ticker"].split("-")[2] == player)
+    lo = max((x for x in near if x[0] < target), default=None, key=lambda x: x[0])
+    hi = min((x for x in near if x[0] > target), default=None, key=lambda x: x[0])
+    base = (lo or hi)[1]
+    q = lambda m: mid(m, "yes") or 0.0
+    if lo and hi:
+        y = q(lo[1]) + (q(hi[1]) - q(lo[1])) * (target - lo[0]) / (hi[0] - lo[0])
+    else:
+        y = q(base)
+    name = base["title"].split(":")[0].strip()
+    m = dict(ticker=ticker, title=f"{name}: {target}+", floor_strike=target - 0.5, status="active", result="",
+             last_price_dollars=f"{y:.4f}")
+    key = PROPS[series][0]
+    cur = stat_value(boxes.get(slug(name)), key)
+    g = games_by_code.get(code)
+    if cur >= target:
+        m.update(status="settled", result="yes")
+    elif g is not None and g["state"] == "post":
+        m.update(status="settled", result="no")
+    return m
+
+
 # ---- one leg ------------------------------------------------------------------------------
 
 def build_leg(k, ticker, side, games_by_code, boxes, mkt_cache):
-    m = mkt_cache.setdefault(ticker, k.market(ticker))
+    m = mkt_cache[ticker] if ticker in mkt_cache else mkt_cache.setdefault(ticker, k.market(ticker))
     series, code, rest = parse_ticker(ticker)
     g = games_by_code.get(code)
     p = mid(m, side)
@@ -550,17 +579,24 @@ def main():
         in_game = g is not None and min(x["created_time"] for x in fl) > g["start"]
         rows.append(dict(ticker=t, outcome=side, kind="single", wave="Manual (in-game)" if in_game else "Other bot", p=None, p_model=None, ev=None,
                          limit_price=price, order_id=None, legs="[]", title="", fills=fl))
-    # bets placed by hand on Robinhood (not visible through the Kalshi API), listed in data/manual_bets.json
-    # as {"day", "ticker", "side", "count", "price", "time"}; tracked against the same Kalshi market
+    # bets placed by hand on Robinhood (not visible through the Kalshi API), listed in data/manual_bets.json.
+    # A single is {"day", "ticker", "side", "count", "price", "time"}; a combo has "legs": [[ticker, side], ...]
+    # instead of ticker/side. Each is tracked against the matching Kalshi market(s); a line Kalshi doesn't
+    # list (e.g. a 40+ strike) is priced between its neighbouring strikes and settled from the box score.
     manual = json.loads(MANUAL.read_text()) if MANUAL.exists() else []
-    for b in manual:
+    for i, b in enumerate(manual):
         if b.get("day") != str(day):
             continue
-        side, price = b["side"], float(b["price"])
+        side, price = b.get("side", "yes"), float(b["price"])
         fl = [{"count_fp": str(b["count"]), "side": side, "yes_price_dollars": str(price if side == "yes" else 1 - price),
                "no_price_dollars": str(price if side == "no" else 1 - price), "fee_cost": "0", "created_time": b["time"]}]
-        rows.append(dict(ticker=b["ticker"], outcome=side, kind="single", wave="Manual (Robinhood)", p=None, p_model=None, ev=None,
-                         limit_price=price, order_id=None, legs="[]", title="", fills=fl, source="robinhood"))
+        if b.get("legs"):
+            rows.append(dict(ticker=f"RH{i}-{tag}", outcome="yes", kind="parlay", wave="Manual (Robinhood)", p=None, p_model=None,
+                             ev=None, limit_price=price, order_id=None, legs=json.dumps([t for t, _ in b["legs"]]),
+                             title=" + ".join(f"{t} {sd}" for t, sd in b["legs"]), fills=fl, source="robinhood"))
+        else:
+            rows.append(dict(ticker=b["ticker"], outcome=side, kind="single", wave="Manual (Robinhood)", p=None, p_model=None, ev=None,
+                             limit_price=price, order_id=None, legs="[]", title="", fills=fl, source="robinhood"))
     game_teams, games_by_code = {}, {}
     for r in rows:
         for t in [r["ticker"]] + json.loads(r["legs"] or "[]"):
@@ -580,10 +616,20 @@ def main():
         if g["state"] != "pre":
             boxes.update(box_scores(g["id"]))
 
+    mkt_cache = {}
+    for r in rows:
+        if r.get("source") != "robinhood":
+            continue
+        for t in ([r["ticker"]] if r["kind"] == "single" else json.loads(r["legs"])):
+            try:
+                mkt_cache[t] = k.market(t)
+            except Exception:
+                mkt_cache[t] = synthetic_market(k, t, games_by_code, boxes)
+
     reasons = json.loads(REASONS.read_text()) if REASONS.exists() else {}
     reasoner = Reasoner(k)
     reasoner.lines = slate.espn_lines(day)
-    mkt_cache, bets, players = {}, [], {}
+    bets, players = [], {}
     for r in rows:
         fl = r.get("fills") or (by_ticker.get(r["ticker"], []) if r["kind"] == "parlay" else by_order.get(r["order_id"], []))
         side = r["outcome"]
@@ -598,7 +644,7 @@ def main():
                 leg_side = r["title"].split(" + ")[i].rsplit(" ", 1)[-1] if " + " in r["title"] else "yes"
                 leg, name = build_leg(k, t, leg_side, games_by_code, boxes, mkt_cache)
                 legs.append(leg)
-            m = mkt_cache.setdefault(r["ticker"], k.market(r["ticker"]))
+            m = {} if r.get("source") == "robinhood" else mkt_cache.setdefault(r["ticker"], k.market(r["ticker"]))
             status = result(m, "yes")
             if status == "live":
                 status = "lost" if any(l["status"] == "lost" for l in legs) else "won" if all(l["status"] == "won" for l in legs) else "live"
