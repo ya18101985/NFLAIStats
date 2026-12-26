@@ -29,3 +29,22 @@
 12:30:52   placed Bo Nix carries over 2.5 YES 42 @ 0.63 ($26) -> partial 1/42
 12:30:55 2026-12-25 1330 BUFDEN: placed 4 singles; cash now $185
 12:30:56 emailed: NFAI bets placed: 2026-12-25 1330 BUFDEN (4 bets, $176.40)
+15:51:56 === cloud LIVE 2026-12-25: 2026-12-25 1715 LARSEA ===
+15:52:03 sleeping 23 min until 2026-12-25 1715 LARSEA
+16:14:59 --- 2026-12-25 1715 LARSEA ---
+16:15:01 cash $667.60, account $862.24, wave bankroll $667.60 (all_cash)
+16:15:48   skip 26DEC25LARSEA: ('Emanuel Wilson', 'receptions', 1.0, np.float64(2.1))
+16:15:48   skip 26DEC25LARSEA: ('Sam Darnold', 'attempts', 25.0, np.float64(29.9))
+16:15:48   skip 26DEC25LARSEA: ('Sam Darnold', 'completions', 16.0, np.float64(19.0))
+16:15:48   skip 26DEC25LARSEA: ('Xavier Smith', 'depth chart', 'role changed: WR3 two weeks ago, WR4 now')
+16:15:48   skip 26DEC25LARSEA: ('Colby Parkinson', 'depth chart', 'role changed: TE2 two weeks ago, TE1 now')
+16:15:48   skip 26DEC25LARSEA: ('Tyler Higbee', 'depth chart', 'role changed: TE1 two weeks ago, TE2 now')
+16:15:48   skip 26DEC25LARSEA: ('Tutu Atwell', 'depth chart', 'role changed: WR4 two weeks ago, WR2 now')
+16:15:48   skip 26DEC25LARSEA: ('Blake Corum', 'carries', 14.0, np.float64(17.0))
+16:15:48 544 priced sides (544 with sportsbook lines) -> 4 singles ($323), parlays $0
+16:15:48   placed Matthew Stafford passing_yards under 224.5 NO 197 @ 0.66 ($130) -> partial 5/197
+16:15:48   placed Matthew Stafford attempts under 32.5 NO 109 @ 0.59 ($64) -> filled 109/109
+16:15:48   placed Emanuel Wilson rushing_yards under 59.5 NO 106 @ 0.61 ($65) -> filled 106/106
+16:15:48   placed 1H Los Angeles R over 9.5 points NO NO 113 @ 0.57 ($64) -> filled 113/113
+16:15:52 2026-12-25 1715 LARSEA: placed 4 singles; cash now $465
+16:15:54 emailed: NFAI bets placed: 2026-12-25 1715 LARSEA (4 bets, $323.40)
