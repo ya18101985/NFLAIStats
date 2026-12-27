@@ -4474,5 +4474,202 @@
   ],
   "group": "Your in-game bet",
   "verdict": "You placed this during the game. Break-even after fees is 17% (pregame read). The sportsbooks rate it above that; our model don't, so it's a judgment call."
+ },
+ "k-kxnflrshyds-26dec27lacmia-lacohampton8-60": {
+  "p": 0.6370592690581073,
+  "pModel": 0.5974477771819396,
+  "ev": 0.0005672690581072851,
+  "wave": "2026-12-27 1000 ARINO+CARPIT+CLEBAL+LACMIA+NENYJ+TBATL",
+  "pBook": 0.6689138665851744,
+  "points": [
+   "Model projects 70 rushing yards (80% range 32\u2013125) vs the line of 59.5: 60% for the over.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 73.5, 74.5, 75.5; converted to Kalshi's line that's 67% for this side, vs a price of 62\u00a2.",
+   "Last 5 games: 89, 100, 49, 52, 44. This side would have won 2 of 5.",
+   "Usage over the last 4 games: 18 touches a game (RB).",
+   "LAC is a 4.5-point favorite vs MIA (total 42.5). MIA's defense ranks #28 vs the pass and #21 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "A \u00b7 books back it",
+  "verdict": "Both the sportsbooks and the model rate this side above Kalshi's price."
+ },
+ "k-kxnflrryds-26dec27clebal-cleqjudkins10-50-no": {
+  "p": 0.5105661653958176,
+  "pModel": 0.48590871634964994,
+  "ev": 0.003073165395817569,
+  "wave": "2026-12-27 1000 ARINO+CARPIT+CLEBAL+LACMIA+NENYJ+TBATL",
+  "pBook": 0.5327327932062975,
+  "points": [
+   "Model projects 54 rush + rec yards (80% range 21\u2013103) vs the line of 49.5: 46% for the under.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 43.5, 47.5, 50.5; converted to Kalshi's line that's 53% for this side, vs a price of 49\u00a2.",
+   "Last 5 games: 49, 45, 71, 66, 84. This side would have won 2 of 5.",
+   "Usage over the last 4 games: 14 touches a game (RB).",
+   "CLE is a 3-point underdog vs BAL (total 42.5). BAL's defense ranks #20 vs the pass and #11 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "L \u00b7 loosened rule",
+  "verdict": "No bet passed the strict rule for this wave; this was the closest the sportsbooks came to backing one."
+ },
+ "k-kxnfl4qspread-26dec27arino-no3": {
+  "p": 0.4932234042553192,
+  "pModel": 0.5053191489361702,
+  "ev": 0.005786404255319212,
+  "wave": "2026-12-27 1000 ARINO+CARPIT+CLEBAL+LACMIA+NENYJ+TBATL",
+  "pBook": 0.5053191489361702,
+  "points": [
+   "Kalshi market: \"New Orleans wins by over 2.5 points\" (4th quarter), we hold YES at 47\u00a2.",
+   "Sportsbooks' price for the same outcome, with their margin removed: 51% (Pinnacle counts double; alternate lines used where Kalshi's number differs).",
+   "No stat model for game lines: the bet is that Kalshi is cheaper than the sportsbooks."
+  ],
+  "group": "A \u00b7 game line",
+  "verdict": "Price-shopping bet: same outcome, cheaper on Kalshi than at the books."
+ },
+ "k-kxnflspread-26dec27clebal-bal3-no": {
+  "p": 0.48121731391571543,
+  "pModel": 0.4924533055938791,
+  "ev": 0.0038293139157154037,
+  "wave": "2026-12-27 1000 ARINO+CARPIT+CLEBAL+LACMIA+NENYJ+TBATL",
+  "pBook": 0.4924533055938791,
+  "points": [
+   "Kalshi market: \"Baltimore wins by over 2.5 points\" (game), we hold NO at 46\u00a2.",
+   "Sportsbooks' price for the same outcome, with their margin removed: 49% (Pinnacle counts double; alternate lines used where Kalshi's number differs).",
+   "No stat model for game lines: the bet is that Kalshi is cheaper than the sportsbooks."
+  ],
+  "group": "A \u00b7 game line",
+  "verdict": "Price-shopping bet: same outcome, cheaper on Kalshi than at the books."
+ },
+ "k-kxnflrshyds-26dec27tenlv-tencward1-10": {
+  "p": 0.6772987065958,
+  "pModel": 0.7484578759464231,
+  "ev": 0.011373706595800025,
+  "wave": "2026-12-27 1305 TENLV",
+  "pBook": 0.6655818817114344,
+  "points": [
+   "Model projects 20 rushing yards (80% range 4\u201346) vs the line of 9.5: 75% for the over.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 14.5, 15.5; converted to Kalshi's line that's 67% for this side, vs a price of 65\u00a2.",
+   "Last 5 games: 3, 43, 7, 33, 8. This side would have won 2 of 5.",
+   "Usage over the last 4 games: 34 pass attempts a game (QB).",
+   "TEN is a 2.5-point underdog vs LV (total 52.5). LV's defense ranks #29 vs the pass and #27 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "A \u00b7 books back it",
+  "verdict": "Both the sportsbooks and the model rate this side above Kalshi's price."
+ },
+ "k-kxnfl1hteamtotal-26dec27tenlv-lv17-no": {
+  "p": 0.6377469763564079,
+  "pModel": 0.6474956805091541,
+  "ev": 0.0012549763564078734,
+  "wave": "2026-12-27 1305 TENLV",
+  "pBook": 0.6474956805091541,
+  "points": [
+   "Kalshi market: \"Las Vegas over 16.5 points\" (1st half), we hold NO at 62\u00a2.",
+   "Sportsbooks' price for the same outcome, with their margin removed: 65% (Pinnacle counts double; alternate lines used where Kalshi's number differs).",
+   "No stat model for game lines: the bet is that Kalshi is cheaper than the sportsbooks."
+  ],
+  "group": "A \u00b7 game line",
+  "verdict": "Price-shopping bet: same outcome, cheaper on Kalshi than at the books."
+ },
+ "k-kxnflpassyds-26dec27tenlv-lvfmendoza15-200": {
+  "p": 0.7037718241926075,
+  "pModel": 0.8253392486342332,
+  "ev": 0.018294824192607494,
+  "wave": "2026-12-27 1305 TENLV",
+  "pBook": 0.6765440066723885,
+  "points": [
+   "Model projects 284 passing yards (80% range 183\u2013403) vs the line of 199.5: 83% for the over.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 231.5, 232.5, 234.5; converted to Kalshi's line that's 68% for this side, vs a price of 67\u00a2.",
+   "Last 5 games: 143, 267, 174, 211, 224. This side would have won 3 of 5.",
+   "Usage over the last 4 games: 27 pass attempts a game (QB).",
+   "LV is a 2.5-point favorite vs TEN (total 52.5). TEN's defense ranks #31 vs the pass and #25 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "L \u00b7 loosened rule",
+  "verdict": "No bet passed the strict rule for this wave; this was the closest the sportsbooks came to backing one."
+ },
+ "k-kxnflrshyds-26dec27tenlv-lvfmendoza15-30-no": {
+  "p": 0.7162146450081075,
+  "pModel": 0.7756568703722975,
+  "ev": 0.0015146450081075392,
+  "wave": "2026-12-27 1305 TENLV",
+  "pBook": 0.6950962832660921,
+  "points": [
+   "Model projects 16 rushing yards (80% range 1\u201340) vs the line of 29.5: 78% for the under.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 19.5, 20.5; converted to Kalshi's line that's 70% for this side, vs a price of 70\u00a2.",
+   "Last 5 games: 22, 22, 10, 19, 70. This side would have won 4 of 5.",
+   "Usage over the last 4 games: 27 pass attempts a game (QB).",
+   "LV is a 2.5-point favorite vs TEN (total 52.5). TEN's defense ranks #31 vs the pass and #25 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "L \u00b7 loosened rule",
+  "verdict": "No bet passed the strict rule for this wave; this was the closest the sportsbooks came to backing one."
+ },
+ "k-kxnflrshatt-26dec27sfkc-sfbpurdy13-5-no": {
+  "p": 0.622083181986305,
+  "pModel": 0.6344051564305946,
+  "ev": 0.025031181986305003,
+  "wave": "2026-12-27 1325 SFKC",
+  "pBook": 0.6479268003983101,
+  "points": [
+   "Model projects 4 carries (80% range 2\u20137) vs the line of 4.5: 64% for the under.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 3.5; converted to Kalshi's line that's 65% for this side, vs a price of 58\u00a2.",
+   "Last 5 games: 2, 0, 5, 8, 2. This side would have won 3 of 5.",
+   "Usage over the last 4 games: 30 pass attempts a game (QB).",
+   "SF is a 1.5-point favorite vs KC (total 47.5). KC's defense ranks #3 vs the pass and #5 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "A \u00b7 books back it",
+  "verdict": "Both the sportsbooks and the model rate this side above Kalshi's price."
+ },
+ "k-kxnfl1hteamtotal-26dec27sfkc-sf13-no": {
+  "p": 0.5000598045215859,
+  "pModel": 0.5107997207451228,
+  "ev": 0.002587804521585954,
+  "wave": "2026-12-27 1325 SFKC",
+  "pBook": 0.5185857323281917,
+  "points": [
+   "Kalshi market: \"San Francisco over 12.5 points\" (1st half), we hold NO at 48\u00a2.",
+   "Sportsbooks' price for the same outcome, with their margin removed: 52% (Pinnacle counts double; alternate lines used where Kalshi's number differs).",
+   "No stat model for game lines: the bet is that Kalshi is cheaper than the sportsbooks."
+  ],
+  "group": "A \u00b7 game line",
+  "verdict": "Price-shopping bet: same outcome, cheaper on Kalshi than at the books."
+ },
+ "k-kxnfl1hteamtotal-26dec27sfkc-kc11": {
+  "p": 0.5195333059046368,
+  "pModel": 0.5300475798637667,
+  "ev": 0.0020333059046367535,
+  "wave": "2026-12-27 1325 SFKC",
+  "pBook": 0.5322499192458188,
+  "points": [
+   "Kalshi market: \"Kansas City over 10.5 points\" (1st half), we hold YES at 50\u00a2.",
+   "Sportsbooks' price for the same outcome, with their margin removed: 53% (Pinnacle counts double; alternate lines used where Kalshi's number differs).",
+   "No stat model for game lines: the bet is that Kalshi is cheaper than the sportsbooks."
+  ],
+  "group": "A \u00b7 game line",
+  "verdict": "Price-shopping bet: same outcome, cheaper on Kalshi than at the books."
+ },
+ "k-kxnflgame-26dec27sfkc-kc": {
+  "p": 0.4743268863198184,
+  "pModel": null,
+  "ev": -0.033166113680181596,
+  "wave": "Other bot",
+  "pBook": 0.4743268863198184,
+  "points": [
+   "Kalshi market: \"Kansas City\" (game), we hold YES at 49\u00a2.",
+   "Sportsbooks' price for the same outcome, with their margin removed: 47% (Pinnacle counts double; alternate lines used where Kalshi's number differs).",
+   "No stat model for game lines: the bet is that Kalshi is cheaper than the sportsbooks."
+  ],
+  "group": "Other bot",
+  "verdict": "Placed by your other bot. Break-even after fees is 51%. Neither our model nor the sportsbooks get there; our numbers don't support this one."
+ },
+ "k-kxnflrecyds-26dec27sfkc-kctkelce87-60": {
+  "p": 0.4976570608572942,
+  "pModel": 0.4593962863113111,
+  "ev": -0.04977993914270581,
+  "wave": "Manual (in-game)",
+  "pBook": 0.5231642438879497,
+  "points": [
+   "Model projects 56 receiving yards (80% range 15\u2013124) vs the line of 59.5: 46% for the over.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 60.5, 62.5, 63.5; converted to Kalshi's line that's 52% for this side, vs a price of 53\u00a2.",
+   "Last 5 games: 74, 71, 14, 100, 62. This side would have won 4 of 5.",
+   "Usage over the last 4 games: 8.0 targets a game (TE).",
+   "KC is a 2.5-point underdog vs SF (total 47.5). SF's defense ranks #10 vs the pass and #4 vs the run by EPA allowed (1 = best).",
+   "Placed mid-game: the model and book numbers above are pregame, so they ignore what had already happened; the live Kalshi price is the better guide."
+  ],
+  "group": "Your in-game bet",
+  "verdict": "You placed this during the game. Break-even after fees is 55% (pregame read). Neither our model nor the sportsbooks get there; our numbers don't support this one."
  }
 }
