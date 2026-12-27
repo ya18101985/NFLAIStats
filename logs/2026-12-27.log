@@ -34,3 +34,21 @@
 09:47:28 2026-12-27 1000 ARINO+CARPIT+CLEBAL+LACMIA+NENYJ+TBATL: placed 4 singles; cash now $546
 09:47:29 2026-12-27 1000 ARINO+CARPIT+CLEBAL+LACMIA+NENYJ+TBATL: top-ups finished (earlier games settled); $270 bet in all
 09:47:31 emailed: NFAI bets placed: 2026-12-27 1000 ARINO+CARPIT+CLEBAL+LACMIA+NENYJ+TBATL (4 bets, $269.79)
+12:30:57 === cloud LIVE 2026-12-27: 2026-12-27 1305 TENLV, 2026-12-27 1325 SFKC ===
+12:31:05 sleeping 19 min until 2026-12-27 1305 TENLV
+12:50:00 --- 2026-12-27 1305 TENLV ---
+12:50:02 cash $546.29, account $727.58, wave bankroll $546.29 (sun_afternoon_first)
+12:50:46   skip 26DEC27TENLV: ('Ashton Jeanty', 'receiving_yards', 61.0, np.float64(34.9))
+12:50:46   skip 26DEC27TENLV: ('Ashton Jeanty', 'receptions', 6.0, np.float64(4.1))
+12:50:46   skip 26DEC27TENLV: ('Fernando Mendoza', 'attempts', 36.0, np.float64(31.2))
+12:50:46   skip 26DEC27TENLV: ('Tre Tucker', 'receiving_yards', 56.9, np.float64(38.6))
+12:50:46   skip 26DEC27TENLV: ('Tre Tucker', 'receptions', 4.0, np.float64(2.8))
+12:50:46   skip 26DEC27TENLV: ('Cam Ward', 'passing_tds', 1.0, np.float64(1.6))
+12:50:46   skip 26DEC27TENLV: ('Xavier Restrepo', 'receptions', 4.0, np.float64(5.3))
+12:50:46 570 priced sides (570 with sportsbook lines) -> 4 singles ($265), parlays $0
+12:50:46   placed Cam Ward rushing_yards over 9.5 YES 164 @ 0.65 ($107) -> filled 164/164
+12:50:46   placed 1H Las Vegas over 16.5 points NO NO 171 @ 0.62 ($106) -> filled 171/171
+12:50:46   placed Fernando Mendoza passing_yards over 199.5 YES 39 @ 0.67 ($26) -> filled 39/39
+12:50:47   placed Fernando Mendoza rushing_yards under 29.5 NO 38 @ 0.70 ($27) -> partial 3/38
+12:50:50 2026-12-27 1305 TENLV: placed 4 singles; cash now $299
+12:50:51 emailed: NFAI bets placed: 2026-12-27 1305 TENLV (4 bets, $265.35)
