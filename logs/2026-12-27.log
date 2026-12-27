@@ -1,0 +1,36 @@
+09:25:53 === cloud LIVE 2026-12-27: 2026-12-27 1000 ARINO+CARPIT+CLEBAL+LACMIA+NENYJ+TBATL ===
+09:26:00 sleeping 19 min until 2026-12-27 1000 ARINO+CARPIT+CLEBAL+LACMIA+NENYJ+TBATL
+09:45:00 --- 2026-12-27 1000 ARINO+CARPIT+CLEBAL+LACMIA+NENYJ+TBATL ---
+09:45:02 cash $699.87, account $699.87, wave bankroll $559.90 (sun_early)
+09:45:43   skip 26DEC27ARINO: ('Spencer Rattler', 'depth chart', 'not the starting QB (QB2)')
+09:45:43   skip 26DEC27ARINO: ('Jeremiyah Love', 'depth chart', 'role changed: RB4 two weeks ago, RB1 now')
+09:45:43   skip 26DEC27ARINO: ('Tyler Allgeier', 'depth chart', 'role changed: RB1 two weeks ago, RB2 now')
+09:45:43   skip 26DEC27ARINO: ('Harrison Wallace III', 'receiving_yards', 76.0, np.float64(51.0))
+09:45:43   skip 26DEC27ARINO: ('Harrison Wallace III', 'receptions', 6.0, np.float64(4.6))
+09:45:43   skip 26DEC27ARINO: ('Trey McBride', 'receiving_yards', 78.0, np.float64(60.0))
+09:45:43   skip 26DEC27ARINO: ('Trey McBride', 'receptions', 8.0, np.float64(6.3))
+09:46:02   skip 26DEC27CARPIT: ('DK Metcalf', 'receiving_yards', 55.7, np.float64(43.6))
+09:46:02   skip 26DEC27CARPIT: ('DK Metcalf', 'receptions', 5.0, np.float64(3.4))
+09:46:02   skip 26DEC27CARPIT: ('Jaylen Warren', 'rushing_yards', 70.1, np.float64(54.9))
+09:46:02   skip 26DEC27CARPIT: ('Tetairoa McMillan', 'receptions', 4.0, np.float64(5.2))
+09:46:23   skip 26DEC27CLEBAL: ('Elijah Sarratt', 'depth chart', 'role changed: WR5 two weeks ago, WR3 now')
+09:46:23   skip 26DEC27CLEBAL: ("Ja'Kobi Lane", 'receiving_yards', 25.2, np.float64(41.2))
+09:46:23   skip 26DEC27CLEBAL: ('Harold Fannin Jr.', 'receiving_yards', 75.2, np.float64(54.5))
+09:46:23   skip 26DEC27CLEBAL: ('Harold Fannin Jr.', 'receptions', 7.0, np.float64(5.1))
+09:46:23   skip 26DEC27CLEBAL: ('Shedeur Sanders', 'completions', 24.0, np.float64(19.7))
+09:46:44   skip 26DEC27LACMIA: ('Malik Willis', 'depth chart', 'role changed: QB3 two weeks ago, QB1 now')
+09:47:05   skip 26DEC27NENYJ: ('Omar Cooper Jr.', 'receiving_yards', 40.6, np.float64(27.2))
+09:47:05   skip 26DEC27NENYJ: ('Rhamondre Stevenson', 'carries', 12.0, np.float64(16.9))
+09:47:23   skip 26DEC27TBATL: ('Kyle Pitts Sr.', 'receiving_yards', 32.6, np.float64(44.8))
+09:47:23   skip 26DEC27TBATL: ('Kyle Pitts Sr.', 'receptions', 3.0, np.float64(4.4))
+09:47:23   skip 26DEC27TBATL: ('Sean Tucker', 'depth chart', 'role changed: RB3 two weeks ago, RB1 now')
+09:47:23   skip 26DEC27TBATL: ('Chris Godwin Jr.', 'depth chart', 'role changed: WR2 two weeks ago, WR5 now')
+09:47:23   skip 26DEC27TBATL: ('Jalen McMillan', 'depth chart', 'role changed: WR4 two weeks ago, WR3 now')
+09:47:23 3166 priced sides (3166 with sportsbook lines) -> 4 singles ($270), parlays $0
+09:47:23   placed Omarion Hampton rushing_yards over 59.5 YES 175 @ 0.62 ($108) -> filled 175/175
+09:47:23   placed Quinshon Judkins rr_yards under 49.5 NO 165 @ 0.49 ($81) -> partial 1/165
+09:47:23   placed 4Q New Orleans wins by over 2.5 points YES YES 86 @ 0.47 ($40) -> partial 0/86
+09:47:23   placed Game Baltimore wins by over 2.5 points NO NO 87 @ 0.46 ($40) -> filled 87/87
+09:47:28 2026-12-27 1000 ARINO+CARPIT+CLEBAL+LACMIA+NENYJ+TBATL: placed 4 singles; cash now $546
+09:47:29 2026-12-27 1000 ARINO+CARPIT+CLEBAL+LACMIA+NENYJ+TBATL: top-ups finished (earlier games settled); $270 bet in all
+09:47:31 emailed: NFAI bets placed: 2026-12-27 1000 ARINO+CARPIT+CLEBAL+LACMIA+NENYJ+TBATL (4 bets, $269.79)
