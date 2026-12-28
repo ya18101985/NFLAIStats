@@ -4671,5 +4671,81 @@
   ],
   "group": "Your in-game bet",
   "verdict": "You placed this during the game. Break-even after fees is 55% (pregame read). Neither our model nor the sportsbooks get there; our numbers don't support this one."
+ },
+ "k-kxnflrshatt-26dec27jacdal-daljwilliams33-15": {
+  "p": 0.5549975781999628,
+  "pModel": 0.6709650351126537,
+  "ev": -0.022250421800037293,
+  "wave": "2026-12-27 1720 JACDAL",
+  "pBook": 0.4776859402581688,
+  "points": [
+   "Model projects 18 carries (80% range 11\u201326) vs the line of 14.5: 67% for the over.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 11.5, 15.5; converted to Kalshi's line that's 48% for this side, vs a price of 55\u00a2.",
+   "Last 5 games: 16, 18, 29, 14, 15. This side would have won 4 of 5.",
+   "Usage over the last 4 games: 22 touches a game (RB).",
+   "DAL is a 3-point underdog vs JAX (total 57.5). JAX's defense ranks #3 vs the pass and #1 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "Other bot",
+  "verdict": "Placed by your other bot. Break-even after fees is 58%. Our model rate it above that; the sportsbooks don't, so it's a judgment call."
+ },
+ "k-kxnflrshyds-26dec27jacdal-jactlawrence16-10": {
+  "p": 0.5334630472612205,
+  "pModel": 0.6273599016737852,
+  "ev": -0.023924952738779523,
+  "wave": "2026-12-27 1720 JACDAL",
+  "pBook": 0.47086514431951065,
+  "points": [
+   "Model projects 14 rushing yards (80% range 0\u201336) vs the line of 9.5: 62% for the over.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 7.5, 11.5; converted to Kalshi's line that's 47% for this side, vs a price of 54\u00a2.",
+   "Last 5 games: 27, 7, 1, 46, 2. This side would have won 2 of 5.",
+   "Usage over the last 4 games: 36 pass attempts a game (QB).",
+   "JAX is a 3-point favorite vs DAL (total 57.5). DAL's defense ranks #31 vs the pass and #32 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "Other bot",
+  "verdict": "Placed by your other bot. Break-even after fees is 56%. Our model rate it above that; the sportsbooks don't, so it's a judgment call."
+ },
+ "k-kxnfl2hspread-26dec27jacdal-jac3-no": {
+  "p": 0.5289888349552356,
+  "pModel": 0.5392697642217651,
+  "ev": 0.0014958349552356212,
+  "wave": "2026-12-27 1720 JACDAL",
+  "pBook": null,
+  "points": [
+   "Kalshi market: \"Jacksonville wins by over 2.5 points\" (2nd half), we hold NO at 51\u00a2.",
+   "Sportsbook price unavailable now (lines are pulled after kickoff).",
+   "No stat model for game lines: the bet is that Kalshi is cheaper than the sportsbooks."
+  ],
+  "group": "A \u00b7 game line",
+  "verdict": "Price-shopping bet: same outcome, cheaper on Kalshi than at the books."
+ },
+ "k-kxnflspread-26dec27jacdal-jac4": {
+  "p": 0.650636169498002,
+  "pModel": null,
+  "ev": 0.17324816949800192,
+  "wave": "Other bot",
+  "pBook": 0.650636169498002,
+  "points": [
+   "Kalshi market: \"Jacksonville wins by over 3.5 points\" (game), we hold YES at 46\u00a2.",
+   "Sportsbooks' price for the same outcome, with their margin removed: 65% (Pinnacle counts double; alternate lines used where Kalshi's number differs).",
+   "No stat model for game lines: the bet is that Kalshi is cheaper than the sportsbooks."
+  ],
+  "group": "Other bot",
+  "verdict": "Placed by your other bot. Break-even after fees is 48%. The sportsbooks rate it above that; our model don't, so it's a judgment call."
+ },
+ "k-kxnflpasscomp-26dec27jacdal-daldprescott4-23": {
+  "p": 0.6425290063579863,
+  "pModel": 0.6948431309235085,
+  "ev": 0.07520400635798621,
+  "wave": "Other bot",
+  "pBook": 0.6076529233143049,
+  "points": [
+   "Model projects 26 completions (80% range 19\u201335) vs the line of 22.5: 69% for the over.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 22.5, 24.5, 25.5; converted to Kalshi's line that's 61% for this side, vs a price of 55\u00a2.",
+   "Last 5 games: 30, 28, 19, 16, 15. This side would have won 2 of 5.",
+   "Usage over the last 4 games: 28 pass attempts a game (QB).",
+   "DAL is a 3-point underdog vs JAX (total 57.5). JAX's defense ranks #3 vs the pass and #1 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "Other bot",
+  "verdict": "Placed by your other bot. Break-even after fees is 57%. Our model and the sportsbooks both rate it above that: a sound bet."
  }
 }
