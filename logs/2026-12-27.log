@@ -63,3 +63,23 @@
 13:15:46   placed 1H Kansas City over 10.5 points YES YES 130 @ 0.50 ($65) -> filled 130/130
 13:15:50 2026-12-27 1325 SFKC: placed 3 singles; cash now $316
 13:15:51 emailed: NFAI bets placed: 2026-12-27 1325 SFKC (3 bets, $216.80)
+16:10:16 === cloud LIVE 2026-12-27: 2026-12-27 1720 JACDAL ===
+16:10:19 sleeping 35 min until 2026-12-27 1720 JACDAL
+16:45:00 --- 2026-12-27 1720 JACDAL ---
+16:45:02 cash $1,139.97, account $1,139.97, wave bankroll $1,139.97 (all_cash)
+16:45:56   skip 26DEC27JACDAL: ('Brevyn Spann-Ford', 'depth chart', 'role changed: TE2 two weeks ago, TE1 now')
+16:45:56   skip 26DEC27JACDAL: ('Dak Prescott', 'attempts', 40.0, np.float64(34.7))
+16:45:56   skip 26DEC27JACDAL: ('George Pickens', 'receiving_yards', 92.4, np.float64(73.7))
+16:45:56   skip 26DEC27JACDAL: ('George Pickens', 'receptions', 7.0, np.float64(5.3))
+16:45:56   skip 26DEC27JACDAL: ('Josh Cameron', 'depth chart', 'role changed: WR3 two weeks ago, WR4 now')
+16:45:56   skip 26DEC27JACDAL: ('Brian Thomas Jr.', 'depth chart', 'role changed: WR4 two weeks ago, WR3 now')
+16:45:56   skip 26DEC27JACDAL: ('Bhayshul Tuten', 'carries', 19.0, np.float64(15.6))
+16:45:56   skip 26DEC27JACDAL: ('Jakobi Meyers', 'receiving_yards', 75.2, np.float64(48.1))
+16:45:56   skip 26DEC27JACDAL: ('Jakobi Meyers', 'receptions', 6.0, np.float64(3.8))
+16:45:56 594 priced sides (594 with sportsbook lines) -> 3 singles ($552), parlays $0
+16:45:57   placed Javonte Williams carries over 14.5 YES 401 @ 0.55 ($221) -> partial 87/401
+16:45:57   placed Trevor Lawrence rushing_yards over 9.5 YES 409 @ 0.54 ($221) -> filled 409/409
+16:45:57   placed 2H Jacksonville wins by over 2.5 points NO NO 216 @ 0.51 ($110) -> partial 10/216
+16:46:02 2026-12-27 1720 JACDAL: placed 3 singles; cash now $857
+16:46:03 2026-12-27 1720 JACDAL: top-ups finished (earlier games settled); $552 bet in all
+16:46:05 emailed: NFAI bets placed: 2026-12-27 1720 JACDAL (3 bets, $551.57)
