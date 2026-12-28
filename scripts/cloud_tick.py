@@ -35,11 +35,25 @@ def git_save(msg):
         return
     subprocess.run(["git", "commit", "-qm", msg], cwd=ROOT, check=True)
     for _ in range(3):
-        subprocess.run(["git", "pull", "-q", "--rebase", "origin", "main"], cwd=ROOT, check=False)
+        if subprocess.run(["git", "pull", "-q", "--rebase", "origin", "main"], cwd=ROOT).returncode != 0:
+            subprocess.run(["git", "rebase", "--abort"], cwd=ROOT, check=False)
+            break   # a conflicting ledger means another run saved first: never push over it silently
         if subprocess.run(["git", "push", "-q", "origin", "HEAD:main"], cwd=ROOT).returncode == 0:
             return
         time.sleep(5)
     print("PUSH FAILED: ledger changes are only in this cloud session")
+
+
+def sync_ledger():
+    """Bring the ledger up to the newest main before deciding what is due, so a run that waited in
+    the queue sees waves an earlier run already placed. Returns False if it cannot (then bet nothing)."""
+    subprocess.run(["git", "rebase", "--abort"], cwd=ROOT, check=False, capture_output=True)
+    for _ in range(3):
+        if subprocess.run(["git", "pull", "-q", "--rebase", "origin", "main"], cwd=ROOT).returncode == 0:
+            return True
+        subprocess.run(["git", "rebase", "--abort"], cwd=ROOT, check=False, capture_output=True)
+        time.sleep(5)
+    return False
 
 
 def main():
@@ -52,6 +66,9 @@ def main():
     live = (a.live or os.environ.get("NFAI_LIVE") == "1") and not (a.date or a.now)
     now = dt.datetime.now(dt.timezone.utc)
     date = a.date or now.astimezone(R.PT).date()
+    if live and not sync_ledger():
+        print("WAVE FAILED: could not pull the newest ledger from main; betting nothing so no wave is placed twice")
+        return
     k = Kalshi()
     ledger = Ledger() if live else Ledger(ROOT / "ledger" / "dryrun.db")
     due = [w for w in R.make_waves(slate.games_on(date, k))

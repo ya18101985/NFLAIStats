@@ -137,6 +137,8 @@ jobs:
 
       - uses: actions/checkout@v4
         if: steps.keys.outputs.ok == 'true'
+        with:
+          ref: main      # newest main at start, not the commit the run was queued on (stale ledger -> bets twice)
 
       - name: Install (Python on the Mac, kept in ~/.nfai-venv)
         if: steps.keys.outputs.ok == 'true'
