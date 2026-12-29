@@ -1,14 +1,16 @@
 """Turn model probabilities and Kalshi prices into sized single bets and parlay candidates,
 following the user's rules (see CLAUDE.md)."""
 
+import datetime as dt
 import itertools
 import zlib
 from dataclasses import dataclass
+from zoneinfo import ZoneInfo
 
 import numpy as np
 import pandas as pd
 
-from . import odds
+from . import odds, tuning
 from .model import GameContext
 from .slate import norm_name
 
@@ -61,6 +63,11 @@ MIN_STAKE, MAX_STAKE = 0.05, 0.15   # of the wave bankroll, per single
 SINGLES_SHARE = 0.80
 BIG_STAKE_CAPS = (0.25, 0.40, 0.60, 1.00)   # per-bet caps tried in turn when the 15% cap can't place the budget
 MAX_BETS_PER_PLAYER = 2
+# no hedges inside a wave (user's request, 2026-12-28): two bets on the same game that pull in opposite
+# directions (one team to cover and the other team to cover, over and under on the same score, a
+# player's over and under) partly cancel out and only pay fees twice. Same-team props are also
+# checked in the simulation: outcomes this negatively correlated count as a hedge.
+HEDGE_CORR = -0.15
 
 # parlays (user's choice, 2026-11-08): 20% of every wave, 2-3 legs, each leg 60-75% to win, never skipped
 # Parlays off (user's post-mortem, 2026-11-08): 21 settled parlays returned -51% (-$1,382), mostly bought
@@ -206,6 +213,62 @@ def _redistribute_injured_usage(model, team, g, players):
         pl.carry_share *= min(1 + 0.5 * lost_c / have_c, 1.15)
 
 
+def _leans(c):
+    """What a bet is really betting on: [(axis, direction)] where opposite directions on the same
+    axis of the same game cancel out, if the two bets' periods overlap (see _overlap)."""
+    sign = 1 if c.outcome == "yes" else -1
+    if c.stat in ("side", "total") or c.stat.startswith("tt "):   # game line (nfai/gamelines.py)
+        if c.stat == "side":
+            return [(("margin",), (c.team, sign))]
+        if c.stat == "total":
+            return [(("points", ""), sign), (("points-any",), sign)]
+        team = c.stat[3:]
+        return [(("points", team), sign), (("points-any",), sign)]
+    return [(("player", c.player, fam), sign) for fam in STAT_FAMILY.get(c.stat, (c.stat,))]
+
+
+# props that move together: a player's rushing yards with his carries, catches with receiving yards, ...
+STAT_FAMILY = {"rushing_yards": ("rush",), "carries": ("rush",), "receiving_yards": ("rec",), "receptions": ("rec",),
+               "rr_yards": ("rush", "rec"), "passing_yards": ("pass",), "attempts": ("pass",),
+               "completions": ("pass",), "passing_tds": ("pass",)}
+_PERIODS = {"FULL": {"1Q", "2Q", "3Q", "4Q"}, "1H": {"1Q", "2Q"}, "2H": {"3Q", "4Q"},
+            "1Q": {"1Q"}, "2Q": {"2Q"}, "3Q": {"3Q"}, "4Q": {"4Q"}}
+
+
+def _overlap(c, d):
+    """Whether two bets cover overlapping parts of the game (props always cover the full game).
+    First-half points and second-half points barely move together, so they are not a hedge."""
+    seg = lambda x: x.player.rsplit(" ", 1)[-1] if x.stat in ("side", "total") or x.stat.startswith("tt ") else "FULL"  # noqa: E731
+    return bool(_PERIODS.get(seg(c), {"1Q", "2Q", "3Q", "4Q"}) & _PERIODS.get(seg(d), {"1Q", "2Q", "3Q", "4Q"}))
+
+
+def is_hedge(c, chosen):
+    """True if c pulls against a bet already chosen on the same game."""
+    for d in chosen:
+        if d is c or d.game != c.game:
+            continue
+        for ax, v in (_leans(c) if _overlap(c, d) else []):
+            for ax2, v2 in _leans(d):
+                if ax != ax2:
+                    continue
+                if ax == ("margin",):
+                    (t, s), (t2, s2) = v, v2
+                    if (t == t2) != (s == s2):      # one favours one team, the other the other team
+                        return True
+                elif ax == ("points-any",):
+                    # a team total and the game total (or two team totals of different teams) going
+                    # opposite ways is only a hedge when one of them is the full game total
+                    if v != v2 and ("points", "") in (_leans(c)[0][0], _leans(d)[0][0]):
+                        return True
+                elif v != v2:
+                    return True
+        if c.hit is not None and d.hit is not None and c.team == d.team and len(c.hit) == len(d.hit):
+            a, b = c.hit.astype(float), d.hit.astype(float)
+            if a.std() > 0 and b.std() > 0 and np.corrcoef(a, b)[0, 1] <= HEDGE_CORR:
+                return True
+    return False
+
+
 def _group_a(c, min_ev=BOOK_MIN_EV):
     """Sportsbooks price the bet above Kalshi's price plus fee, the blend (books, Kalshi, model)
     agrees, and the price is in the user's 52-66c range."""
@@ -255,7 +318,8 @@ def _backed(c, lo, hi, slack, min_ev):
     """The sportsbooks price it at or above Kalshi's price plus fee (less `slack`), the blend's edge
     is at least min_ev, and the price is between lo and hi."""
     return (c.p_book is not None and c.p_book >= c.price + fee(c.price) + slack
-            and c.ev >= min_ev and lo <= c.price <= hi)
+            and c.ev >= min_ev and lo <= c.price <= hi
+            and tuning.allows(c.ticker, c.price, c.ev, min_ev, dt.datetime.now(ZoneInfo("America/Los_Angeles")).date().isoformat()))
 
 
 def _select_conservative(cands, bankroll, budget):
@@ -275,6 +339,8 @@ def _select_conservative(cands, bankroll, budget):
             key = (c.player, c.stat)
             if c.group or key in seen or per_player.get(c.player, 0) >= MAX_BETS_PER_PLAYER:
                 continue
+            if is_hedge(c, [x for x, _ in picked] + [x for x, _ in mine]):
+                continue
             cost = c.price + fee(c.price)
             kelly = max(c.p - cost, 0.0) / (1 - cost)
             stake = min(float(np.clip(0.5 * kelly, MIN_STAKE, max_stake)) * bankroll, left)
@@ -292,7 +358,7 @@ def _select_conservative(cands, bankroll, budget):
         strict += add([c for c in cands if _backed(c, PRICE_MIN, PRICE_MAX, 0.0, min_ev)], "A", budget, STRICT_MAX_STAKE)
         picked[:] = strict
     _scale_to(strict, budget, STRICT_MAX_STAKE * bankroll)
-    target = min(budget, LOOSE_TARGET * bankroll)
+    target = min(budget, min(LOOSE_TARGET, tuning.load()["loose_target"]) * bankroll)
     loose = []
     for lo, hi, slack, min_ev in LOOSE_STEPS:
         if spent() >= target - 1:
@@ -336,6 +402,8 @@ def _select(cands, bankroll, budget, min_a, min_b, max_stake):
         for c in pool:
             key = (c.player, c.stat)
             if c.group or key in seen or per_player.get(c.player, 0) >= MAX_BETS_PER_PLAYER:
+                continue
+            if is_hedge(c, [x for x, _ in picked] + [x for x, _ in mine]):
                 continue
             cost = c.price + fee(c.price)
             p = cost + c.ev_model if g == "B" else c.p

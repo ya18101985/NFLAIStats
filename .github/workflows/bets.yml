@@ -211,6 +211,16 @@ jobs:
             python scripts/alert.py "a settlement email could not be sent" settle.out || true
           fi
 
+      - name: Post-mortem and self-tuning (once a day's bets have all settled)
+        if: steps.keys.outputs.ok == 'true'
+        continue-on-error: true
+        timeout-minutes: 25
+        run: |
+          python scripts/postmortem.py --auto 2>&1 | tee pm.out || true
+          if grep -qE "POSTMORTEM FAILED|PUSH FAILED|email FAILED" pm.out; then
+            python scripts/alert.py "the nightly post-mortem had a problem" pm.out || true
+          fi
+
       - name: Email an alert if the run crashed
         if: failure()
         run: python scripts/alert.py "the betting run crashed" tick.all || true

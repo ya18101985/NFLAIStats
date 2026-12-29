@@ -21,6 +21,7 @@ Trading / trading-bot project.
   (refit CAL_A/CAL_B in picks.py from it; judge model changes by its overall Brier score).
   `scripts/clv.py`: read-only check of each single's price paid vs. Kalshi's price at kickoff.
   `scripts/kalshi_check.py`: read-only balance/positions/fills.
+- `scripts/postmortem.py` + `nfai/tuning.py`: nightly post-mortem and self-tuning (see below).
 
 ## Credentials
 Kalshi key lives in `~/.kalshi/` (`key_id.txt`, `private_key.pem`), never in the repo. Never
@@ -64,6 +65,20 @@ print or read the key contents into the conversation. `~/.kalshi/STOP` halts all
   read, only games before kickoff are bet.
 - No balance floor (user's choice, 2026-11-08): the 40% safety stop was removed so every wave can
   spend all available funds. Only the STOP file halts betting.
+- No hedges inside a wave (user's request, 2026-12-28): `picks.is_hedge` skips a bet that pulls against
+  one already chosen on the same game (opposite team on the margin, over vs under on overlapping
+  periods' points, a player's over vs under in the same stat family, or same-team props whose
+  simulated outcomes correlate at HEDGE_CORR or below). The higher-EV bet is kept.
+- Self-learning (user's choice, 2026-12-28: changes apply on their own, every change logged): after a
+  day's bets all settle, the Bets workflow runs `scripts/postmortem.py --auto`. It records results and
+  kickoff prices (ledger table `results`), writes and emails `learning/daily/<day>.md`, then tunes
+  `data/tuning.json` and logs what it learned and changed in `learning/LEARNING_LOG.md`. Dials (hard
+  limits in nfai/tuning.py; they can only make betting stricter than the rules above, or undo the
+  tuner's own earlier tightening): extra edge per kind of bet (0-3c, then a 28-day block, then
+  probation), the price floor (40-52c) and ceiling (66-75c), and the share loosened bets may fill
+  (20-50%, overriding "no empty waves" downward only). It acts only with 20+ settled bets (15+ since
+  its last change) showing both a loss over 10% and the kickoff price moving against us; 7-day
+  cooldown per dial; at most 3 changes a night. Delete data/tuning.json to return to the rules as written.
 - Fully automatic placement (user's choice). The user prefers plain language and one decision
   at a time.
 
