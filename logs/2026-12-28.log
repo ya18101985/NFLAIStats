@@ -1,0 +1,21 @@
+16:02:31 === cloud LIVE 2026-12-28: 2026-12-28 1715 NYGDET ===
+16:02:38 sleeping 12 min until 2026-12-28 1715 NYGDET
+16:15:00 --- 2026-12-28 1715 NYGDET ---
+16:15:02 cash $1,038.74, account $1,038.74, wave bankroll $1,038.74 (all_cash)
+16:15:44   skip 26DEC28NYGDET: ('Jahmyr Gibbs', 'carries', 29.0, np.float64(20.3))
+16:15:44   skip 26DEC28NYGDET: ('Jahmyr Gibbs', 'rushing_yards', 147.2, np.float64(104.0))
+16:15:44   skip 26DEC28NYGDET: ('Isaiah Likely', 'receiving_yards', 72.0, np.float64(55.8))
+16:15:44   skip 26DEC28NYGDET: ('Isaiah Likely', 'receptions', 7.0, np.float64(5.0))
+16:15:44   skip 26DEC28NYGDET: ('J.J. McCarthy', 'attempts', 38.0, np.float64(32.4))
+16:15:44   skip 26DEC28NYGDET: ('J.J. McCarthy', 'completions', 23.0, np.float64(18.4))
+16:15:44   skip 26DEC28NYGDET: ('Malachi Fields', 'receptions', 4.0, np.float64(2.5))
+16:15:44   skip 26DEC28NYGDET: ('Malik Nabers', 'receptions', 8.0, np.float64(6.1))
+16:15:44 624 priced sides (624 with sportsbook lines) -> 6 singles ($503), parlays $0
+16:15:44   placed Sam LaPorta receiving_yards under 44.5 NO 386 @ 0.52 ($201) -> partial 93/386
+16:15:44   placed J.J. McCarthy rushing_yards under 24.5 NO 86 @ 0.71 ($61) -> filled 86/86
+16:15:44   placed Jameson Williams receiving_yards under 59.5 NO 133 @ 0.45 ($60) -> filled 133/133
+16:15:44   placed Malachi Fields receiving_yards over 19.5 YES 86 @ 0.71 ($61) -> filled 86/86
+16:15:44   placed 4Q Detroit wins by over 2.5 points YES YES 125 @ 0.48 ($60) -> filled 125/125
+16:15:44   placed 1H Detroit over 16.5 points NO NO 109 @ 0.55 ($60) -> filled 109/109
+16:15:48 2026-12-28 1715 NYGDET: placed 6 singles; cash now $678
+16:15:49 emailed: NFAI bets placed: 2026-12-28 1715 NYGDET (6 bets, $502.64)
