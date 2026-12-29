@@ -4747,5 +4747,97 @@
   ],
   "group": "Other bot",
   "verdict": "Placed by your other bot. Break-even after fees is 57%. Our model and the sportsbooks both rate it above that: a sound bet."
+ },
+ "k-kxnflrecyds-26dec28nygdet-detslaporta87-45-no": {
+  "p": 0.5443918466967134,
+  "pModel": 0.6042613070535827,
+  "ev": 0.006919846696713347,
+  "wave": "2026-12-28 1715 NYGDET",
+  "pBook": 0.5368006073646785,
+  "points": [
+   "Model projects 34 receiving yards (80% range 5\u201383) vs the line of 44.5: 63% for the under.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 40.5, 41.5; converted to Kalshi's line that's 54% for this side, vs a price of 52\u00a2.",
+   "Last 5 games: 62, 44, 23, 28, 13. This side would have won 4 of 5.",
+   "Usage over the last 4 games: 6.0 targets a game (TE).",
+   "DET is a 7-point favorite vs NYG (total 50.5). NYG's defense ranks #22 vs the pass and #14 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "A \u00b7 books back it",
+  "verdict": "Both the sportsbooks and the model rate this side above Kalshi's price."
+ },
+ "k-kxnflrshyds-26dec28nygdet-nygjmccarthy9-25-no": {
+  "p": 0.735838691302865,
+  "pModel": 0.821115145254171,
+  "ev": 0.011425691302864978,
+  "wave": "2026-12-28 1715 NYGDET",
+  "pBook": 0.7263504281382143,
+  "points": [
+   "Model projects 11 rushing yards (80% range -1\u201330) vs the line of 24.5: 82% for the under.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 12.5, 14.5; converted to Kalshi's line that's 73% for this side, vs a price of 71\u00a2.",
+   "Last 5 games: 33, -1, 5, 35, -8. This side would have won 3 of 5.",
+   "Usage over the last 4 games: 26 pass attempts a game (QB).",
+   "NYG is a 7-point underdog vs DET (total 50.5). DET's defense ranks #23 vs the pass and #21 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "L \u00b7 loosened rule",
+  "verdict": "No bet passed the strict rule for this wave; this was the closest the sportsbooks came to backing one."
+ },
+ "k-kxnflrecyds-26dec28nygdet-detjwilliams1-60-no": {
+  "p": 0.4724161991189608,
+  "pModel": 0.5411929603752318,
+  "ev": 0.005091199118960804,
+  "wave": "2026-12-28 1715 NYGDET",
+  "pBook": 0.4599525185123292,
+  "points": [
+   "Model projects 52 receiving yards (80% range 8\u2013125) vs the line of 59.5: 57% for the under.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 62.5, 63.5, 64.5; converted to Kalshi's line that's 46% for this side, vs a price of 45\u00a2.",
+   "Last 5 games: 93, 68, 28, 132, 78. This side would have won 1 of 5.",
+   "Usage over the last 4 games: 7.2 targets a game (WR).",
+   "DET is a 7-point favorite vs NYG (total 50.5). NYG's defense ranks #22 vs the pass and #14 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "L \u00b7 loosened rule",
+  "verdict": "No bet passed the strict rule for this wave; this was the closest the sportsbooks came to backing one."
+ },
+ "k-kxnflrecyds-26dec28nygdet-nygmfields88-20": {
+  "p": 0.7247490356360984,
+  "pModel": 0.7715560924188958,
+  "ev": 0.0003360356360984154,
+  "wave": "2026-12-28 1715 NYGDET",
+  "pBook": 0.7100847550663515,
+  "points": [
+   "Model projects 45 receiving yards (80% range 7\u2013110) vs the line of 19.5: 74% for the over.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 35.5, 36.5, 37.5; converted to Kalshi's line that's 71% for this side, vs a price of 71\u00a2.",
+   "Last 5 games: 25, 140, 24, 0, 5. This side would have won 3 of 5.",
+   "Usage over the last 4 games: 5.2 targets a game (WR).",
+   "NYG is a 7-point underdog vs DET (total 50.5). DET's defense ranks #23 vs the pass and #21 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "L \u00b7 loosened rule",
+  "verdict": "No bet passed the strict rule for this wave; this was the closest the sportsbooks came to backing one."
+ },
+ "k-kxnfl4qspread-26dec28nygdet-det3": {
+  "p": 0.4965851063829787,
+  "pModel": 0.5079787234042553,
+  "ev": -0.000886893617021281,
+  "wave": "2026-12-28 1715 NYGDET",
+  "pBook": 0.5079787234042553,
+  "points": [
+   "Kalshi market: \"Detroit wins by over 2.5 points\" (4th quarter), we hold YES at 48\u00a2.",
+   "Sportsbooks' price for the same outcome, with their margin removed: 51% (Pinnacle counts double; alternate lines used where Kalshi's number differs).",
+   "No stat model for game lines: the bet is that Kalshi is cheaper than the sportsbooks."
+  ],
+  "group": "A \u00b7 game line",
+  "verdict": "Price-shopping bet: same outcome, cheaper on Kalshi than at the books."
+ },
+ "k-kxnfl1hteamtotal-26dec28nygdet-det17-no": {
+  "p": 0.5641278825654644,
+  "pModel": 0.572325546522092,
+  "ev": -0.003197117434535622,
+  "wave": "2026-12-28 1715 NYGDET",
+  "pBook": 0.572325546522092,
+  "points": [
+   "Kalshi market: \"Detroit over 16.5 points\" (1st half), we hold NO at 55\u00a2.",
+   "Sportsbooks' price for the same outcome, with their margin removed: 57% (Pinnacle counts double; alternate lines used where Kalshi's number differs).",
+   "No stat model for game lines: the bet is that Kalshi is cheaper than the sportsbooks."
+  ],
+  "group": "A \u00b7 game line",
+  "verdict": "Price-shopping bet: same outcome, cheaper on Kalshi than at the books."
  }
 }
