@@ -163,6 +163,70 @@ def update_results(k, c, log=print, limit=None):
     return added
 
 
+def update_shadow(k, c, log=print):
+    """Results for the shadow test's would-be bets (unders on small-role players, never placed)."""
+    c.execute("CREATE TABLE IF NOT EXISTS shadow (id INTEGER PRIMARY KEY, wave TEXT, created_at TEXT, ticker TEXT, "
+              "title TEXT, outcome TEXT, price REAL, p REAL, p_book REAL, ev REAL, rule TEXT)")
+    c.execute("CREATE TABLE IF NOT EXISTS shadow_results (shadow_id INTEGER PRIMARY KEY, day TEXT, result TEXT, close_price REAL)")
+    rows = c.execute("SELECT s.* FROM shadow s LEFT JOIN shadow_results r ON r.shadow_id = s.id "
+                     "WHERE r.shadow_id IS NULL ORDER BY s.id DESC LIMIT ?", (MAX_PER_RUN,)).fetchall()
+    sched, added = None, 0
+    for b in rows:
+        try:
+            m = _retry(market, k, b["ticker"])
+            time.sleep(0.15)
+        except Exception as e:
+            log(f"  no market data for shadow {b['ticker']}: {e}")
+            continue
+        if m.get("status") not in ("settled", "finalized") or m.get("result") not in ("yes", "no"):
+            continue
+        close = None
+        try:
+            import clv
+            from nfai import data as D
+            sched = D.schedule() if sched is None else sched
+            ko = clv.kickoff(b["ticker"].split("-")[1], sched)
+            mid = ko and _retry(clv.kickoff_mid, k, b["ticker"], ko)
+            if mid is not None:
+                close = mid if b["outcome"] == "yes" else 1 - mid
+        except Exception:
+            pass
+        c.execute("INSERT OR REPLACE INTO shadow_results VALUES (?,?,?,?)",
+                  (b["id"], b["wave"][:10], "won" if m["result"] == b["outcome"] else "lost", close))
+        added += 1
+    c.commit()
+    return added
+
+
+def shadow_section(c, since="0000", until="9999", title="Shadow test: unders on small-role players (recorded, not bet)"):
+    """Markdown lines on the shadow test, as if each pick had been one $1 contract."""
+    try:
+        rows = [dict(r) for r in c.execute(
+            "SELECT s.*, r.result, r.close_price FROM shadow s JOIN shadow_results r ON r.shadow_id = s.id "
+            "WHERE r.day >= ? AND r.day <= ? ORDER BY s.id", (since, until))]
+    except sqlite3.OperationalError:
+        return []
+    if not rows:
+        return []
+    md = [f"## {title}", "",
+          "As if each had been one contract. These players miss only the role rule (RB under 12 touches, "
+          "WR/TE under 5 targets over their last 4 games).", "",
+          "| Rule it would pass | Would-be bets | Return | Kickoff price moved | Won vs expected |", "|---|---|---|---|---|"]
+    for rule in ("strict", "loose", "all"):
+        rs = [r for r in rows if rule == "all" or r["rule"] == rule]
+        if not rs:
+            continue
+        cost = sum(r["price"] + fee(r["price"]) for r in rs)
+        pnl = sum((1.0 if r["result"] == "won" else 0.0) - r["price"] - fee(r["price"]) for r in rs)
+        cl = [r["close_price"] - r["price"] for r in rs if r["close_price"] is not None]
+        clv = f"{100 * sum(cl) / len(cl):+.1f}¢" if cl else ""
+        won = sum(r["result"] == "won" for r in rs) / len(rs)
+        md.append(f"| {rule} | {len(rs)} | {pct(pnl / cost)} | {clv} | {100 * won:.0f}% vs "
+                  f"{100 * sum(r['p'] for r in rs) / len(rs):.0f}% |")
+    md.append("")
+    return md
+
+
 def settled_days(c):
     """Days whose every single has a result (bets that are not settled yet hold the day back)."""
     pending = {r[0] for r in c.execute(
@@ -422,6 +486,9 @@ def build_report(c, day, history=False):
             md.append(f"| {100 * lo:.0f}-{100 * hi:.0f}¢ | {x['n']} | {pct(x['roi'])} | {clv} | "
                       f"{100 * x['win']:.0f}% vs {100 * x['expected']:.0f}% |")
     md.append("")
+    md += shadow_section(c, since, until)
+    if not history and md[-1:] == [""]:
+        md += shadow_section(c, "0000", until, "Shadow test so far (all days)")
     return md, dict(s=s, findings=findings)
 
 
@@ -529,6 +596,10 @@ def main():
     k, c = Kalshi(), db()
     n = update_results(k, c, limit=100000 if a.history else None)
     print(f"post-mortem: {n} newly settled bet(s) recorded")
+    ns = update_shadow(k, c)
+    if ns:
+        print(f"post-mortem: {ns} shadow-test pick(s) settled")
+    n += ns
     today = dt.datetime.now(PT).date().isoformat()
     if a.history:
         run_day(c, today, a.dry, history=True)
