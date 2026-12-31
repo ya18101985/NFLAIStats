@@ -37,3 +37,13 @@ names = [c.ticker for c, n, s in picks]
 print(names)
 assert a.ticker in names and b.ticker not in names
 print("hedge tests passed")
+
+# no loosened game lines (user's rule, 2026-12-31): a line that only passes a loosened step is skipped,
+# a prop at the same step is kept, and a strict line is kept
+strict_line = C("KXNFLTOTAL-26JAN03AAABBB-45", "total", "", "yes", game="AAABBB", price=0.55, ev=0.02, pb=0.60)
+loose_line = C("KXNFLSPREAD-26JAN03CCCDDD-CCC3", "side", "CCC", "yes", game="CCCDDD", price=0.47, ev=0.005, pb=0.49)
+loose_prop = C("KXNFLRSHYDS-26JAN03CCCDDD-CCCX1-50", "rushing_yards", "CCC", "yes", player="X One", game="CCCDDD", price=0.47, ev=0.005, pb=0.49)
+names = [c.ticker for c, n, s in _select_conservative([strict_line, loose_line, loose_prop], 1000, 800)]
+print(names)
+assert strict_line.ticker in names and loose_prop.ticker in names and loose_line.ticker not in names
+print("loose game line rule passed")

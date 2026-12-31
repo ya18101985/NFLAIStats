@@ -34,6 +34,9 @@ STRICT_MAX_STAKE = 0.20     # per bet, of the wave bankroll, for bets that pass 
 # loosen step by step (price range, how far the books may sit below break-even, minimum blended EV)
 # until half is placed. Loosened bets are capped at 15% each. Bets are still books-priced only.
 LOOSE_TARGET, LOOSE_MAX_STAKE = 0.50, 0.15
+# No loosened game lines (user's rule, 2026-12-31): game lines (full game, halves, quarters) are bet
+# only when they pass the strict rule. Season to date: strict lines 27 bets +4%, loosened lines 41 bets -42%.
+LOOSE_GAME_LINES = False
 LOOSE_STEPS = [(0.48, 0.70, 0.0, 0.0), (0.45, 0.72, 0.0, 0.0), (0.45, 0.72, -0.01, -0.005),
                (0.45, 0.72, -0.02, -0.01), (0.40, 0.75, -0.03, -0.02)]
 MIN_EV = 0.03               # dollars per contract after fees
@@ -213,6 +216,11 @@ def _redistribute_injured_usage(model, team, g, players):
         pl.carry_share *= min(1 + 0.5 * lost_c / have_c, 1.15)
 
 
+def _is_line(c):
+    """A game line (nfai/gamelines.py) rather than a player prop."""
+    return c.stat in ("side", "total") or c.stat.startswith("tt ")
+
+
 def _leans(c):
     """What a bet is really betting on: [(axis, direction)] where opposite directions on the same
     axis of the same game cancel out, if the two bets' periods overlap (see _overlap)."""
@@ -363,7 +371,8 @@ def _select_conservative(cands, bankroll, budget):
     for lo, hi, slack, min_ev in LOOSE_STEPS:
         if spent() >= target - 1:
             break
-        loose += add([c for c in cands if _backed(c, lo, hi, slack, min_ev)], "L", target, LOOSE_MAX_STAKE)
+        loose += add([c for c in cands if _backed(c, lo, hi, slack, min_ev) and (LOOSE_GAME_LINES or not _is_line(c))],
+                     "L", target, LOOSE_MAX_STAKE)
         # raise this step's bets toward 15% each before loosening further: fewer, better bets
         _scale_to(loose, target - sum(s for _, s in strict), LOOSE_MAX_STAKE * bankroll)
         picked[:] = strict + loose

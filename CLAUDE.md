@@ -46,6 +46,9 @@ print or read the key contents into the conversation. `~/.kalshi/STOP` halts all
   (user's choice, 2026-11-14): if strict bets place under half the bankroll, LOOSE_STEPS widen the
   price range (to 40-75c) and let the books sit up to 3c below break-even, step by step, 15% per
   bet, until half the bankroll is placed. This overrides "no filler" for those loosened bets only.
+- No loosened game lines (user's rule, 2026-12-31): game lines are bet only when they pass the strict
+  rule, never as loosened filler (LOOSE_GAME_LINES in picks.py). Season to date: strict lines +4% (27),
+  loosened lines -42% (41). Loosened props are still allowed.
 - Game lines (`nfai/gamelines.py`): winner/spread/total for full game, halves and quarters, plus
   team totals (full, 1H), priced only against the books (70% books / 30% Kalshi mid); they
   join group A. Quarter lines need an exact book line; partial-game winners need a 3-way book
