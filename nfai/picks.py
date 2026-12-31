@@ -81,6 +81,13 @@ PARLAY_SIZES = (2, 3)
 PARLAYS_PER_WAVE = 4
 PARLAY_MIN_EDGE = 0.15      # a quote this far below our joint probability is taken at once; else the best quote
 
+# Rain or snow (user's request, 2026-12-31): the model was too high on passing and receiving overs in
+# wet games. Tested by training on two of 2024/2025/2026 and scoring the third: this shift in the
+# log-odds of the over improved accuracy in all three held-out seasons (fitted -0.41 to -0.48).
+# Rushing showed no effect; cold, short weeks, byes and rest advantage helped in none, so are not used.
+WET_SHIFT = -0.45
+WET_STATS = {"passing_yards", "attempts", "completions", "passing_tds", "receptions", "receiving_yards"}
+
 # how far our median may sit from the market's before we distrust our data for that prop
 SANITY_ABS = {"receptions": 1.0, "carries": 3, "attempts": 4, "completions": 3, "passing_tds": 0.6}
 SANITY_REL = 0.25
@@ -185,7 +192,10 @@ def _price_props(tp, players, sims, book, g, team, flags):
             if not (0 < m.yes_bid < m.yes_ask < 1) or m.yes_ask - m.yes_bid > MAX_SPREAD:
                 continue
             hit_yes = draws > m.thr
-            p_model = float(calibrate(hit_yes.mean()))
+            raw = hit_yes.mean()
+            if getattr(g, "wet", False) and stat in WET_STATS and 0 < raw < 1:
+                raw = 1 / (1 + np.exp(-(np.log(raw / (1 - raw)) + WET_SHIFT)))
+            p_model = float(calibrate(raw))
             mid = (m.yes_bid + m.yes_ask) / 2
             if abs(p_model - mid) > MAX_DISAGREEMENT:
                 continue

@@ -63,6 +63,7 @@ class Game:
     total: float = 45.0
     dome: bool = False
     wind_mph: float = 0.0
+    wet: bool = False     # rain or snow forecast during the game (outdoors)
     line_live: bool = False     # spread/total from today's market (ESPN), not the schedule file
     out_players: set = field(default_factory=set)   # normalized names to skip
     ruled_out: set = field(default_factory=set)     # Out/Doubtful only: usage gets redistributed
@@ -109,7 +110,7 @@ def games_on(date, kalshi):
     refresh_injuries(out)
     for g in out:
         if not g.dome and g.kickoff:
-            g.wind_mph = wind_at(g.home, g.kickoff)
+            g.wind_mph, g.wet = weather_at(g.home, g.kickoff)
     return out
 
 
@@ -174,17 +175,27 @@ def refresh_injuries(games):
         g.ruled_out = out.get(g.away, set()) | out.get(g.home, set())
 
 
-def wind_at(team, kickoff):
+# rain or snow during the game (user's request, 2026-12-31): kickoff hour and the 3 after it average at
+# least WET_MM_PER_HOUR of precipitation, or any snow is forecast in them
+WET_MM_PER_HOUR = 0.25
+
+
+def weather_at(team, kickoff):
+    """(wind mph at kickoff, rain or snow during the game) from the Open-Meteo forecast."""
     lat, lon = STADIUMS[team]
     try:
         r = requests.get("https://api.open-meteo.com/v1/forecast", timeout=30, params={
-            "latitude": lat, "longitude": lon, "hourly": "wind_speed_10m", "wind_speed_unit": "mph",
-            "timezone": "UTC", "forecast_days": 7}).json()
-        hours = [dt.datetime.fromisoformat(t).replace(tzinfo=dt.timezone.utc) for t in r["hourly"]["time"]]
+            "latitude": lat, "longitude": lon, "hourly": "wind_speed_10m,precipitation,snowfall",
+            "wind_speed_unit": "mph", "timezone": "UTC", "forecast_days": 7}).json()
+        h = r["hourly"]
+        hours = [dt.datetime.fromisoformat(t).replace(tzinfo=dt.timezone.utc) for t in h["time"]]
         i = min(range(len(hours)), key=lambda j: abs((hours[j] - kickoff).total_seconds()))
-        return float(r["hourly"]["wind_speed_10m"][i])
+        rain = [float(x or 0) for x in h["precipitation"][i:i + 4]]
+        snow = [float(x or 0) for x in h["snowfall"][i:i + 4]]
+        wet = bool(rain) and (sum(rain) / len(rain) >= WET_MM_PER_HOUR or max(snow) > 0)
+        return float(h["wind_speed_10m"][i]), wet
     except Exception:
-        return 0.0
+        return 0.0, False
 
 
 def prop_markets(g, kalshi):

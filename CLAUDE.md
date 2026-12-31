@@ -11,7 +11,10 @@ Trading / trading-bot project.
   from the YES side: buying NO at p is `side=ask, price=1-p`. Buying a combo (parlay) means
   accepting the maker's NO bid (`accepted_side="no"`), price 1 - no_bid.
 - `nfai/data.py`: nflverse downloads (play-by-play, weekly stats, snaps, NGS, injury reports) into `data/`.
-- `nfai/model.py`: usage x efficiency x opponent x weather projections, simulated per team. Players on
+- `nfai/model.py`: usage x efficiency x opponent x weather projections, simulated per team.
+  Rain or snow forecast during a game (`slate.weather_at`) lowers the model's chance of passing and
+  receiving overs (WET_SHIFT in picks.py), tested by `scripts/factor_test.py` (2026-12-31): it helped in
+  every held-out season; cold, short weeks, byes and rest advantage did not, so they are not used. Players on
   the week's injury report who still play get their usage cut by last practice (INJURY_USAGE).
 - `nfai/slate.py`: games, kickoffs, lines, ESPN injuries, Open-Meteo wind, Kalshi prop markets.
 - `nfai/picks.py`: calibration, market blend, filters, sizing, parlay selection.
