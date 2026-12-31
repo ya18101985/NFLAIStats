@@ -136,6 +136,13 @@ class Model:
             return r["targets"] >= 5 and (np.isnan(r["snap_pct"]) or r["snap_pct"] >= 0.5)
         return False
 
+    def small_role(self, pl):
+        """Misses only the role rule: a real player (3+ games, settled depth-chart role, starting QBs
+        only) whose last 4 games fall short of the usage bar. For the shadow test of unders."""
+        if pl is None or pl.games < 3 or self.depth_problem(pl) or self.eligible(pl):
+            return False
+        return pl.pos in ("RB", "WR", "TE")
+
     def depth_problem(self, pl):
         """Why the depth chart says our recent-games data no longer fits this player, or None.
         A role change either way (demoted, or promoted into a bigger role) makes his last

@@ -128,9 +128,11 @@ class Candidate:
     group: str = ""       # A or B once selected
 
 
-def game_candidates(model, g, props, book=None):
+def game_candidates(model, g, props, book=None, shadow=None):
     """All priced sides for one game's props, with model and blended probabilities.
-    book: odds.game_lines() for the game, or None."""
+    book: odds.game_lines() for the game, or None.
+    shadow: a list to receive UNDER sides for players who miss only the role rule (small role over
+    the last 4 games), for the shadow test (user's choice, 2026-12-31): recorded, never bet."""
     book = book or {}
     out = []
     flags = []
@@ -142,7 +144,7 @@ def game_candidates(model, g, props, book=None):
             continue
         names = {n: norm_name(n) for n in tp.name.unique()}
         nfl_names = {norm_name(n): n for n in model.weeks[model.weeks.team == team].player_display_name.dropna().unique()}
-        players = {}
+        players, small = {}, {}
         for kname, nn in names.items():
             if nn in g.out_players or nn not in nfl_names:
                 continue
@@ -152,48 +154,60 @@ def game_candidates(model, g, props, book=None):
                 flags.append((kname, "depth chart", why))
             elif model.eligible(pl):
                 players[kname] = pl
-        if not players:
-            continue
-        _redistribute_injured_usage(model, team, g, list(players.values()))
+            elif shadow is not None and model.small_role(pl):
+                small[kname] = pl
         ctx = GameContext(team, opp, spread=spread, total=g.total, wind_mph=g.wind_mph, dome=g.dome)
-        sims = model.simulate(ctx, list(players.values()), n=20000, seed=zlib.crc32((g.code + team).encode()))
-        for (kname, stat), ladder in tp[tp.name.isin(players)].groupby(["name", "stat"]):
-            draws = sims[players[kname].name].get(stat)
-            if draws is None:
-                continue
-            ours, theirs = float(np.median(draws)), market_median(ladder)
-            if theirs is not None:
-                tol = SANITY_ABS[stat] if stat in SANITY_ABS else max(SANITY_REL * theirs, 12)
-                if abs(ours - theirs) > tol:
-                    flags.append((kname, stat, round(ours, 1), round(theirs, 1)))
-                    continue
-            for m in ladder.itertuples():
-                if not (0 < m.yes_bid < m.yes_ask < 1) or m.yes_ask - m.yes_bid > MAX_SPREAD:
-                    continue
-                hit_yes = draws > m.thr
-                p_model = float(calibrate(hit_yes.mean()))
-                mid = (m.yes_bid + m.yes_ask) / 2
-                if abs(p_model - mid) > MAX_DISAGREEMENT:
-                    continue
-                lines = book.get((norm_name(kname), stat))
-                if lines:
-                    p_book = odds.book_prob(lines, draws, m.thr)
-                    if abs(p_book - mid) > MAX_DISAGREEMENT:   # books and Kalshi on different pages: likely a data mismatch
-                        continue
-                    w = BOOK_BLEND
-                    p_yes = w["book"] * p_book + w["kalshi"] * mid + w["model"] * p_model
-                else:
-                    p_book = None
-                    p_yes = MODEL_WEIGHT * p_model + (1 - MODEL_WEIGHT) * mid
-                p_yes_model = MODEL_WEIGHT * p_model + (1 - MODEL_WEIGHT) * mid
-                for outcome, price, p, pm, pb, pym, size, hit in (
-                        ("yes", m.yes_ask, p_yes, p_model, p_book, p_yes_model, m.yes_ask_size, hit_yes),
-                        ("no", m.no_ask, 1 - p_yes, 1 - p_model, None if p_book is None else 1 - p_book, 1 - p_yes_model,
-                         m.no_ask_size, ~hit_yes)):
-                    out.append(Candidate(m.ticker, m.event_ticker, f"{kname} {stat} {'over' if outcome == 'yes' else 'under'} {m.thr}",
-                                         kname, team, stat, outcome, price, pm, p, p - price - fee(price), size, hit, g.code, pb,
-                                         pym - price - fee(price)))
+        if players:
+            _redistribute_injured_usage(model, team, g, list(players.values()))
+            sims = model.simulate(ctx, list(players.values()), n=20000, seed=zlib.crc32((g.code + team).encode()))
+            out += _price_props(tp, players, sims, book, g, team, flags)
+        if small:      # simulated on their own, so the real bets' numbers are exactly as before
+            _redistribute_injured_usage(model, team, g, list(small.values()))
+            sims = model.simulate(ctx, list(small.values()), n=20000, seed=zlib.crc32((g.code + team + "shadow").encode()))
+            shadow += [c for c in _price_props(tp, small, sims, book, g, team, []) if c.outcome == "no"]
     return out, flags
+
+
+def _price_props(tp, players, sims, book, g, team, flags):
+    """Priced YES and NO sides for these players' Kalshi prop ladders."""
+    out = []
+    for (kname, stat), ladder in tp[tp.name.isin(players)].groupby(["name", "stat"]):
+        draws = sims[players[kname].name].get(stat)
+        if draws is None:
+            continue
+        ours, theirs = float(np.median(draws)), market_median(ladder)
+        if theirs is not None:
+            tol = SANITY_ABS[stat] if stat in SANITY_ABS else max(SANITY_REL * theirs, 12)
+            if abs(ours - theirs) > tol:
+                flags.append((kname, stat, round(ours, 1), round(theirs, 1)))
+                continue
+        for m in ladder.itertuples():
+            if not (0 < m.yes_bid < m.yes_ask < 1) or m.yes_ask - m.yes_bid > MAX_SPREAD:
+                continue
+            hit_yes = draws > m.thr
+            p_model = float(calibrate(hit_yes.mean()))
+            mid = (m.yes_bid + m.yes_ask) / 2
+            if abs(p_model - mid) > MAX_DISAGREEMENT:
+                continue
+            lines = book.get((norm_name(kname), stat))
+            if lines:
+                p_book = odds.book_prob(lines, draws, m.thr)
+                if abs(p_book - mid) > MAX_DISAGREEMENT:   # books and Kalshi on different pages: likely a data mismatch
+                    continue
+                w = BOOK_BLEND
+                p_yes = w["book"] * p_book + w["kalshi"] * mid + w["model"] * p_model
+            else:
+                p_book = None
+                p_yes = MODEL_WEIGHT * p_model + (1 - MODEL_WEIGHT) * mid
+            p_yes_model = MODEL_WEIGHT * p_model + (1 - MODEL_WEIGHT) * mid
+            for outcome, price, p, pm, pb, pym, size, hit in (
+                    ("yes", m.yes_ask, p_yes, p_model, p_book, p_yes_model, m.yes_ask_size, hit_yes),
+                    ("no", m.no_ask, 1 - p_yes, 1 - p_model, None if p_book is None else 1 - p_book, 1 - p_yes_model,
+                     m.no_ask_size, ~hit_yes)):
+                out.append(Candidate(m.ticker, m.event_ticker, f"{kname} {stat} {'over' if outcome == 'yes' else 'under'} {m.thr}",
+                                     kname, team, stat, outcome, price, pm, p, p - price - fee(price), size, hit, g.code, pb,
+                                     pym - price - fee(price)))
+    return out
 
 
 def _redistribute_injured_usage(model, team, g, players):
@@ -214,6 +228,26 @@ def _redistribute_injured_usage(model, team, g, players):
     for pl in players:
         pl.tgt_share *= min(1 + 0.5 * lost_t / have_t, 1.15)
         pl.carry_share *= min(1 + 0.5 * lost_c / have_c, 1.15)
+
+
+def shadow_picks(shadow):
+    """The shadow test's would-be bets: the best under per player-stat (at most 2 per player) that
+    passes the strict rule ('strict') or, failing that, a loosened step ('loose'). Never placed."""
+    out, seen, per_player = [], set(), {}
+    for c in sorted(shadow, key=lambda c: -c.ev):
+        key = (c.player, c.stat)
+        if key in seen or per_player.get(c.player, 0) >= MAX_BETS_PER_PLAYER:
+            continue
+        if _backed(c, PRICE_MIN, PRICE_MAX, 0.0, 0.0):
+            rule = "strict"
+        elif any(_backed(c, lo, hi, slack, ev) for lo, hi, slack, ev in LOOSE_STEPS):
+            rule = "loose"
+        else:
+            continue
+        seen.add(key)
+        per_player[c.player] = per_player.get(c.player, 0) + 1
+        out.append((c, rule))
+    return out
 
 
 def _is_line(c):

@@ -197,6 +197,27 @@ def place_parlays(k, ledger, w, parlays, budget, live, log):
     return spent
 
 
+def record_shadow(ledger, wave, shadow, log):
+    """Shadow test (user's choice, 2026-12-31): unders on players who miss only the role rule, that
+    would pass the strict or a loosened rule. Recorded in the ledger's `shadow` table, never bet;
+    scripts/postmortem.py reports how they would have done."""
+    try:
+        db = ledger.db
+        db.execute("CREATE TABLE IF NOT EXISTS shadow (id INTEGER PRIMARY KEY, wave TEXT, created_at TEXT, ticker TEXT, "
+                   "title TEXT, outcome TEXT, price REAL, p REAL, p_book REAL, ev REAL, rule TEXT)")
+        picks = P.shadow_picks(shadow)
+        now = dt.datetime.now(dt.timezone.utc).isoformat()
+        for c, rule in picks:
+            if not db.execute("SELECT 1 FROM shadow WHERE wave=? AND ticker=? AND outcome=?", (wave, c.ticker, c.outcome)).fetchone():
+                db.execute("INSERT INTO shadow (wave, created_at, ticker, title, outcome, price, p, p_book, ev, rule) "
+                           "VALUES (?,?,?,?,?,?,?,?,?,?)", (wave, now, c.ticker, c.title, c.outcome, c.price, c.p, c.p_book, c.ev, rule))
+        db.commit()
+        if picks:
+            log(f"  shadow test: {len(picks)} small-role unders recorded (not bet)")
+    except Exception as e:
+        log(f"  shadow test not recorded: {e!r}")
+
+
 def run_wave(w, k, ledger, day, live, log):
     if stopped():
         log("STOP file present; skipping wave")
@@ -228,7 +249,7 @@ def run_wave(w, k, ledger, day, live, log):
     slate.refresh_injuries(w["games"])
     D.refresh(names=["depth", "injuries"])
     model = Model(week=max((g.week for g in w["games"] if g.week), default=None))
-    cands = []
+    cands, shadow = [], []
     try:
         played = slate.game_minutes_played(w["games"])
     except Exception as e:
@@ -240,7 +261,7 @@ def run_wave(w, k, ledger, day, live, log):
         if mins >= MAX_GAME_MINUTES:
             log(f"  skip {g.code}: {mins:.0f} minutes of game clock gone (limit {MAX_GAME_MINUTES})")
             continue
-        c, flags = P.game_candidates(model, g, slate.prop_markets(g, k), book_lines(g, log))
+        c, flags = P.game_candidates(model, g, slate.prop_markets(g, k), book_lines(g, log), shadow=shadow)
         cands += c + game_line_candidates(g, k, log)
         for f in flags:
             log(f"  skip {g.code}: {f}")
@@ -253,6 +274,8 @@ def run_wave(w, k, ledger, day, live, log):
     log(f"{len(cands)} priced sides ({sum(c.p_book is not None for c in cands)} with sportsbook lines) -> "
         f"{len(singles)} singles (${sum(s for *_, s in singles):,.0f}), parlays ${spent:,.0f}")
     place_singles(k, ledger, w["name"], singles, w["kickoff"], log=log)
+    if live:
+        record_shadow(ledger, w["name"], shadow, log)
     time.sleep(3)
     cash_after = float(k.balance())
     ledger.record_wave(w["name"], status="running" if top_up else "done", cash_after=cash_after)

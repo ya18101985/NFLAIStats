@@ -82,6 +82,11 @@ print or read the key contents into the conversation. `~/.kalshi/STOP` halts all
   (20-50%, overriding "no empty waves" downward only). It acts only with 20+ settled bets (15+ since
   its last change) showing both a loss over 10% and the kickoff price moving against us; 7-day
   cooldown per dial; at most 3 changes a night. Delete data/tuning.json to return to the rules as written.
+- Shadow test (user's choice, 2026-12-31): unders on players who miss only the role rule (RB under 12
+  touches, WR/TE under 5 targets over the last 4 games; settled depth-chart role, 3+ games) are priced
+  in a separate simulation (real bets unchanged), and those passing the strict or a loosened rule are
+  recorded in the ledger's `shadow` table, never bet. The post-mortem reports how they would have done;
+  the user decides whether to bet them for real once there are 20-30.
 - Fully automatic placement (user's choice). The user prefers plain language and one decision
   at a time.
 
