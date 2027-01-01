@@ -90,6 +90,13 @@ print or read the key contents into the conversation. `~/.kalshi/STOP` halts all
   in a separate simulation (real bets unchanged), and those passing the strict or a loosened rule are
   recorded in the ledger's `shadow` table, never bet. The post-mortem reports how they would have done;
   the user decides whether to bet them for real once there are 20-30.
+- Halftime live bets (user's request, 2026-12-31; experimental, an exception to "pregame only"): only when
+  the Bets workflow is started by hand with halftime=true (`scripts/halftime.py --live`). At halftime it
+  moves each player's usage 35% toward his first-half share (the "hot hand" that carries over is role;
+  efficiency stays at the pregame level), sets the second-half script from the score, simulates the
+  second half, and prices full-game props as first-half stat + simulation (model 40% / Kalshi 60%; no
+  live book lines). At most 3 bets, $50 each, total min(15% of cash, $150); needs 4c+ edge, 40-70c;
+  orders expire after 8 minutes. Never scheduled automatically.
 - Fully automatic placement (user's choice). The user prefers plain language and one decision
   at a time.
 
