@@ -4839,5 +4839,101 @@
   ],
   "group": "A \u00b7 game line",
   "verdict": "Price-shopping bet: same outcome, cheaper on Kalshi than at the books."
+ },
+ "k-kxnflrecyds-26dec31balcin-balzflowers4-70": {
+  "p": 0.5866070120239363,
+  "pModel": 0.6270322057553297,
+  "ev": 0.019282012023936236,
+  "wave": "Other bot",
+  "pBook": 0.559656882869674,
+  "points": [
+   "Model projects 91 receiving yards (80% range 31\u2013180) vs the line of 69.5: 63% for the over.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 74.5, 76.5, 78.5; converted to Kalshi's line that's 56% for this side, vs a price of 55\u00a2.",
+   "Last 5 games: 97, 110, 104, 44, 59. This side would have won 3 of 5.",
+   "Usage over the last 4 games: 9.0 targets a game (WR).",
+   "BAL is a 10.5-point underdog vs CIN (total 51.5). CIN's defense ranks #19 vs the pass and #24 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "Other bot",
+  "verdict": "Placed by your other bot. Break-even after fees is 57%. Our model rate it above that; the sportsbooks don't, so it's a judgment call."
+ },
+ "k-kxnflrryds-26dec31balcin-cincbrown30-70-no": {
+  "p": 0.5136897629936543,
+  "pModel": 0.5650243481132438,
+  "ev": 0.016217762993654336,
+  "wave": "2026-12-31 1715 BALCIN",
+  "pBook": 0.5173525056492039,
+  "points": [
+   "Model projects 67 rush + rec yards (80% range 30\u2013120) vs the line of 69.5: 54% for the under.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 66.5, 68.5, 69.5; converted to Kalshi's line that's 52% for this side, vs a price of 48\u00a2.",
+   "Last 5 games: 36, 30, 63, 110, 91. This side would have won 3 of 5.",
+   "Usage over the last 4 games: 14 touches a game (RB).",
+   "CIN is a 10.5-point favorite vs BAL (total 51.5). BAL's defense ranks #17 vs the pass and #12 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "L \u00b7 loosened rule",
+  "verdict": "No bet passed the strict rule for this wave; this was the closest the sportsbooks came to backing one."
+ },
+ "k-kxnflrshyds-26dec31balcin-cinjburrow9-15-no": {
+  "p": 0.7285878761733953,
+  "pModel": 0.7724438384215586,
+  "ev": 0.004174876173395299,
+  "wave": "2026-12-31 1715 BALCIN",
+  "pBook": 0.7317273016907573,
+  "points": [
+   "Model projects 6 rushing yards (80% range -2\u201321) vs the line of 14.5: 78% for the under.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 6.5, 7.5, 8.5; converted to Kalshi's line that's 73% for this side, vs a price of 71\u00a2.",
+   "Last 5 games: 35, 0, 20, -1, 8. This side would have won 3 of 5.",
+   "Usage over the last 4 games: 34 pass attempts a game (QB).",
+   "CIN is a 10.5-point favorite vs BAL (total 51.5). BAL's defense ranks #17 vs the pass and #12 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "L \u00b7 loosened rule",
+  "verdict": "No bet passed the strict rule for this wave; this was the closest the sportsbooks came to backing one."
+ },
+ "k-kxnflrecyds-26dec31balcin-cincbrown30-30-no": {
+  "p": 0.7001474362114544,
+  "pModel": 0.8074510161122416,
+  "ev": 0.014670436211454327,
+  "wave": "2026-12-31 1715 BALCIN",
+  "pBook": 0.6806637842968952,
+  "points": [
+   "Model projects 14 receiving yards (80% range 1\u201338) vs the line of 29.5: 80% for the under.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 19.5, 21.5; converted to Kalshi's line that's 68% for this side, vs a price of 67\u00a2.",
+   "Last 5 games: 30, 3, 37, 30, 3. This side would have won 2 of 5.",
+   "Usage over the last 4 games: 14 touches a game (RB).",
+   "CIN is a 10.5-point favorite vs BAL (total 51.5). BAL's defense ranks #17 vs the pass and #12 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "L \u00b7 loosened rule",
+  "verdict": "No bet passed the strict rule for this wave; this was the closest the sportsbooks came to backing one."
+ },
+ "k-kxnflrecyds-26dec31balcin-baljlane6-30-no": {
+  "p": 0.4820026508990707,
+  "pModel": 0.5975066272476768,
+  "ev": 0.055069650899070705,
+  "wave": "2026-12-31 HALFTIME 26DEC31BALCIN",
+  "pBook": 0.3749706889808475,
+  "points": [
+   "Model projects 46 receiving yards (80% range 6\u2013116) vs the line of 29.5: 36% for the under.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 34.5, 37.5, 38.5; converted to Kalshi's line that's 37% for this side, vs a price of 41\u00a2.",
+   "Last 5 games: 0, 61, 80, 63, 78. This side would have won 1 of 5.",
+   "Usage over the last 4 games: 7.2 targets a game (WR).",
+   "BAL is a 10.5-point underdog vs CIN (total 51.5). CIN's defense ranks #19 vs the pass and #24 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "B \u00b7 model's call",
+  "verdict": "The books price this near fair; the bet rests on the model's read (less production than the line)."
+ },
+ "k-kxnflrec-26dec31balcin-baljlane6-3-no": {
+  "p": 0.47422770762046407,
+  "pModel": 0.5780692690511601,
+  "ev": 0.04729470762046409,
+  "wave": "2026-12-31 HALFTIME 26DEC31BALCIN",
+  "pBook": 0.3681356870895621,
+  "points": [
+   "Model projects 3 catches (80% range 1\u20137) vs the line of 2.5: 38% for the under.",
+   "Sportsbooks (Pinnacle, DraftKings, FanDuel...) post 2.5, 3.5; converted to Kalshi's line that's 37% for this side, vs a price of 41\u00a2.",
+   "Last 5 games: 0, 3, 3, 4, 5. This side would have won 1 of 5.",
+   "Usage over the last 4 games: 7.2 targets a game (WR).",
+   "BAL is a 10.5-point underdog vs CIN (total 51.5). CIN's defense ranks #19 vs the pass and #24 vs the run by EPA allowed (1 = best)."
+  ],
+  "group": "B \u00b7 model's call",
+  "verdict": "The books price this near fair; the bet rests on the model's read (less production than the line)."
  }
 }
