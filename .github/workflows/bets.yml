@@ -98,6 +98,10 @@ on:
       selftest:
         description: "Check the keys and send a test email first (true/false)"
         default: "true"
+      halftime:
+        description: "Experimental: wait for halftime of today's game and place small live bets (true/false)"
+        required: false
+        default: "false"
       bet_now:
         description: "One-off: bet the next wave now instead of waiting for its bet time (true/false)"
         default: "false"
@@ -180,6 +184,11 @@ jobs:
         run: |
           git config user.name "nfai-bot"
           git config user.email "nfai-bot@users.noreply.github.com"
+          if [ "${{ inputs.halftime }}" = "true" ]; then
+            python scripts/halftime.py --live 2>&1 | tee tick.all || true
+            if grep -qE "Traceback|FAILED" tick.all; then python scripts/alert.py "halftime bets had a problem" tick.all || true; fi
+            exit 0
+          fi
           # the 10 AM and night waves top up in rounds; cloud_tick prints MORE while one has time left
           for round in $(seq 1 12); do
             python scripts/cloud_tick.py --live --window 60 > tick.raw 2>&1 || echo "Traceback: cloud_tick exited with an error" >> tick.raw

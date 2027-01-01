@@ -172,11 +172,12 @@ class Model:
 
     # ---- simulation ------------------------------------------------------------------------
 
-    def simulate(self, ctx, players, n=20000, seed=0):
-        """Joint draws for every stat of every player on one team in one game.
-        Returns {player_name: {stat: np.array}}."""
+    def simulate(self, ctx, players, n=20000, seed=0, frac=1.0):
+        """Joint draws for every stat of every player on one team in one game (frac: share of the
+        game still to play, e.g. 0.5 for the second half). Returns {player_name: {stat: np.array}}."""
         rng = np.random.default_rng(seed)
         plays, pass_rate, sack = self.team_volume(ctx)
+        plays *= frac
         g = rng.lognormal(0, 0.11, n)                         # pace / game length
         s = np.clip(pass_rate + rng.normal(0, 0.06, n), 0.3, 0.8)  # game script
         dropbacks = rng.poisson(plays * g * s)
@@ -201,7 +202,7 @@ class Model:
             if pl.pos in ("RB", "QB") or pl.carry_share > 0.05:
                 rush_f = self.dvp.get((ctx.opp, "RUSH"), (1.0, 1.0))[0]
                 if pl.pos == "QB":
-                    car = rng.poisson(np.full(n, max(pl.qb_carries, 0.3)) * g)
+                    car = rng.poisson(np.full(n, max(pl.qb_carries, 0.3) * frac) * g)
                 else:
                     share = rng.beta(pl.carry_share * 22 + 0.1, (1 - pl.carry_share) * 22 + 0.1, n)
                     car = rng.binomial(rushes, share)
