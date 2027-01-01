@@ -1,0 +1,15 @@
+15:59:38 === cloud LIVE 2026-12-31: 2026-12-31 1715 BALCIN ===
+15:59:48 sleeping 15 min until 2026-12-31 1715 BALCIN
+16:15:00 --- 2026-12-31 1715 BALCIN ---
+16:15:02 cash $1,106.61, account $1,106.61, wave bankroll $1,106.61 (all_cash)
+16:15:53   skip 26DEC31BALCIN: ('Andrei Iosivas', 'depth chart', 'role changed: WR4 two weeks ago, WR3 now')
+16:15:53   skip 26DEC31BALCIN: ('Elijah Sarratt', 'depth chart', 'role changed: WR5 two weeks ago, WR3 now')
+16:15:53   skip 26DEC31BALCIN: ('Jacoby Brissett', 'attempts', 38.0, np.float64(33.5))
+16:15:53 640 priced sides (640 with sportsbook lines) -> 4 singles ($429), parlays $0
+16:15:53   placed Chase Brown rr_yards under 69.5 NO 333 @ 0.48 ($160) -> partial 73/333
+16:15:53   placed Joe Burrow rushing_yards under 14.5 NO 229 @ 0.71 ($163) -> filled 229/229
+16:15:53   placed Chase Brown receiving_yards under 29.5 NO 80 @ 0.67 ($54) -> filled 80/80
+16:15:53   placed Zay Flowers receiving_yards over 69.5 YES 97 @ 0.55 ($53) -> filled 97/97
+16:15:53   shadow test: 7 small-role unders recorded (not bet)
+16:15:57 2026-12-31 1715 BALCIN: placed 4 singles; cash now $795
+16:15:58 emailed: NFAI bets placed: 2026-12-31 1715 BALCIN (4 bets, $429.38)
